@@ -1,2 +1,3 @@
 User-agent: *
-Disallow: /
+Allow: /
+Sitemap: https://mars-wiki.datalink.com.gr/sitemap.xml
