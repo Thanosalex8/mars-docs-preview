@@ -172,6 +172,9 @@ section>h2{font-size:20px;font-weight:653;margin:28px 0 8px}
 .consent[hidden]{display:none}
 .consent p{margin:4px 0 0;color:var(--text-subtle);font-size:13px}
 .consent-btns{display:flex;gap:8px;flex:none}
+.consent-more{margin-top:10px;padding-top:8px;border-top:1px solid var(--border-soft)}
+.consent-more[hidden]{display:none}
+.consent-more .btn{margin-top:8px}
 
 /* Κινητό */
 @media (max-width:1200px){.layout.has-sidebar.has-toc{grid-template-columns:var(--side) minmax(0,1fr)}.toc{display:none}}

@@ -148,6 +148,11 @@
     var c = readChoice();
     if (c === "yes") loadGA();
     else if (c !== "no") banner.hidden = false;
+    var more = banner.querySelector("[data-more]"), panel = banner.querySelector(".consent-more");
+    more.addEventListener("click", function () {
+      panel.hidden = !panel.hidden;
+      more.setAttribute("aria-expanded", String(!panel.hidden));
+    });
     banner.querySelectorAll("[data-c]").forEach(function (b) {
       b.addEventListener("click", function () {
         var v = b.getAttribute("data-c");
