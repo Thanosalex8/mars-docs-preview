@@ -101,33 +101,59 @@
   // ---------- Cookies και Google Analytics 4 (φορτώνει μόνο με συγκατάθεση) ----------
   var GA = (window.MARS && window.MARS.ga) || "";
   var KEY = "mars-consent";
+  var YEAR = 365 * 24 * 3600 * 1000;
+  function readChoice() {  // «yes», «no» ή null (δεν ρωτήθηκε ή πέρασαν 12 μήνες)
+    try {
+      var v = JSON.parse(localStorage.getItem(KEY));
+      return v && Date.now() - v.at < YEAR ? v.choice : null;
+    } catch (e) { return null; }
+  }
+  function saveChoice(choice) {
+    try { localStorage.setItem(KEY, JSON.stringify({choice: choice, at: Date.now()})); } catch (e) {}
+  }
   function loadGA() {
-    if (!GA || window.gtag) return;
+    if (!GA) return;
+    window["ga-disable-" + GA] = false;
+    if (window.gtag) return;
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { window.dataLayer.push(arguments); };
     window.gtag("consent", "default", {ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "granted"});
     window.gtag("js", new Date());
-    window.gtag("config", GA, {anonymize_ip: true});
+    // cookies μόνο για αυτό το site (όχι για όλο το domain της εταιρείας), έως 13 μήνες
+    window.gtag("config", GA, {cookie_domain: location.hostname, cookie_expires: 395 * 24 * 3600});
     var s = document.createElement("script");
     s.async = true;
     s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(GA);
     document.head.appendChild(s);
   }
+  function stopGA() {
+    if (!GA) return;
+    window["ga-disable-" + GA] = true;
+    var own = ["_ga", "_ga_" + GA.replace(/^G-/, "")];
+    own.forEach(function (name) {
+      ["", "; domain=" + location.hostname, "; domain=." + location.hostname].forEach(function (d) {
+        document.cookie = name + "=; max-age=0; path=/" + d;
+      });
+    });
+  }
   var banner = document.getElementById("consent");
   window.MARSConsent = {
-    reset: function () { try { localStorage.removeItem(KEY); } catch (e) {} if (banner && GA) banner.hidden = false; }
+    reset: function () {
+      try { localStorage.removeItem(KEY); } catch (e) {}
+      stopGA();
+      if (banner && GA) banner.hidden = false;
+    }
   };
   if (GA && banner) {
-    var c = null;
-    try { c = localStorage.getItem(KEY); } catch (e) {}
+    var c = readChoice();
     if (c === "yes") loadGA();
     else if (c !== "no") banner.hidden = false;
     banner.querySelectorAll("[data-c]").forEach(function (b) {
       b.addEventListener("click", function () {
         var v = b.getAttribute("data-c");
-        try { localStorage.setItem(KEY, v); } catch (e) {}
+        saveChoice(v);
         banner.hidden = true;
-        if (v === "yes") loadGA();
+        if (v === "yes") loadGA(); else stopGA();
       });
     });
   }
