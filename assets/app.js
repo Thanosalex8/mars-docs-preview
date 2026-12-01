@@ -159,8 +159,10 @@
   }
 })();
 
-/* Κλικ σε εικόνα: η εικόνα σε όλο το παράθυρο, με μεγέθυνση, και από κάτω το άρθρο ή τα άρθρα της.
-   Τα βελάκια προχωρούν σε όλες τις εικόνες με τη σειρά του εγχειριδίου. Το ✕ αφήνει τη σελίδα εκεί που ήταν. */
+/* Κλικ σε εικόνα: η εικόνα σε όλο το ύψος του παραθύρου και από κάτω το άρθρο ή τα άρθρα της.
+   Αριστερή μπάρα: έξοδος στο άρθρο, προηγούμενη, −. Δεξιά: ✕, επόμενη, +. Κάτω, βελάκια που κυλούν αργά στο άρθρο.
+   Τα ‹ › μένουν και στην ανάγνωση. Το ✕ αφήνει τη σελίδα εκεί που ήταν· το πάνω αριστερά κουμπί πάει
+   στο πρώτο άρθρο της εικόνας που βλέπετε. */
 (function () {
   var imgs = Array.prototype.slice.call(document.querySelectorAll("figure.shot img"));
   if (!imgs.length) return;
@@ -174,18 +176,26 @@
   box.setAttribute("aria-modal", "true");
   box.setAttribute("aria-label", "Εικόνα και άρθρα");
   box.tabIndex = -1;  // για κύλιση με το πληκτρολόγιο
-  box.innerHTML = '<button class="lb-close" aria-label="Κλείσιμο">✕</button>' +
-    '<div class="lb-stage">' +
-    '<div class="lb-zoom"><button class="lb-out" aria-label="Σμίκρυνση">−</button><span aria-live="polite"></span>' +
-    '<button class="lb-in" aria-label="Μεγέθυνση">+</button></div>' +
-    '<div class="lb-frame"><div class="lb-pan"><img alt="" draggable="false"></div>' +
+  function icon(d) {
+    return '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" ' +
+      'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + d + '"/></svg>';
+  }
+  var down = '<button class="lb-down %" aria-label="Κύλιση στο άρθρο" title="Κύλιση στο άρθρο">' +
+    icon("M6 5l6 6 6-6M6 13l6 6 6-6") + '</button>';
+  box.innerHTML = '<a class="lb-toart" aria-label="Στο άρθρο της εικόνας" title="Στο άρθρο της εικόνας">' +
+    icon("M9 3v6H3M15 3v6h6M21 15h-6v6M3 15h6v6") + '</a>' +
+    '<button class="lb-close" aria-label="Κλείσιμο" title="Κλείσιμο">✕</button>' +
     '<button class="lb-nav lb-prev" aria-label="Προηγούμενη εικόνα">‹</button>' +
-    '<button class="lb-nav lb-next" aria-label="Επόμενη εικόνα">›</button></div>' +
-    '<div class="lb-cap"></div><div class="lb-links"></div></div>' +
+    '<button class="lb-nav lb-next" aria-label="Επόμενη εικόνα">›</button>' +
+    '<div class="lb-stage"><div class="lb-pan"><img alt="" draggable="false"></div>' +
+    '<button class="lb-zoom lb-out" aria-label="Σμίκρυνση" title="Σμίκρυνση">−</button>' +
+    '<button class="lb-zoom lb-in" aria-label="Μεγέθυνση" title="Μεγέθυνση">+</button>' +
+    '<span class="lb-pct" aria-live="polite"></span>' +
+    down.replace("%", "lb-down-l") + down.replace("%", "lb-down-r") + '</div>' +
     '<div class="lb-read"></div>';
   document.body.appendChild(box);
   var pan = box.querySelector(".lb-pan"), big = pan.querySelector("img"), read = box.querySelector(".lb-read");
-  var links = box.querySelector(".lb-links");
+  var toArt = box.querySelector(".lb-toart"), gliding = 0;
   var zoomIn = box.querySelector(".lb-in"), zoomOut = box.querySelector(".lb-out");
   var list = [], current = 0, back = null, asked = 0, pages = {}, zoom = 1, shown = [];
 
@@ -214,7 +224,7 @@
       big.style.width = "";
       pan.scrollLeft = pan.scrollTop = 0;
     }
-    box.querySelector(".lb-zoom span").textContent = Math.round(z * 100) + "%";
+    box.querySelector(".lb-pct").textContent = Math.round(z * 100) + "%";
     zoomOut.disabled = z <= 1;
     zoomIn.disabled = z >= ZOOM_MAX;
     if (document.activeElement === document.body || (document.activeElement || {}).disabled) box.focus({preventScroll: true});
@@ -293,31 +303,35 @@
       });
     });
   }
-  function fillLinks(sid, arts) {
-    links.innerHTML = "";
-    if (!arts.length) return;
-    var more = document.createElement("button");
-    more.className = "lb-more";
-    more.textContent = (arts.length > 1 ? "Τα άρθρα (" + arts.length + ") από κάτω ↓" : "Το άρθρο από κάτω ↓");
-    links.appendChild(more);
-    arts.forEach(function (a) {
-      var l = document.createElement("a");
-      l.href = P + a.u + "#shot-" + sid;
-      l.textContent = a.t + " →";
-      links.appendChild(l);
-    });
+  // ---------- αργή κύλιση προς το άρθρο ----------
+  function stopGlide() { cancelAnimationFrame(gliding); gliding = 0; }
+  function glide() {
+    stopGlide();
+    var from = box.scrollTop, to = Math.min(read.offsetTop, box.scrollHeight - box.clientHeight), start = null;
+    function step(now) {
+      if (start === null) start = now;
+      var k = Math.min(1, (now - start) / 1600);
+      box.scrollTop = from + (to - from) * (k < 0.5 ? 2 * k * k : 1 - 2 * (1 - k) * (1 - k));
+      gliding = k < 1 ? requestAnimationFrame(step) : 0;
+    }
+    gliding = requestAnimationFrame(step);
   }
+  ["wheel", "touchstart", "pointerdown"].forEach(function (n) {  // ο αναγνώστης παίρνει τον έλεγχο
+    box.addEventListener(n, stopGlide, {passive: true});
+  });
   function show(i, url) {  // μετά την τελευταία ξαναρχίζει από την πρώτη, και αντίστροφα
     current = (i + list.length) % list.length;
     var item = list[current];
     // πρώτο το άρθρο από το οποίο ήρθατε, μετά τα υπόλοιπα
     var from = bare(url || location.href);
     shown = item.a.slice().sort(function (x, y) { return (bare(P + y.u) === from) - (bare(P + x.u) === from); });
+    stopGlide();
     setZoom(1);
     big.src = item.src;
     big.alt = item.c;
-    box.querySelector(".lb-cap").textContent = item.c;
-    fillLinks(item.s, shown);
+    toArt.hidden = !shown.length;
+    box.querySelectorAll(".lb-down").forEach(function (b) { b.hidden = !shown.length; });
+    if (shown.length) toArt.href = P + shown[0].u + "#shot-" + item.s;
     box.scrollTop = 0;  // νέα εικόνα: ξεκινάμε από αυτήν
     fillRead(item.s, shown);
   }
@@ -341,6 +355,7 @@
   // ---------- κλείσιμο και μετακίνηση ----------
   function close(stay) {
     if (!box.classList.contains("open")) return;
+    stopGlide();
     setZoom(1);
     box.classList.remove("open");
     document.body.style.overflow = "";
@@ -349,7 +364,7 @@
   }
   box.querySelector(".lb-close").addEventListener("click", function () { close(true); });
   box.addEventListener("click", function (e) {
-    if (e.target.closest(".lb-more")) { read.scrollIntoView({behavior: "smooth", block: "start"}); return; }
+    if (e.target.closest(".lb-down")) { glide(); return; }
     var a = e.target.closest("a");
     if (a) {  // σύνδεσμος: κλείνουν όλα και ανοίγει το άρθρο (σε νέα καρτέλα η προβολή μένει)
       if (!e.metaKey && !e.ctrlKey && !e.shiftKey) close(false);
@@ -366,6 +381,7 @@
   });
   document.addEventListener("keydown", function (e) {
     if (!box.classList.contains("open") || e.metaKey || e.ctrlKey || e.altKey) return;
+    stopGlide();
     if (e.key === "Escape") close(true);
     else if (e.key === "+" || e.key === "=") setZoom(zoom + ZOOM_STEP);
     else if (e.key === "-") setZoom(zoom - ZOOM_STEP);
