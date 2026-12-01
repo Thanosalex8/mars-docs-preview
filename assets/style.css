@@ -213,12 +213,12 @@ section>h2{font-size:20px;font-weight:653;margin:28px 0 8px}
 }
 @media print{.topbar,.sidebar,.toc,.footer,.helpful,.prevnext,.consent{display:none!important}.layout{display:block}main{padding:0}}
 
-/* Φωτογραφίες */
+/* Οθόνες */
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(440px,100%),1fr));gap:16px}
 .gallery .shot{display:flex;flex-direction:column;margin:0;background:var(--surface)}
 .gallery .shot img{aspect-ratio:3/2;object-fit:contain;background:var(--sunken)}
-.gallery .shot figcaption{font-size:14.5px;font-weight:653;color:var(--text);padding-bottom:2px}
-.gallery-links{display:flex;flex-wrap:wrap;gap:4px 14px;padding:0 12px 10px;font-size:13px}
+.gallery .shot figcaption{flex:1;font-size:14.5px;font-weight:653;color:var(--text);border-top:0;border-bottom:1px solid var(--border-soft)}
+.gallery-links{display:flex;flex-wrap:wrap;gap:4px 14px;padding:8px 12px 10px;font-size:13px}
 .gallery-links span{color:var(--text-subtlest)}
 
 /* Εικόνα σε όλο το ύψος με πλαϊνές μπάρες· τα άρθρα της από κάτω */

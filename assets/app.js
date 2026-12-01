@@ -378,7 +378,7 @@
   }
   function open(img) {
     var i = find(sidOf(img.src));
-    var own = img.parentNode.querySelector(".gallery-links a");  // Φωτογραφίες: το πρώτο άρθρο της εικόνας
+    var own = img.parentNode.querySelector(".gallery-links a");  // Οθόνες: το πρώτο άρθρο της εικόνας
     if (i >= 0) {
       list = SHOTS.map(function (d) { return {s: d.s, c: d.c, a: d.a, src: P + "media/shots/" + d.s + ".png"}; });
     } else {  // εικόνα που δεν ανήκει στη σειρά: φαίνεται μόνη της
