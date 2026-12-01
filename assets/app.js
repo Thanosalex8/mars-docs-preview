@@ -167,11 +167,43 @@
   box.setAttribute("role", "dialog");
   box.setAttribute("aria-label", "Μεγέθυνση εικόνας");
   box.innerHTML = '<button class="lb-close" aria-label="Κλείσιμο">✕</button>' +
+    '<button class="lb-full" aria-pressed="false"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 5V1h4M11 1h4v4M15 11v4h-4M5 15H1v-4"/></svg><span></span></button>' +
     '<button class="lb-nav lb-prev" aria-label="Προηγούμενη εικόνα">‹</button>' +
-    '<img alt=""><div class="lb-cap"></div>' +
+    '<img alt=""><div class="lb-cap"></div><div class="lb-links"></div>' +
     '<button class="lb-nav lb-next" aria-label="Επόμενη εικόνα">›</button>';
   document.body.appendChild(box);
-  var current = 0;
+  var current = 0, opened = 0;
+  var links = box.querySelector(".lb-links");
+  links.addEventListener("click", function (e) {
+    e.stopPropagation();  // το κλικ εδώ δεν κλείνει τη μεγέθυνση
+    if (e.target.closest("a")) close();  // σύνδεσμος άρθρου: κλείνουν όλα και ανοίγει το άρθρο
+  });
+
+  // ---------- πλήρης οθόνη ----------
+  var fullBtn = box.querySelector(".lb-full");
+  function fsElement() { return document.fullscreenElement || document.webkitFullscreenElement; }
+  function setFull(on) {
+    box.classList.toggle("full", on);
+    fullBtn.setAttribute("aria-pressed", String(on));
+    fullBtn.querySelector("span").textContent = on ? "Έξοδος από πλήρη οθόνη" : "Πλήρης οθόνη";
+    // όπου ο browser δεν δίνει πλήρη οθόνη (π.χ. iPhone), η εικόνα απλώς γεμίζει το παράθυρο
+    var req = box.requestFullscreen || box.webkitRequestFullscreen;
+    var exit = document.exitFullscreen || document.webkitExitFullscreen;
+    var p = null;
+    if (on && req && !fsElement()) p = req.call(box);
+    else if (!on && exit && fsElement() === box) p = exit.call(document);
+    if (p && p.catch) p.catch(function () {});
+  }
+  setFull(false);
+  fullBtn.addEventListener("click", function (e) {
+    e.stopPropagation();
+    setFull(!box.classList.contains("full"));
+  });
+  ["fullscreenchange", "webkitfullscreenchange"].forEach(function (name) {
+    document.addEventListener(name, function () {  // έξοδος με Esc: γυρίζει στην απλή μεγέθυνση
+      if (!fsElement() && box.classList.contains("full")) setFull(false);
+    });
+  });
   function show(i) {  // μετά την τελευταία ξαναρχίζει από την πρώτη, και αντίστροφα
     current = (i + imgs.length) % imgs.length;
     var img = imgs[current], big = box.querySelector("img");
@@ -179,9 +211,22 @@
     big.alt = img.alt;
     var cap = img.parentNode.querySelector("figcaption");
     box.querySelector(".lb-cap").textContent = cap ? cap.textContent : "";
+    // στις Φωτογραφίες: οι ίδιοι σύνδεσμοι άρθρου που έχει η εικόνα από κάτω
+    var own = img.parentNode.querySelector(".gallery-links");
+    links.innerHTML = own ? own.innerHTML : "";
   }
-  function close() { box.classList.remove("open"); document.body.style.overflow = ""; }
-  box.addEventListener("click", close);
+  function close() {
+    if (!box.classList.contains("open")) return;
+    setFull(false);
+    box.classList.remove("open");
+    document.body.style.overflow = "";
+    // αν αλλάξατε εικόνα, η σελίδα πηγαίνει σε αυτήν που βλέπατε τελευταία
+    if (current !== opened) imgs[current].parentNode.scrollIntoView({block: "center"});
+  }
+  box.addEventListener("click", function () {
+    if (!box.classList.contains("full")) close();  // σε πλήρη οθόνη ένα τυχαίο κλικ δεν κλείνει
+  });
+  box.querySelector(".lb-close").addEventListener("click", close);
   box.querySelectorAll(".lb-nav").forEach(function (b) {
     b.hidden = imgs.length < 2;
     b.addEventListener("click", function (e) {
@@ -191,7 +236,7 @@
   });
   document.addEventListener("keydown", function (e) {
     if (!box.classList.contains("open")) return;
-    if (e.key === "Escape") close();
+    if (e.key === "Escape") { if (box.classList.contains("full")) setFull(false); else close(); }
     else if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
       e.preventDefault();
       show(current + (e.key === "ArrowRight" ? 1 : -1));
@@ -200,6 +245,7 @@
   imgs.forEach(function (img, i) {
     img.setAttribute("title", "Πατήστε για μεγέθυνση");
     img.addEventListener("click", function () {
+      opened = i;
       show(i);
       box.classList.add("open");
       document.body.style.overflow = "hidden";
