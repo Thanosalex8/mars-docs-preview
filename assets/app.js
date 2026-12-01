@@ -168,7 +168,7 @@
   if (!imgs.length) return;
   var P = (window.MARS && window.MARS.prefix) || "";
   var SHOTS = window.MARS_SHOTS || [];  // [{s: κωδικός, c: λεζάντα, a: [{t: τίτλος άρθρου, u: διεύθυνση}]}]
-  var ZOOM_MAX = 4, ZOOM_STEP = 0.5;
+  var ZOOM_MIN = 0.7, ZOOM_MAX = 2, ZOOM_STEP = 0.1;
 
   var box = document.createElement("div");
   box.className = "lightbox";
@@ -208,15 +208,16 @@
 
   // ---------- μεγέθυνση ----------
   function setZoom(z) {  // 1 = η εικόνα χωρά ολόκληρη· πάνω από 1 σύρεται μέσα στο πλαίσιο
-    z = Math.min(ZOOM_MAX, Math.max(1, z));
-    if (z > 1 && !big.naturalWidth) return;  // δεν έχει φορτώσει ακόμη
+    z = Math.round(Math.min(ZOOM_MAX, Math.max(ZOOM_MIN, z)) * 10) / 10;  // χωρίς υπόλοιπα δεκαδικών
+    if (z !== 1 && !big.naturalWidth) return;  // δεν έχει φορτώσει ακόμη
     // το σημείο που ήταν στο κέντρο μένει στο κέντρο
     var cx = (pan.scrollLeft + pan.clientWidth / 2) / pan.scrollWidth;
     var cy = (pan.scrollTop + pan.clientHeight / 2) / pan.scrollHeight;
     zoom = z;
+    pan.classList.toggle("sized", z !== 1);
     pan.classList.toggle("zoomed", z > 1);
-    if (z > 1) {
-      var fit = Math.min(pan.clientWidth, pan.clientHeight * big.naturalWidth / big.naturalHeight);
+    if (z !== 1) {
+      var fit = Math.min(pan.offsetWidth, pan.offsetHeight * big.naturalWidth / big.naturalHeight);
       big.style.width = Math.round(fit * z) + "px";
       pan.scrollLeft = cx * pan.scrollWidth - pan.clientWidth / 2;
       pan.scrollTop = cy * pan.scrollHeight - pan.clientHeight / 2;
@@ -225,13 +226,13 @@
       pan.scrollLeft = pan.scrollTop = 0;
     }
     box.querySelector(".lb-pct").textContent = Math.round(z * 100) + "%";
-    zoomOut.disabled = z <= 1;
+    zoomOut.disabled = z <= ZOOM_MIN;
     zoomIn.disabled = z >= ZOOM_MAX;
     if (document.activeElement === document.body || (document.activeElement || {}).disabled) box.focus({preventScroll: true});
   }
   zoomIn.addEventListener("click", function () { setZoom(zoom + ZOOM_STEP); });
   zoomOut.addEventListener("click", function () { setZoom(zoom - ZOOM_STEP); });
-  window.addEventListener("resize", function () { if (box.classList.contains("open") && zoom > 1) setZoom(zoom); });
+  window.addEventListener("resize", function () { if (box.classList.contains("open") && zoom !== 1) setZoom(zoom); });
   var drag = null;  // σύρσιμο με το ποντίκι· στην αφή κυλάει μόνο του
   pan.addEventListener("pointerdown", function (e) {
     if (zoom <= 1 || e.pointerType !== "mouse" || e.button !== 0) return;
