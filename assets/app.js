@@ -487,7 +487,16 @@
 (function () {
   "use strict";
   var opened = [];
+  var title = null;
+  // Το όνομα του αρχείου PDF το παίρνει ο browser από τον τίτλο της σελίδας: π.χ. «MARS Wiki», «MARS Παρουσίαση»,
+  // και για ένα άρθρο «MARS Wiki - Δημιουργία αναφοράς»
+  var pdfName = function () {
+    var tab = document.querySelector(".tab.active");
+    var h1 = document.querySelector("article.doc:not([data-url]) > h1");
+    return "MARS " + (tab ? tab.textContent.trim() : "Wiki") + (h1 ? " - " + h1.textContent.trim() : "");
+  };
   var prep = function () {
+    if (title === null) { title = document.title; document.title = pdfName(); }
     document.querySelectorAll('main img[loading="lazy"]').forEach(function (img) { img.loading = "eager"; });
     document.querySelectorAll("main details:not([open])").forEach(function (d) { d.open = true; opened.push(d); });
     document.querySelectorAll(".pres .rv").forEach(function (el) { el.classList.add("in"); });
@@ -504,6 +513,7 @@
   window.addEventListener("afterprint", function () {
     opened.forEach(function (d) { d.open = false; });
     opened = [];
+    if (title !== null) { document.title = title; title = null; }
   });
   document.querySelectorAll("[data-print]").forEach(function (b) {
     var label = b.innerHTML;

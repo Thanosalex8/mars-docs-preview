@@ -209,12 +209,14 @@
 }
 
 /* Χαρτί: οριζόντιο A4 σαν διαφάνειες, με τα χρώματα της σελίδας */
-@page{size:A4 landscape;margin:0}
+@page{size:A4 landscape;margin:0 0 8mm;
+  @bottom-left{content:"M.A.R.S. · mars-wiki.datalink.com.gr";margin-left:10mm;font:8pt -apple-system,"Segoe UI",sans-serif;color:#626F86}
+  @bottom-right{content:counter(page) " / " counter(pages);margin-right:10mm;font:8pt -apple-system,"Segoe UI",sans-serif;color:#626F86}}
 @media print{
   .print-head{display:none!important}
   .pres{-webkit-print-color-adjust:exact;print-color-adjust:exact;font-size:14px}
   .pres .rv{opacity:1!important;transform:none!important;transition:none!important}
-  .p-sec{padding:44px 0;break-before:page}
+  .p-sec{padding:34px 0;break-before:page}
   .p-hero{padding-top:36px}
   .p-hero-grid{grid-template-columns:minmax(0,9fr) minmax(0,11fr)}
   .p-hero-shot{margin-right:0}

@@ -264,7 +264,9 @@ section>h2{font-size:20px;font-weight:653;margin:28px 0 8px}
 @media (max-width:560px){.print-btn{padding:0 9px}}
 
 /* Χαρτί: Wiki, άρθρα, Οθόνες (η Παρουσίαση έχει δικούς της κανόνες στο presentation.css) */
-@page{size:A4;margin:14mm 14mm 16mm}
+@page{size:A4;margin:14mm 14mm 16mm;
+  @bottom-left{content:"M.A.R.S. · mars-wiki.datalink.com.gr";font:8pt -apple-system,"Segoe UI",sans-serif;color:#626F86}
+  @bottom-right{content:counter(page) " / " counter(pages);font:8pt -apple-system,"Segoe UI",sans-serif;color:#626F86}}
 @media print{
   html,body{background:#fff}
   body{font-size:10.5pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
