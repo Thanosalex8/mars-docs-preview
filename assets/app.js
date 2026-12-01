@@ -488,13 +488,14 @@
   "use strict";
   var opened = [];
   var title = null;
-  // Το όνομα του αρχείου PDF το παίρνει ο browser από τον τίτλο της σελίδας: π.χ. «MARS», «MARS Παρουσίαση»,
-  // και για ένα άρθρο «MARS - Δημιουργία αναφοράς»
+  var one = null;  // το άρθρο που βγαίνει μόνο του, από το σηματάκι δίπλα στον τίτλο
+  // Το όνομα του αρχείου PDF το παίρνει ο browser από τον τίτλο της σελίδας: π.χ. «MARS Wiki», «MARS Παρουσίαση»,
+  // και για ένα άρθρο «MARS Wiki 1 Ξεκινώντας με το MARS»
   var pdfName = function () {
+    var icon = one || document.querySelector("article.doc:not([data-url]) [data-pdf]");
+    if (icon) return icon.getAttribute("data-pdf").replace(/[\\\/:*?"<>|.]+/g, " ").replace(/\s+/g, " ").trim();
     var tab = document.querySelector(".tab.active");
-    var h1 = document.querySelector("article.doc:not([data-url]) > h1");
-    var section = tab ? tab.textContent.trim() : "";
-    return "MARS" + (section && section !== "Wiki" ? " " + section : "") + (h1 ? " - " + h1.textContent.trim() : "");
+    return "MARS" + (tab ? " " + tab.textContent.trim() : "");
   };
   var prep = function () {
     if (title === null) { title = document.title; document.title = pdfName(); }
@@ -502,8 +503,8 @@
     document.querySelectorAll("main details:not([open])").forEach(function (d) { d.open = true; opened.push(d); });
     document.querySelectorAll(".pres .rv").forEach(function (el) { el.classList.add("in"); });
   };
-  var loaded = function () {
-    var waits = Array.prototype.map.call(document.querySelectorAll("main img"), function (img) {
+  var loaded = function (root) {
+    var waits = Array.prototype.map.call((root || document).querySelectorAll(root ? "img" : "main img"), function (img) {
       if (img.complete) return Promise.resolve();
       return new Promise(function (ok) { img.addEventListener("load", ok); img.addEventListener("error", ok); });
     });
@@ -515,19 +516,41 @@
     opened.forEach(function (d) { d.open = false; });
     opened = [];
     if (title !== null) { document.title = title; title = null; }
+    if (one) { one.closest("article").classList.remove("print-me"); one = null; }
+    document.body.classList.remove("print-one");
+  });
+  var run = function (b, root) {
+    b.disabled = true;
+    prep();
+    return loaded(root).then(function () {
+      b.disabled = false;
+      if (window.gtag) window.gtag("event", "print_pdf", {page: location.pathname});
+      window.print();
+    });
+  };
+  document.querySelectorAll("[data-pdf]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var art = b.closest("article");
+      one = b;
+      art.classList.add("print-me");
+      document.body.classList.add("print-one");
+      run(b, art);
+    });
+  });
+  document.querySelectorAll("[data-print-all]").forEach(function (b) {
+    b.addEventListener("click", function () { location.href = b.getAttribute("data-print-all") + "?print=all"; });
   });
   document.querySelectorAll("[data-print]").forEach(function (b) {
     var label = b.innerHTML;
     b.addEventListener("click", function () {
-      b.disabled = true;
       b.textContent = "Ετοιμάζεται…";
-      prep();
-      loaded().then(function () {
-        b.disabled = false;
-        b.innerHTML = label;
-        if (window.gtag) window.gtag("event", "print_pdf", {page: location.pathname});
-        window.print();
-      });
+      run(b).then(function () { b.innerHTML = label; });
     });
   });
+  // ήρθαμε από το πάνω κουμπί μιας σελίδας άρθρου: βγαίνει ολόκληρο το Wiki
+  if (/[?&]print=all\b/.test(location.search)) {
+    history.replaceState(null, "", location.pathname + location.hash);
+    var all = document.querySelector("[data-print]");
+    if (all) all.click();
+  }
 })();
