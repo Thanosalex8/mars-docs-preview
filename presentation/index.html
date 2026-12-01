@@ -22,8 +22,8 @@
 <link rel="stylesheet" href="../assets/style.css?v=c537a6a0">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Με ποιο ERP λειτουργεί;", "acceptedAnswer": {"@type": "Answer", "text": "Με το SoftOne."}}, {"@type": "Question", "name": "Χρειάζεται εγκατάσταση στον υπολογιστή μου;", "acceptedAnswer": {"@type": "Answer", "text": "Όχι. Το MARS ανοίγει από τον browser, σε υπολογιστή και κινητό."}}, {"@type": "Question", "name": "Πρέπει να ξεκινήσω από το μηδέν;", "acceptedAnswer": {"@type": "Answer", "text": "Όχι. Υπάρχουν έτοιμες Αναφορές Συστήματος, που τις τρέχετε όπως είναι ή τις αλλάζετε."}}, {"@type": "Question", "name": "Μπορώ να έχω υπολογισμό με τους κανόνες της εταιρείας μου;", "acceptedAnswer": {"@type": "Answer", "text": "Ναι, με εταιρικούς αθροιστές και διαστάσεις, με αίτημα στη Datalink."}}, {"@type": "Question", "name": "Τι στέλνεται στην υπηρεσία AI;", "acceptedAnswer": {"@type": "Answer", "text": "Ο AI Assistant χρησιμοποιεί εξωτερική υπηρεσία. Σήμερα της στέλνονται οι γραμμές του αποτελέσματος που χρειάζεται η ερώτηση, με ονόματα και τιμές. Έρχεται σύντομα ανωνυμοποίηση, ώστε τα ονόματα να στέλνονται ως κωδικοί."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Αρχική", "item": "https://mars-wiki.datalink.com.gr/"}, {"@type": "ListItem", "position": 2, "name": "Παρουσίαση", "item": "https://mars-wiki.datalink.com.gr/presentation/index.html"}]}</script>
 <script>window.MARS={prefix:"../",ga:"G-KCCTD6YZNS"};</script>
-<link rel="stylesheet" href="../assets/presentation.css?v=c9fb73e8">
-<script src="../assets/presentation.js?v=131470cf" defer></script>
+<link rel="stylesheet" href="../assets/presentation.css?v=f128be8c">
+<script src="../assets/presentation.js?v=605be01a" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a>
@@ -201,10 +201,10 @@
       <div class="p-eyebrow">Επίδειξη</div>
       <h2>Δείτε το MARS με τις δικές σας ερωτήσεις</h2>
       <p class="p-sub">Φέρτε τρεις ερωτήσεις της επιχείρησής σας και ζητήστε να τις δείτε στην επίδειξη.
-      Συμπληρώστε τη φόρμα και η Datalink θα επικοινωνήσει μαζί σας.</p>
+      Συμπληρώστε τη φόρμα και πατήστε το κουμπί: ανοίγει έτοιμο email προς τη Datalink, που το στέλνετε εσείς.</p>
       <ul class="p-check light"><li>Με δεδομένα SoftOne</li><li>Στον browser, χωρίς εγκατάσταση</li><li>Οι απαντήσεις στις δικές σας ερωτήσεις</li></ul>
     </div>
-    <form class="p-form rv" id="demo-form" data-endpoint="https://formsubmit.co/ajax/support@datalink.com.gr" novalidate>
+    <form class="p-form rv" id="demo-form" data-email="support@datalink.com.gr" novalidate>
       <div class="f-row">
         <label>Ονοματεπώνυμο *<input name="name" autocomplete="name" required></label>
         <label>Εταιρεία *<input name="company" autocomplete="organization" required></label>
@@ -214,10 +214,10 @@
         <label>Τηλέφωνο<input name="phone" type="tel" autocomplete="tel"></label>
       </div>
       <label>Τρεις ερωτήσεις που θέλετε να δείτε<textarea name="questions" rows="4" placeholder="π.χ. Ποιοι πελάτες φέρνουν το 80% του τζίρου;"></textarea></label>
-      <input class="f-hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label class="f-consent"><input type="checkbox" name="consent" required><span>Συμφωνώ να χρησιμοποιηθούν τα στοιχεία μου για
         επικοινωνία σχετικά με την επίδειξη, όπως περιγράφει η <a href="../privacy.html#demo-form">πολιτική απορρήτου</a>.</span></label>
-      <button class="p-btn p-btn-main" type="submit">Ζητήστε επίδειξη</button>
+      <button class="p-btn p-btn-main" type="submit">Ζητήστε επίδειξη ✉</button>
+      <p class="f-note">Ανοίγει το πρόγραμμα email σας με έτοιμο μήνυμα προς <a href="mailto:support@datalink.com.gr">support@datalink.com.gr</a>.</p>
       <p class="f-msg" role="status" aria-live="polite"></p>
     </form>
   </div>

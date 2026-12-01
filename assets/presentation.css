@@ -164,6 +164,7 @@
 .p-form .p-btn{justify-content:center;width:100%}
 .p-form .p-btn[disabled]{opacity:.6;cursor:wait;transform:none}
 .f-msg{font-size:14.5px;min-height:1px}
+.f-note{font-size:13px;color:var(--text-subtlest);text-align:center;margin-top:-4px!important}
 .f-msg.ok{padding:14px 16px;border-radius:10px;background:var(--green-bg);color:#164B35;font-weight:600}
 .f-msg.err{color:var(--bad);font-weight:600}
 

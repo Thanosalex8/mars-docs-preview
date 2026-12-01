@@ -1,4 +1,4 @@
-/* Σελίδα «Παρουσίαση»: εμφάνιση στην κύλιση, καρτέλες ρόλων, φόρμα επίδειξης. */
+/* Σελίδα «Παρουσίαση»: εμφάνιση στην κύλιση, καρτέλες ρόλων, φόρμα επίδειξης (ανοίγει έτοιμο email). */
 (function () {
   "use strict";
 
@@ -37,7 +37,7 @@
   // ---------- φόρμα επίδειξης ----------
   var form = document.getElementById("demo-form");
   if (!form) return;
-  var msg = form.querySelector(".f-msg"), btn = form.querySelector("button[type=submit]");
+  var msg = form.querySelector(".f-msg");
   var say = function (text, cls) { msg.textContent = text; msg.className = "f-msg " + (cls || ""); };
   form.addEventListener("submit", function (e) {
     e.preventDefault();
@@ -54,26 +54,29 @@
       return;
     }
     var v = function (n) { return form.elements[n].value.trim(); };
-    var data = {
-      "Ονοματεπώνυμο": v("name"), "Εταιρεία": v("company"), "Email": v("email"), "Τηλέφωνο": v("phone"),
-      "Ερωτήσεις για την επίδειξη": v("questions"),
-      _subject: "MARS: αίτημα επίδειξης από " + v("company"), _replyto: v("email"), _template: "table",
-      _captcha: "false", _honey: form.elements._honey.value
-    };
-    btn.disabled = true;
-    say("Αποστολή…");
-    fetch(form.getAttribute("data-endpoint"), {
-      method: "POST", headers: {"Content-Type": "application/json", "Accept": "application/json"}, body: JSON.stringify(data)
-    }).then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return r.ok && String(j.success) !== "false"; }); })
-      .then(function (ok) {
-        if (!ok) throw new Error();
-        form.reset();
-        say("Ευχαριστούμε! Λάβαμε το αίτημά σας και θα επικοινωνήσουμε σύντομα μαζί σας.", "ok");
-        if (window.gtag) window.gtag("event", "generate_lead", {form: "demo"});
-      })
-      .catch(function () {
-        say("Δεν στάλθηκε. Δοκιμάστε ξανά σε λίγο ή γράψτε μας στο support@datalink.com.gr.", "err");
-      })
-      .then(function () { btn.disabled = false; });
+    var to = form.getAttribute("data-email");
+    var subject = "MARS: αίτημα επίδειξης από " + v("company");
+    var body = [
+      "Καλησπέρα σας,", "",
+      "Θα ήθελα μια επίδειξη του MARS.", "",
+      "Ονοματεπώνυμο: " + v("name"),
+      "Εταιρεία: " + v("company"),
+      "Email: " + v("email"),
+      "Τηλέφωνο: " + (v("phone") || "-"), "",
+      "Ερωτήσεις που θέλω να δω στην επίδειξη:",
+      v("questions") || "-", "",
+      "(Από τη σελίδα Παρουσίαση του M.A.R.S. Wiki)"
+    ].join("\r\n");
+    var href = "mailto:" + to + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+    window.location.href = href;  // ανοίγει το πρόγραμμα email του επισκέπτη, που στέλνει το μήνυμα ο ίδιος
+    msg.className = "f-msg ok";
+    msg.innerHTML = "";
+    msg.appendChild(document.createTextNode("Άνοιξε το πρόγραμμα email σας με έτοιμο μήνυμα. Πατήστε «Αποστολή» εκεί για να φτάσει το αίτημα. Αν δεν άνοιξε, "));
+    var a = document.createElement("a");
+    a.href = href;
+    a.textContent = "πατήστε εδώ";
+    msg.appendChild(a);
+    msg.appendChild(document.createTextNode(" ή γράψτε μας στο " + to + "."));
+    if (window.gtag) window.gtag("event", "generate_lead", {form: "demo", method: "mailto"});
   });
 })();
