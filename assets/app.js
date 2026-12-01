@@ -109,6 +109,46 @@
     follow();
   }
 
+  // ---------- Οθόνες: το αριστερό μενού ακολουθεί την κύλιση ----------
+  var shots = Array.prototype.slice.call(document.querySelectorAll(".gallery figure[id]"));
+  if (shots.length) {
+    var menu = document.querySelector(".sidebar"), cur = null, picked = null;
+    var mark_shot = function () {
+      // τρέχουσα: η πρώτη εικόνα που φαίνεται· όποια διαλέξατε από το μενού μένει ώσπου να κυλήσετε
+      var fig = picked || shots.filter(function (f) { return f.getBoundingClientRect().bottom > 200; })[0];
+      if (!picked && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) fig = shots[shots.length - 1];
+      if (!fig || fig === cur) return;
+      cur = fig;
+      var link = null;
+      menu.querySelectorAll("a.side-art").forEach(function (l) {
+        var on = l.getAttribute("href") === "#" + fig.id;
+        l.classList.toggle("current", on);
+        if (on) { link = l; l.setAttribute("aria-current", "true"); } else l.removeAttribute("aria-current");
+      });
+      if (!link) return;
+      menu.querySelectorAll("details").forEach(function (d) { d.open = d.contains(link); });
+      var area = menu.getBoundingClientRect(), el = link.getBoundingClientRect();  // κυλάει μόνο το μενού
+      if (el.top < area.top + 40 || el.bottom > area.bottom - 40) menu.scrollTop += el.top - area.top - area.height / 3;
+    };
+    var pick = function () {
+      picked = shots.filter(function (f) { return "#" + f.id === location.hash; })[0] || null;
+      mark_shot();
+    };
+    ["wheel", "touchmove", "keydown", "mousedown"].forEach(function (n) {  // κύλιση από τον αναγνώστη
+      window.addEventListener(n, function (e) {
+        if (picked && !(e.target.closest && e.target.closest(".sidebar"))) { picked = null; mark_shot(); }
+      }, {passive: true});
+    });
+    menu.querySelectorAll("a.side-art").forEach(function (l) {  // ξανά κλικ στην ίδια διεύθυνση: χωρίς hashchange
+      l.addEventListener("click", function () { setTimeout(pick, 0); });
+    });
+    window.addEventListener("hashchange", pick);
+    window.addEventListener("scroll", mark_shot, {passive: true});
+    window.addEventListener("resize", mark_shot);
+    window.addEventListener("load", pick);
+    pick();
+  }
+
   // Κλείσιμο μενού στο κινητό μετά από επιλογή
   document.querySelectorAll(".sidebar a").forEach(function (a) {
     a.addEventListener("click", function () { document.body.classList.remove("nav-open"); });
