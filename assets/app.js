@@ -349,7 +349,8 @@
     box.querySelectorAll(".lb-nav").forEach(function (b) { b.hidden = list.length < 2; });
     box.classList.add("open");
     document.body.style.overflow = "hidden";
-    show(i, own ? own.href : location.href);
+    var art = img.closest("article[data-url]");  // Wiki 1 page: το άρθρο μέσα στο οποίο είναι η εικόνα
+    show(i, own ? own.href : art ? P + art.getAttribute("data-url") : location.href);
     box.focus({preventScroll: true});
   }
 

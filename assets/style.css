@@ -65,6 +65,14 @@ main{padding:28px 48px 64px;min-width:0}
 .sidebar summary:hover{background:var(--hover)}
 .sidebar details a{display:block;padding:5px 10px 5px 30px;border-radius:4px;color:var(--text-subtle)}
 .sidebar details a:hover{background:var(--hover);color:var(--text);text-decoration:none}
+.sidebar details a.side-art{display:flex;gap:6px;padding-left:10px}
+.side-num{flex:none;min-width:22px;text-align:right;font-variant-numeric:tabular-nums}
+.side-foot{margin-top:12px;padding-top:12px;border-top:1px solid var(--border-soft)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+article.doc[data-url]{scroll-margin-top:calc(var(--top) + 12px);margin-bottom:56px;padding-bottom:32px;border-bottom:1px solid var(--border)}
+.doc h2.one-title{font-size:29px;line-height:1.2;margin-top:0}
+.doc h4{font-size:14.5px;font-weight:653;margin:20px 0 6px}
+.doc h3[id],.doc h4[id]{scroll-margin-top:calc(var(--top) + 12px)}
 .sidebar details a.current{background:var(--blue-subtle);color:var(--blue-text);font-weight:600;box-shadow:inset 2px 0 0 var(--blue)}
 
 /* Περιεχόμενα σελίδας */
