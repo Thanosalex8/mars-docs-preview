@@ -211,7 +211,6 @@ section>h2{font-size:20px;font-weight:653;margin:28px 0 8px}
   .prevnext{grid-template-columns:1fr}
   .consent{flex-direction:column;align-items:stretch}
 }
-@media print{.topbar,.sidebar,.toc,.footer,.helpful,.prevnext,.consent{display:none!important}.layout{display:block}main{padding:0}}
 
 /* Οθόνες */
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(440px,100%),1fr));gap:16px}
@@ -256,3 +255,37 @@ section>h2{font-size:20px;font-weight:653;margin:28px 0 8px}
 @keyframes lb-bounce{0%,100%{transform:translateY(-6px)}50%{transform:translateY(6px)}}
 @media (prefers-reduced-motion:reduce){.lb-down{animation:none}}
 @media (max-width:900px){.lb-stage{padding:6px 4px}.lb-read{padding:0 34px}.lb-nav{width:28px}.lb-prev{left:3px}.lb-next{right:3px}}
+
+/* Κουμπί PDF (εκτύπωση του browser → «Αποθήκευση ως PDF») */
+.print-btn{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 12px;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);color:var(--text-subtle);font:inherit;font-weight:600;white-space:nowrap;cursor:pointer}
+.print-btn:hover{background:var(--hover);color:var(--text)}
+.print-btn[disabled]{opacity:.6;cursor:wait}
+.print-head,.print-only{display:none}
+@media (max-width:560px){.print-btn{padding:0 9px}}
+
+/* Χαρτί: Wiki, άρθρα, Οθόνες (η Παρουσίαση έχει δικούς της κανόνες στο presentation.css) */
+@page{size:A4;margin:14mm 14mm 16mm}
+@media print{
+  html,body{background:#fff}
+  body{font-size:10.5pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .topbar,.sidebar,.toc,.footer,.helpful,.prevnext,.consent,.crumbs,.skip,.lightbox,.no-print,.anchor,.related{display:none!important}
+  .print-only{display:block}
+  .print-head{display:block;font-size:9pt;color:var(--text-subtlest);border-bottom:1px solid var(--border);padding-bottom:6px;margin-bottom:14px}
+  .layout,.layout.has-sidebar,.layout.has-sidebar.has-toc{display:block;max-width:none}
+  main,.layout:not(.has-sidebar) main{padding:0;max-width:none}
+  .doc{max-width:none}
+  .doc h2.one-title{position:static;font-size:17pt;padding-top:0}
+  article.doc[data-url]{border-bottom:0;margin:0;padding:0}
+  article.doc[data-url]+article.doc[data-url]{break-before:page}
+  .doc h1,.doc h2,.doc h3,.doc h4{break-after:avoid}
+  .doc p,.doc li{font-size:10.5pt;orphans:3;widows:3}
+  .shot,.panel,tr,pre{break-inside:avoid}
+  .shot img{max-height:190mm;width:auto;max-width:100%;margin:0 auto;cursor:auto}
+  .table-wrap{overflow:visible}
+  .shot-todo{display:none}
+  /* Οθόνες: δύο ανά σελίδα, καμία κομμένη */
+  .gallery{display:block}
+  .gallery .shot{margin:0 0 8mm}
+  .gallery .shot img{aspect-ratio:auto;max-height:105mm;object-fit:contain}
+  .gallery .shot figcaption{font-size:11pt}
+}

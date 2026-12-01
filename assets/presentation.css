@@ -207,3 +207,46 @@
   .p-stats{grid-template-columns:minmax(0,1fr)}
   .p-stat+.p-stat{border-left:0;border-top:1px solid var(--border-soft)}
 }
+
+/* Χαρτί: οριζόντιο A4 σαν διαφάνειες, με τα χρώματα της σελίδας */
+@page{size:A4 landscape;margin:0}
+@media print{
+  .print-head{display:none!important}
+  .pres{-webkit-print-color-adjust:exact;print-color-adjust:exact;font-size:14px}
+  .pres .rv{opacity:1!important;transform:none!important;transition:none!important}
+  .p-sec{padding:44px 0;break-before:page}
+  .p-hero{padding-top:36px}
+  .p-hero-grid{grid-template-columns:minmax(0,9fr) minmax(0,11fr)}
+  .p-hero-shot{margin-right:0}
+  .p-hero-shot::before{display:none}
+  .frame-hero{transform:none}
+  .frame{box-shadow:0 0 0 1px rgba(9,30,66,.15)}
+  .p-cta,.p-form,.aud-tabs{display:none!important}
+  .p-aud{display:block}
+  .aud-panels{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .aud-panels h3{font-size:17px}.p-dark .p-check li{font-size:14px}.aud-panels .p-check{margin:10px 0 0;gap:6px}.p-dark .p-head{margin-bottom:20px}
+  .p-sec{box-sizing:border-box}
+  .p-dark,.p-final{min-height:100vh}  /* το σκούρο φόντο γεμίζει όλη τη σελίδα */
+  .p-faq summary{padding:14px 20px}.p-faq details p{padding:0 20px 14px}.p-faq{gap:8px}
+  .aud-panels [role=tabpanel],.aud-panels [role=tabpanel][hidden]{display:block!important;padding:18px 22px;min-height:0}
+  .p-contact{margin-top:20px;font-size:20px}
+  .proof+.proof{margin-top:40px}
+  .proof,.plague,.feat,.p-steps li,.p-faq details,.share-it,.p-stat{break-inside:avoid}
+  .p-faq summary::after{display:none}
+  .p-head{margin-bottom:28px}
+  /* Ο browser διαλέγει διάταξη από το μέγεθος χαρτιού των ρυθμίσεών του (συχνά όρθιο),
+     όχι από το @page: κρατάμε πάντα τη διάταξη υπολογιστή */
+  .p-wrap{padding:0 32px}
+  .p-split{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+  .p-share{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}
+  .proof{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px}
+  .proof.flip{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+  .proof.flip .proof-text{order:2}
+  .proof .frame img,.p-share .frame img{max-height:120mm;width:auto;max-width:100%;margin:0 auto}
+  .p-steps{grid-template-columns:repeat(3,1fr)}
+  .p-plagues{grid-template-columns:repeat(2,1fr);gap:14px}
+  .plague{padding:18px 22px;gap:10px}
+  .p-features{grid-template-columns:repeat(4,1fr);gap:10px}.feat{padding:14px 16px;gap:4px}.feat .fi{width:34px;height:34px;font-size:17px;margin-bottom:2px}
+  .p-stats{grid-template-columns:repeat(4,1fr);margin-top:36px}
+  .p-stat+.p-stat{border-left:1px solid var(--border-soft);border-top:0}
+}

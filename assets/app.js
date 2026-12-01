@@ -481,3 +481,42 @@
     img.addEventListener("click", function () { open(img); });
   });
 })();
+
+/* Κουμπί PDF: φορτώνει όλες τις εικόνες, ανοίγει τα κλειστά κομμάτια και μετά ανοίγει την εκτύπωση του browser,
+   όπου ο επισκέπτης διαλέγει «Αποθήκευση ως PDF». Με Ctrl/⌘+P γίνεται η ίδια προετοιμασία, χωρίς αναμονή. */
+(function () {
+  "use strict";
+  var opened = [];
+  var prep = function () {
+    document.querySelectorAll('main img[loading="lazy"]').forEach(function (img) { img.loading = "eager"; });
+    document.querySelectorAll("main details:not([open])").forEach(function (d) { d.open = true; opened.push(d); });
+    document.querySelectorAll(".pres .rv").forEach(function (el) { el.classList.add("in"); });
+  };
+  var loaded = function () {
+    var waits = Array.prototype.map.call(document.querySelectorAll("main img"), function (img) {
+      if (img.complete) return Promise.resolve();
+      return new Promise(function (ok) { img.addEventListener("load", ok); img.addEventListener("error", ok); });
+    });
+    var limit = new Promise(function (ok) { setTimeout(ok, 30000); });  // αργή σύνδεση: δεν περιμένουμε για πάντα
+    return Promise.race([Promise.all(waits), limit]);
+  };
+  window.addEventListener("beforeprint", prep);
+  window.addEventListener("afterprint", function () {
+    opened.forEach(function (d) { d.open = false; });
+    opened = [];
+  });
+  document.querySelectorAll("[data-print]").forEach(function (b) {
+    var label = b.innerHTML;
+    b.addEventListener("click", function () {
+      b.disabled = true;
+      b.textContent = "Ετοιμάζεται…";
+      prep();
+      loaded().then(function () {
+        b.disabled = false;
+        b.innerHTML = label;
+        if (window.gtag) window.gtag("event", "print_pdf", {page: location.pathname});
+        window.print();
+      });
+    });
+  });
+})();
