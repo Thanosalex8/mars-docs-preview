@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wiki | M.A.R.S. Wiki</title>
-<meta name="description" content="Όλα τα άρθρα του MARS, ανά θέμα και με τη σειρά.">
+<meta name="description" content="Όλα τα άρθρα του MARS σε μία σελίδα.">
 <link rel="canonical" href="https://mars-wiki.datalink.com.gr/manual/index.html">
-<meta name="robots" content="index,follow">
+<meta name="robots" content="noindex,follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="M.A.R.S. Wiki">
 <meta property="og:title" content="Wiki">
-<meta property="og:description" content="Όλα τα άρθρα του MARS, ανά θέμα και με τη σειρά.">
+<meta property="og:description" content="Όλα τα άρθρα του MARS σε μία σελίδα.">
 <meta property="og:url" content="https://mars-wiki.datalink.com.gr/manual/index.html">
 <meta property="og:locale" content="el_GR">
 <meta property="og:image" content="https://mars-wiki.datalink.com.gr/assets/og-image.png">
@@ -19,7 +19,7 @@
 <meta property="og:image:alt" content="M.A.R.S. Wiki">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=0a12c457">
+<link rel="stylesheet" href="../assets/style.css?v=dacbf273">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Αρχική", "item": "https://mars-wiki.datalink.com.gr/"}, {"@type": "ListItem", "position": 2, "name": "Wiki", "item": "https://mars-wiki.datalink.com.gr/manual/index.html"}]}</script>
 <script>window.MARS={prefix:"../",ga:"G-KCCTD6YZNS"};</script>
 </head>
@@ -28,17 +28,1590 @@
 <header class="topbar">
   <button class="burger" aria-label="Μενού" onclick="document.body.classList.toggle('nav-open')">☰</button>
   <a class="brand" href="../index.html"><span class="logo">M</span><span>M.A.R.S. <small>Wiki</small></span></a>
-  <nav class="tabs"><a class="tab" href="../index.html">Αρχική</a><a class="tab active" href="../manual/index.html">Wiki</a><a class="tab" href="../onepage/index.html">Wiki 1 page</a><a class="tab" href="../gallery/index.html">Φωτογραφίες</a><a class="tab" href="../presentation/index.html">Παρουσίαση</a></nav>
+  <nav class="tabs"><a class="tab" href="../index.html">Αρχική</a><a class="tab active" href="../manual/index.html">Wiki</a><a class="tab" href="../gallery/index.html">Φωτογραφίες</a><a class="tab" href="../presentation/index.html">Παρουσίαση</a></nav>
   <div class="search">
     <input id="q" type="search" placeholder="Αναζήτηση στο MARS…" autocomplete="off" aria-label="Αναζήτηση">
     <kbd>⌘K</kbd>
     <div id="results" class="results" role="listbox"></div>
   </div>
 </header>
-<div class="layout has-sidebar">
-<aside class="sidebar"><a class="side-home" href="../manual/index.html">📖 Wiki</a><a class="side-home" href="../onepage/index.html">📄 Wiki 1 page</a><details><summary>🚀 Πρώτα βήματα</summary><a class="side-art" href="../kb/getting-started.html"><span class="side-num">1.</span><span>Ξεκινώντας με το MARS</span></a><a class="side-art" href="../kb/concepts.html"><span class="side-num">2.</span><span>Βασικές έννοιες: διαστάσεις, αθροιστές, περίοδοι, φίλτρα</span></a><a class="side-art" href="../kb/glossary.html"><span class="side-num">3.</span><span>Γλωσσάρι του MARS</span></a></details><details><summary>🛠️ Φτιάχνω αναφορές</summary><a class="side-art" href="../kb/create-report.html"><span class="side-num">4.</span><span>Δημιουργία αναφοράς</span></a><a class="side-art" href="../kb/quick-options.html"><span class="side-num">5.</span><span>Γρήγορες επιλογές</span></a><a class="side-art" href="../kb/dimensions.html"><span class="side-num">6.</span><span>Διαστάσεις</span></a><a class="side-art" href="../kb/measures.html"><span class="side-num">7.</span><span>Αθροιστές</span></a><a class="side-art" href="../kb/date-periods.html"><span class="side-num">8.</span><span>Περίοδοι και δυναμικά χρονικά διαστήματα</span></a><a class="side-art" href="../kb/reference-date.html"><span class="side-num">9.</span><span>Οριακή ημερομηνία: η αναφορά όπως θα ήταν μια άλλη μέρα</span></a><a class="side-art" href="../kb/column-filters.html"><span class="side-num">10.</span><span>Φίλτρα ανά στήλη</span></a></details><details><summary>📈 Προχωρημένη ανάλυση</summary><a class="side-art" href="../kb/special-measures-rank-pareto.html"><span class="side-num">11.</span><span>Ειδικοί αθροιστές: Θέση, Ποσοστό, Pareto</span></a><a class="side-art" href="../kb/calculated-columns.html"><span class="side-num">12.</span><span>Υπολογισμένες στήλες</span></a><a class="side-art" href="../kb/custom-measures.html"><span class="side-num">13.</span><span>Εταιρικοί αθροιστές</span></a><a class="side-art" href="../kb/custom-dimensions.html"><span class="side-num">14.</span><span>Εταιρικές διαστάσεις</span></a><a class="side-art" href="../kb/ai-assistant.html"><span class="side-num">15.</span><span>AI Assistant: ρωτήστε την αναφορά σας</span></a></details><details><summary>📊 Δουλεύω με τα αποτελέσματα</summary><a class="side-art" href="../kb/numeric-filters-sorting.html"><span class="side-num">16.</span><span>Αριθμητικά φίλτρα και ταξινόμηση</span></a><a class="side-art" href="../kb/drill-down.html"><span class="side-num">17.</span><span>Drill-down: από τη σύνοψη στη λεπτομέρεια</span></a><a class="side-art" href="../kb/export-print.html"><span class="side-num">18.</span><span>Εξαγωγή και εκτύπωση</span></a><a class="side-art" href="../kb/bookmarks-mobile.html"><span class="side-num">19.</span><span>Σύνδεσμοι, σελιδοδείκτες και κινητό</span></a></details><details><summary>🗂️ Οργάνωση και ιστορικό</summary><a class="side-art" href="../kb/system-reports.html"><span class="side-num">20.</span><span>Αναφορές Συστήματος</span></a><a class="side-art" href="../kb/archiving-categories.html"><span class="side-num">21.</span><span>Αρχειοθέτηση και κατηγορίες αναφορών</span></a><a class="side-art" href="../kb/historical-reports.html"><span class="side-num">22.</span><span>Ιστορικές αναφορές</span></a></details><details><summary>💡 Σενάρια και απαντήσεις</summary><a class="side-art" href="../kb/use-cases.html"><span class="side-num">23.</span><span>Έτοιμα σενάρια: 10 αναφορές βήμα βήμα</span></a><a class="side-art" href="../kb/faq.html"><span class="side-num">24.</span><span>Συχνές ερωτήσεις</span></a></details><details><summary>🔐 Για διαχειριστές</summary><a class="side-art" href="../kb/roles.html"><span class="side-num">25.</span><span>Ρόλοι και δικαιώματα</span></a><a class="side-art" href="../kb/admin-guide.html"><span class="side-num">26.</span><span>Οδηγός διαχειριστή</span></a></details><details><summary>🧩 Για συνεργάτες και IT</summary><a class="side-art" href="../kb/technical-architecture.html"><span class="side-num">27.</span><span>MARS — Δεδομένα και πρόσβαση (για IT)</span></a></details><div class="side-foot"><a class="side-home" href="../gallery/index.html">🖼️ Φωτογραφίες</a><a class="side-home" href="../presentation/index.html">🎯 Παρουσίαση</a></div></aside>
-<main id="main"><nav class="crumbs" aria-label="Διαδρομή"><a href="../index.html">Αρχική</a></nav><h1 class="sr-only">Wiki</h1><section class="chapter"><h2>🚀 Πρώτα βήματα</h2><ol class="ch-list"><li><a href="../kb/getting-started.html"><span class="ch-num">1</span><span><strong>Ξεκινώντας με το MARS</strong><small>Τι είναι το MARS, πώς συνδέεστε, πώς κινείστε στις οθόνες και πώς βγάζετε την πρώτη σας αναφορά σε 5 βήματα.</small></span></a></li><li><a href="../kb/concepts.html"><span class="ch-num">2</span><span><strong>Βασικές έννοιες: διαστάσεις, αθροιστές, περίοδοι, φίλτρα</strong><small>Οι τέσσερις έννοιες πάνω στις οποίες στηρίζεται κάθε αναφορά του MARS, με απλά παραδείγματα από την καθημερινότητα μιας εμπορικής εταιρείας.</small></span></a></li><li><a href="../kb/glossary.html"><span class="ch-num">3</span><span><strong>Γλωσσάρι του MARS</strong><small>Οι όροι που συναντάτε στο MARS, με απλή εξήγηση, σε αλφαβητική σειρά.</small></span></a></li></ol></section><section class="chapter"><h2>🛠️ Φτιάχνω αναφορές</h2><ol class="ch-list"><li><a href="../kb/create-report.html"><span class="ch-num">4</span><span><strong>Δημιουργία αναφοράς</strong><small>Πώς φτιάχνετε τη δική σας αναφορά στο MARS. Ξεκινάτε από μια υπάρχουσα, αλλάζετε τις ρυθμίσεις και την αποθηκεύετε στις Αναφορές Χρήστη.</small></span></a></li><li><a href="../kb/quick-options.html"><span class="ch-num">5</span><span><strong>Γρήγορες επιλογές</strong><small>Τρέξτε μια αναφορά με άλλη διάσταση, άλλο φίλτρο, άλλες εταιρείες ή άλλη ημερομηνία, χωρίς να ανοίξετε τις ρυθμίσεις.</small></span></a></li><li><a href="../kb/dimensions.html"><span class="ch-num">6</span><span><strong>Διαστάσεις</strong><small>Τι είναι η 1η και η 2η διάσταση μιας αναφοράς, πώς τις επιλέγετε και πώς ορίζετε ταξινόμηση και συνθήκη γραμμών.</small></span></a></li><li><a href="../kb/measures.html"><span class="ch-num">7</span><span><strong>Αθροιστές</strong><small>Οι αθροιστές είναι τα νούμερα της αναφοράς. Βάζετε έως 10, ο καθένας με δική του περίοδο.</small></span></a></li><li><a href="../kb/date-periods.html"><span class="ch-num">8</span><span><strong>Περίοδοι και δυναμικά χρονικά διαστήματα</strong><small>Κάθε αθροιστής έχει δικό του διάστημα «Από – Έως». Με τις δυναμικές περιόδους και το «Πριν από έτη» η αναφορά ενημερώνεται μόνη της κάθε μέρα και συγκρίνει αυτόματα με προηγούμενα χρόνια.</small></span></a></li><li><a href="../kb/reference-date.html"><span class="ch-num">9</span><span><strong>Οριακή ημερομηνία: η αναφορά όπως θα ήταν μια άλλη μέρα</strong><small>Η Οριακή ημερομηνία κάνει όλες τις δυναμικές περιόδους της αναφοράς να υπολογίζονται σαν «σήμερα» να ήταν η μέρα που διαλέγετε.</small></span></a></li><li><a href="../kb/column-filters.html"><span class="ch-num">10</span><span><strong>Φίλτρα ανά στήλη</strong><small>Κάθε φίλτρο το εφαρμόζετε μόνο στις στήλες που θέλετε. Έτσι στην ίδια αναφορά συγκρίνετε, για παράδειγμα, τις συνολικές πωλήσεις ενός πωλητή με τις πωλήσεις μιας συγκεκριμένης κατηγορίας.</small></span></a></li></ol></section><section class="chapter"><h2>📈 Προχωρημένη ανάλυση</h2><ol class="ch-list"><li><a href="../kb/special-measures-rank-pareto.html"><span class="ch-num">11</span><span><strong>Ειδικοί αθροιστές: Θέση, Ποσοστό, Pareto</strong><small>Με ένα γράμμα μετά τον αθροιστή, μια στήλη δείχνει κατάταξη, ποσοστό επί του συνόλου, προοδευτικό άθροισμα ή ανάλυση Pareto 80-20.</small></span></a></li><li><a href="../kb/calculated-columns.html"><span class="ch-num">12</span><span><strong>Υπολογισμένες στήλες</strong><small>Μια στήλη μπορεί να δείχνει πράξη ανάμεσα σε αθροιστές: διαφορά, ποσοστό μεταβολής, μέση τιμή και ό,τι άλλο χρειάζεστε.</small></span></a></li><li><a href="../kb/custom-measures.html"><span class="ch-num">13</span><span><strong>Εταιρικοί αθροιστές</strong><small>Αθροιστές φτιαγμένοι ειδικά για τη δική σας εταιρεία, με τους δικούς σας κανόνες υπολογισμού. Εμφανίζονται μόνο στη δική σας εγκατάσταση.</small></span></a></li><li><a href="../kb/custom-dimensions.html"><span class="ch-num">14</span><span><strong>Εταιρικές διαστάσεις</strong><small>Διαστάσεις και φίλτρα φτιαγμένα για τη δική σας εταιρεία, ώστε να ομαδοποιείτε τα δεδομένα με τον δικό σας τρόπο.</small></span></a></li><li><a href="../kb/ai-assistant.html"><span class="ch-num">15</span><span><strong>AI Assistant: ρωτήστε την αναφορά σας</strong><small>Μέσα σε κάθε αναφορά υπάρχει βοηθός AI. Του κάνετε ερωτήσεις σε απλά ελληνικά και απαντά με κείμενο, πίνακα ή γράφημα. Μπορεί και να σας φτιάξει νέα αναφορά.</small></span></a></li></ol></section><section class="chapter"><h2>📊 Δουλεύω με τα αποτελέσματα</h2><ol class="ch-list"><li><a href="../kb/numeric-filters-sorting.html"><span class="ch-num">16</span><span><strong>Αριθμητικά φίλτρα και ταξινόμηση</strong><small>Κρατήστε μόνο τις γραμμές που σας ενδιαφέρουν (π.χ. τζίρος πάνω από 1.000) και ταξινομήστε με ένα κλικ, είτε στα αποτελέσματα είτε μόνιμα από τις ρυθμίσεις.</small></span></a></li><li><a href="../kb/drill-down.html"><span class="ch-num">17</span><span><strong>Drill-down: από τη σύνοψη στη λεπτομέρεια</strong><small>Σε αναφορά με δύο διαστάσεις, πατάτε μια γραμμή της 1ης διάστασης και βλέπετε από τι αποτελείται στη 2η.</small></span></a></li><li><a href="../kb/export-print.html"><span class="ch-num">18</span><span><strong>Εξαγωγή και εκτύπωση</strong><small>Στείλτε μια αναφορά σε Excel, PDF, εκτυπωτή ή στο πρόχειρο, με ένα κλικ από την οθόνη αποτελεσμάτων.</small></span></a></li><li><a href="../kb/bookmarks-mobile.html"><span class="ch-num">19</span><span><strong>Σύνδεσμοι, σελιδοδείκτες και κινητό</strong><small>Κάθε αναφορά έχει τον δικό της σύνδεσμο. Βάλτε τον σε σελιδοδείκτη, στείλτε τον σε συνάδελφο ή κάντε τον εικονίδιο στην αρχική οθόνη του κινητού σας.</small></span></a></li></ol></section><section class="chapter"><h2>🗂️ Οργάνωση και ιστορικό</h2><ol class="ch-list"><li><a href="../kb/system-reports.html"><span class="ch-num">20</span><span><strong>Αναφορές Συστήματος</strong><small>Οι Αναφορές Συστήματος είναι η έτοιμη βιβλιοθήκη του MARS. Τις τρέχετε όπως είναι ή τις χρησιμοποιείτε ως βάση για δικές σας.</small></span></a></li><li><a href="../kb/archiving-categories.html"><span class="ch-num">21</span><span><strong>Αρχειοθέτηση και κατηγορίες αναφορών</strong><small>Πώς οργανώνονται οι αναφορές στο MARS: Αναφορές Συστήματος, Χρήστη και Αρχείου, με ομάδες και αναζήτηση.</small></span></a></li><li><a href="../kb/historical-reports.html"><span class="ch-num">22</span><span><strong>Ιστορικές αναφορές</strong><small>Κάθε εκτέλεση αναφοράς καταγράφεται στις Αναφορές Αρχείου. Στις σημερινές βλέπετε όλα τα αποτελέσματα, ενώ από τη χθεσινή ημέρα και πριν μένουν τα σύνολα, όπως ήταν τότε.</small></span></a></li></ol></section><section class="chapter"><h2>💡 Σενάρια και απαντήσεις</h2><ol class="ch-list"><li><a href="../kb/use-cases.html"><span class="ch-num">23</span><span><strong>Έτοιμα σενάρια: 10 αναφορές βήμα βήμα</strong><small>Δέκα συνηθισμένες επιχειρησιακές ερωτήσεις και πώς στήνεται η αναφορά που τις απαντά.</small></span></a></li><li><a href="../kb/faq.html"><span class="ch-num">24</span><span><strong>Συχνές ερωτήσεις</strong><small>Απαντήσεις στις ερωτήσεις που κάνουν πιο συχνά οι χρήστες του MARS, από τη σύνδεση μέχρι τον AI Assistant.</small></span></a></li></ol></section><section class="chapter"><h2>🔐 Για διαχειριστές</h2><ol class="ch-list"><li><a href="../kb/roles.html"><span class="ch-num">25</span><span><strong>Ρόλοι και δικαιώματα</strong><small>Στο MARS, το τι βλέπει ο καθένας δεν εξαρτάται μόνο από τον ρόλο του. Εξαρτάται κυρίως από τους αθροιστές που του έχουν δοθεί και τα αυτόματα φίλτρα που τους συνοδεύουν. Έτσι ο ίδιος ρόλος δίνει «πωλητή», «διευθυντή» ή «οικονομικό».</small></span></a></li><li><a href="../kb/admin-guide.html"><span class="ch-num">26</span><span><strong>Οδηγός διαχειριστή</strong><small>Για τον διαχειριστή του MARS: εγκαταστάσεις, χρήστες, δικαιώματα, αυτόματα φίλτρα (data fencing), Groups διαστάσεων, εταιρικοί αθροιστές, Αναφορές Συστήματος και ρυθμίσεις AI.</small></span></a></li></ol></section><section class="chapter"><h2>🧩 Για συνεργάτες και IT</h2><ol class="ch-list"><li><a href="../kb/technical-architecture.html"><span class="ch-num">27</span><span><strong>MARS — Δεδομένα και πρόσβαση (για IT)</strong><small>Πού μένουν τα δεδομένα του MARS, ποιος βλέπει τι και τι στέλνεται στην υπηρεσία AI.</small></span></a></li></ol></section></main>
-
+<div class="layout has-sidebar has-toc">
+<aside class="sidebar"><a class="side-home" href="../manual/index.html">📖 Wiki</a><details><summary>🚀 Πρώτα βήματα</summary><a class="side-art" href="#getting-started"><span class="side-num">1.</span><span>Ξεκινώντας με το MARS</span></a><a class="side-art" href="#concepts"><span class="side-num">2.</span><span>Βασικές έννοιες: διαστάσεις, αθροιστές, περίοδοι, φίλτρα</span></a><a class="side-art" href="#glossary"><span class="side-num">3.</span><span>Γλωσσάρι του MARS</span></a></details><details><summary>🛠️ Φτιάχνω αναφορές</summary><a class="side-art" href="#create-report"><span class="side-num">4.</span><span>Δημιουργία αναφοράς</span></a><a class="side-art" href="#quick-options"><span class="side-num">5.</span><span>Γρήγορες επιλογές</span></a><a class="side-art" href="#dimensions"><span class="side-num">6.</span><span>Διαστάσεις</span></a><a class="side-art" href="#measures"><span class="side-num">7.</span><span>Αθροιστές</span></a><a class="side-art" href="#date-periods"><span class="side-num">8.</span><span>Περίοδοι και δυναμικά χρονικά διαστήματα</span></a><a class="side-art" href="#reference-date"><span class="side-num">9.</span><span>Οριακή ημερομηνία: η αναφορά όπως θα ήταν μια άλλη μέρα</span></a><a class="side-art" href="#column-filters"><span class="side-num">10.</span><span>Φίλτρα ανά στήλη</span></a></details><details><summary>📈 Προχωρημένη ανάλυση</summary><a class="side-art" href="#special-measures-rank-pareto"><span class="side-num">11.</span><span>Ειδικοί αθροιστές: Θέση, Ποσοστό, Pareto</span></a><a class="side-art" href="#calculated-columns"><span class="side-num">12.</span><span>Υπολογισμένες στήλες</span></a><a class="side-art" href="#custom-measures"><span class="side-num">13.</span><span>Εταιρικοί αθροιστές</span></a><a class="side-art" href="#custom-dimensions"><span class="side-num">14.</span><span>Εταιρικές διαστάσεις</span></a><a class="side-art" href="#ai-assistant"><span class="side-num">15.</span><span>AI Assistant: ρωτήστε την αναφορά σας</span></a></details><details><summary>📊 Δουλεύω με τα αποτελέσματα</summary><a class="side-art" href="#numeric-filters-sorting"><span class="side-num">16.</span><span>Αριθμητικά φίλτρα και ταξινόμηση</span></a><a class="side-art" href="#drill-down"><span class="side-num">17.</span><span>Drill-down: από τη σύνοψη στη λεπτομέρεια</span></a><a class="side-art" href="#export-print"><span class="side-num">18.</span><span>Εξαγωγή και εκτύπωση</span></a><a class="side-art" href="#bookmarks-mobile"><span class="side-num">19.</span><span>Σύνδεσμοι, σελιδοδείκτες και κινητό</span></a></details><details><summary>🗂️ Οργάνωση και ιστορικό</summary><a class="side-art" href="#system-reports"><span class="side-num">20.</span><span>Αναφορές Συστήματος</span></a><a class="side-art" href="#archiving-categories"><span class="side-num">21.</span><span>Αρχειοθέτηση και κατηγορίες αναφορών</span></a><a class="side-art" href="#historical-reports"><span class="side-num">22.</span><span>Ιστορικές αναφορές</span></a></details><details><summary>💡 Σενάρια και απαντήσεις</summary><a class="side-art" href="#use-cases"><span class="side-num">23.</span><span>Έτοιμα σενάρια: 10 αναφορές βήμα βήμα</span></a><a class="side-art" href="#faq"><span class="side-num">24.</span><span>Συχνές ερωτήσεις</span></a></details><details><summary>🔐 Για διαχειριστές</summary><a class="side-art" href="#roles"><span class="side-num">25.</span><span>Ρόλοι και δικαιώματα</span></a><a class="side-art" href="#admin-guide"><span class="side-num">26.</span><span>Οδηγός διαχειριστή</span></a></details><details><summary>🧩 Για συνεργάτες και IT</summary><a class="side-art" href="#technical-architecture"><span class="side-num">27.</span><span>MARS — Δεδομένα και πρόσβαση (για IT)</span></a></details><div class="side-foot"><a class="side-home" href="../gallery/index.html">🖼️ Φωτογραφίες</a><a class="side-home" href="../presentation/index.html">🎯 Παρουσίαση</a></div></aside>
+<main id="main"><nav class="crumbs" aria-label="Διαδρομή"><a href="../index.html">Αρχική</a></nav><h1 class="sr-only">Wiki</h1><article class="doc" id="getting-started" data-url="kb/getting-started.html"><h2 class="one-title"><a href="#getting-started" title="Στην αρχή του άρθρου">1. Ξεκινώντας με το MARS</a></h2><p class="lead">Τι είναι το MARS, πώς συνδέεστε, πώς κινείστε στις οθόνες και πώς βγάζετε την πρώτη σας αναφορά σε 5 βήματα.</p><h3 id="getting-started-s1">Τι είναι το MARS</h3>
+<p>Το MARS (My Advanced Reporting System) είναι ένα σύστημα αναφορών που δουλεύει πάνω στα δεδομένα του SoftOne σας. Δεν χρειάζεται να γράψετε κώδικα ούτε να ζητήσετε νέα αναφορά από το IT. Διαλέγετε τι θέλετε να δείτε και το MARS φτιάχνει την αναφορά.</p>
+<p>Κάθε αναφορά απαντά σε μια ερώτηση της μορφής:</p>
+<div class="panel panel-note"><span class="panel-icon">ℹ️</span><div><p>«Δείξε μου <strong>[αθροιστές]</strong> ανά <strong>[διάσταση]</strong>, για <strong>[περίοδο]</strong>, μόνο για <strong>[φίλτρα]</strong>.»</p></div></div>
+<p>Για παράδειγμα: «Δείξε μου την Καθαρή Αξία Πωλήσεων ανά πελάτη, φέτος και πέρυσι, μόνο για την ομάδα ειδών Χ».</p>
+<h3 id="getting-started-s2">Σύνδεση</h3>
+<ol>
+<li>Ανοίξτε τη διεύθυνση του MARS: <a href="https://marstechnology.gr">marstechnology.gr</a>.</li>
+<li>Γράψτε το <strong>Email</strong> και τον <strong>Κωδικό</strong> σας. Με το εικονίδιο «μάτι» δίπλα στον κωδικό βλέπετε τι πληκτρολογείτε.</li>
+<li>Το <strong>Να με θυμάσαι</strong> είναι τσεκαρισμένο από πριν, ώστε να μη σας ζητά κωδικό σε κάθε επίσκεψη. Αν ο υπολογιστής δεν είναι δικός σας, ξετσεκάρετέ το.</li>
+<li>
+<p>Πατήστε <strong>Είσοδος</strong>.</p>
+<figure class="shot" id="shot-S01"><img src="../media/shots/S01.png" alt="Οθόνη εισόδου: Email, Κωδικός, «Να με θυμάσαι», «Είσοδος», «Ξέχασα τον κωδικό μου» (χωρίς συμπληρωμένο κωδικό)" width="1604" height="675" loading="lazy"><figcaption>Οθόνη εισόδου: Email, Κωδικός, «Να με θυμάσαι», «Είσοδος», «Ξέχασα τον κωδικό μου» (χωρίς συμπληρωμένο κωδικό)</figcaption></figure>
+</li>
+<li>
+<p>Αν έχετε πρόσβαση σε περισσότερες από μία εγκαταστάσεις, εμφανίζεται η οθόνη <strong>Επιλέξτε εγκατάσταση</strong>. Πατήστε το κουμπί στη γραμμή της εγκατάστασης που θέλετε. Αν έχετε μόνο μία, πηγαίνετε κατευθείαν στη λίστα αναφορών.</p>
+<figure class="shot" id="shot-S02"><img src="../media/shots/S02.png" alt="Οθόνη «Επιλέξτε εγκατάσταση» με 2+ εγκαταστάσεις" width="1656" height="534" loading="lazy"><figcaption>Οθόνη «Επιλέξτε εγκατάσταση» με 2+ εγκαταστάσεις</figcaption></figure>
+</li>
+</ol>
+<p>Ξεχάσατε τον κωδικό; Πατήστε <strong>Ξέχασα τον κωδικό μου</strong> και ακολουθήστε τον σύνδεσμο που θα έρθει στο email σας. Ο σύνδεσμος ισχύει μόνο για λίγα λεπτά.</p>
+<h3 id="getting-started-s3">Πλοήγηση</h3>
+<p>Στο πάνω μέρος της οθόνης βλέπετε:</p>
+<ul>
+<li><strong>Το λογότυπο του MARS.</strong> Σας γυρίζει πάντα στη λίστα αναφορών.</li>
+<li><strong>Εγκατάσταση …</strong> Δείχνει σε ποια εγκατάσταση δουλεύετε. Πατήστε το για να αλλάξετε.</li>
+<li><strong>Default εταιρίες.</strong> Ορίζετε ποιες εταιρείες θα είναι επιλεγμένες από πριν σε κάθε αναφορά.</li>
+<li><strong>Αποσύνδεση.</strong></li>
+</ul>
+<p>Η κεντρική οθόνη είναι η <strong>λίστα αναφορών</strong>. Από εκεί:</p>
+<ul>
+<li>Με τα κουμπιά <strong>Αναφορές Συστήματος</strong> (οι έτοιμες), <strong>Αναφορές Χρήστη</strong> (οι δικές σας) και <strong>Αναφορές Αρχείου</strong> (οι παλιές εκτελέσεις) διαλέγετε ποιες αναφορές βλέπετε.</li>
+<li>Με τα κουμπιά <strong>Ομάδες Αναφορών</strong> και <strong>Λίστα Αναφορών</strong> διαλέγετε αν θα φαίνονται σε ομάδες ή σε απλή λίστα.</li>
+<li>Με τα κουμπιά <strong>Ανάπτυξη</strong> και <strong>Σύμπτυξη</strong> ανοίγετε ή κλείνετε όλες τις ομάδες.</li>
+<li>Με το πεδίο <strong>Αναζήτηση</strong> βρίσκετε μια αναφορά από το όνομα ή τον κωδικό της.</li>
+</ul>
+<figure class="shot" id="shot-S03"><img src="../media/shots/S03.png" alt="Λίστα αναφορών με τα κουμπιά κατηγορίας και εμφάνισης, την «Αναζήτηση» και ομάδες" width="1656" height="1024" loading="lazy"><figcaption>Λίστα αναφορών με τα κουμπιά κατηγορίας και εμφάνισης, την «Αναζήτηση» και ομάδες</figcaption></figure>
+<h3 id="getting-started-s4">Η πρώτη μου αναφορά σε 5 βήματα</h3>
+<ol>
+<li><strong>Βρείτε μια αναφορά.</strong> Στη λίστα, επιλέξτε <strong>Αναφορές Συστήματος</strong> και γράψτε στην <strong>Αναζήτηση</strong> μια λέξη, π.χ. «πωλήσεις».</li>
+<li><strong>Πατήστε πάνω της.</strong> Ανοίγει το παράθυρο <strong>Γρήγορες επιλογές</strong>.</li>
+<li><strong>Διαλέξτε εταιρεία.</strong> Βεβαιωθείτε ότι είναι επιλεγμένη τουλάχιστον μία εταιρεία από τη λίστα.</li>
+<li><strong>Αλλάξτε, αν θέλετε, τη διάσταση.</strong> Στο <strong>1η ΔΙΑΣΤΑΣΗ:</strong> διαλέξτε π.χ. πελάτες αντί για είδη. Αν δεν αλλάξετε τίποτα, η αναφορά τρέχει όπως είναι.</li>
+<li><strong>Πατήστε «Εμφάνιση Αναφοράς».</strong> Η αναφορά ανοίγει σε νέα καρτέλα (αν είναι τσεκαρισμένο το <strong>Ανοιγμα αναφοράς σε νέα σελίδα</strong>).</li>
+</ol>
+<p>Στην οθόνη αποτελεσμάτων μπορείτε να φιλτράρετε, να ταξινομήσετε, να κάνετε drill-down και να εξάγετε σε Excel ή PDF.</p>
+<figure class="shot" id="shot-S04"><img src="../media/shots/S04.png" alt="Παράθυρο «Γρήγορες επιλογές» μετά από κλικ σε αναφορά: εταιρείες, Ημ/νία αναφοράς, 1η/2η ΔΙΑΣΤΑΣΗ, ΦΙΛΤΡΟ, πράσινο «Εμφάνιση Αναφοράς», γρανάζι" width="1656" height="1137" loading="lazy"><figcaption>Παράθυρο «Γρήγορες επιλογές» μετά από κλικ σε αναφορά: εταιρείες, Ημ/νία αναφοράς, 1η/2η ΔΙΑΣΤΑΣΗ, ΦΙΛΤΡΟ, πράσινο «Εμφάνιση Αναφοράς», γρανάζι</figcaption></figure>
+<h3 id="getting-started-s5">Συμβουλές και συχνά λάθη</h3>
+<ul>
+<li><strong>«Παρακαλώ επιλέξτε τουλάχιστον μια εταιρεία».</strong> Δεν έχετε επιλέξει εταιρεία στις Γρήγορες επιλογές. Διαλέξτε μία και ξαναπατήστε.</li>
+<li><strong>Κάθε «Εμφάνιση Αναφοράς» κρατιέται.</strong> Τη βρίσκετε αργότερα στις <strong>Αναφορές Αρχείου</strong>, με τα αποτελέσματα όπως ήταν εκείνη τη στιγμή.</li>
+<li><strong>Θέλετε να κρατήσετε μια αναφορά όπως τη ρυθμίσατε;</strong> Από τα αποτελέσματα, πατήστε <strong>Προσθήκη σε Αναφορές Χρήστη</strong>. Θα τη βρίσκετε στις <strong>Αναφορές Χρήστη</strong>.</li>
+<li><strong>Βλέπετε λιγότερα δεδομένα από έναν συνάδελφο;</strong> Είναι φυσιολογικό. Ο διαχειριστής ορίζει τι βλέπει ο καθένας (π.χ. μόνο τις δικές του πωλήσεις).</li>
+</ul></article><article class="doc" id="concepts" data-url="kb/concepts.html"><h2 class="one-title"><a href="#concepts" title="Στην αρχή του άρθρου">2. Βασικές έννοιες: διαστάσεις, αθροιστές, περίοδοι, φίλτρα</a></h2><p class="lead">Οι τέσσερις έννοιες πάνω στις οποίες στηρίζεται κάθε αναφορά του MARS, με απλά παραδείγματα από την καθημερινότητα μιας εμπορικής εταιρείας.</p><h3 id="concepts-s1">Η αναφορά ως πίνακας</h3>
+<p>Κάθε αναφορά του MARS είναι ένας πίνακας:</p>
+<ul>
+<li><strong>Οι γραμμές</strong> είναι οι <strong>διαστάσεις</strong>: για ποιον ή για τι μιλάμε (πελάτες, είδη, πωλητές).</li>
+<li><strong>Οι στήλες</strong> είναι οι <strong>αθροιστές</strong>: τι μετράμε (αξία πωλήσεων, ποσότητα), ο καθένας για μια <strong>περίοδο</strong>.</li>
+<li><strong>Τα φίλτρα</strong> περιορίζουν τι μπαίνει στον υπολογισμό.</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Πελάτης (διάσταση)</th>
+<th>Καθαρή Αξία Πωλήσεων φέτος (αθροιστής + περίοδος)</th>
+<th>Καθαρή Αξία Πωλήσεων πέρυσι (ίδιος αθροιστής, άλλη περίοδος)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Πελάτης Α</td>
+<td>12.000</td>
+<td>10.000</td>
+</tr>
+<tr>
+<td>Πελάτης Β</td>
+<td>8.500</td>
+<td>9.200</td>
+</tr>
+<tr>
+<td><strong>Σύνολα</strong></td>
+<td><strong>20.500</strong></td>
+<td><strong>19.200</strong></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="concepts-s2">1. Διαστάσεις</h3>
+<p>Η διάσταση είναι <strong>ο τρόπος που ομαδοποιούνται τα δεδομένα</strong>. Αν διαλέξετε τη διάσταση των πελατών, κάθε γραμμή είναι ένας πελάτης. Αν διαλέξετε την εμπορική κατηγορία ειδών, κάθε γραμμή είναι μια κατηγορία.</p>
+<p>Μια αναφορά έχει:</p>
+<ul>
+<li><strong>Διάσταση 1</strong> (υποχρεωτική): η κύρια ομαδοποίηση.</li>
+<li><strong>Διάσταση 2</strong> (προαιρετική): μια δεύτερη ανάλυση μέσα σε κάθε γραμμή της πρώτης.</li>
+</ul>
+<p><strong>Παράδειγμα:</strong> Διάσταση 1 = πωλητής, Διάσταση 2 = πελάτες. Βλέπετε κάθε πωλητή και, αν πατήσετε πάνω του, τους πελάτες του.</p>
+<p>Παραδείγματα διαστάσεων: «Επωνυμίες-ΑΦΜ Συναλ_νων», «Εμπορικές Κατηγορίες Ειδών», «Πωλητής (Salesman) (Γραμμής)», «Ομάδες Ειδών». Υπάρχουν περίπου 290 διαστάσεις ανάλυσης και περίπου 530 φίλτρα, σε κατηγορίες όπως Πελάτες, Προμηθευτές, Αποθήκη, Στοιχεία Παραστατικών, Ημερομηνιακές διαστάσεις (Ετος, Τρίμηνο, Μήνας, Εβδομάδα, Ημέρα) και Λογαριασμοί Γενικής Λογιστικής.</p>
+<h3 id="concepts-s3">2. Αθροιστές</h3>
+<p>Ο αθροιστής είναι <strong>το νούμερο που υπολογίζεται</strong> για κάθε γραμμή: αξία, ποσότητα, κέρδος κ.λπ. Παράδειγμα: «Καθαρή Αξία Πωλήσεων».</p>
+<ul>
+<li>Σε μια αναφορά βάζετε <strong>έως 10 αθροιστές</strong>. Στην οθόνη λέγονται <strong>a1, a2, … a9, a0</strong>.</li>
+<li>Μπορείτε να βάλετε <strong>τον ίδιο αθροιστή δύο φορές</strong> με διαφορετική περίοδο (π.χ. φέτος και πέρυσι).</li>
+<li>Βλέπετε μόνο τους αθροιστές που σας έχει επιτρέψει ο διαχειριστής.</li>
+</ul>
+<p>Εκτός από τους απλούς, υπάρχουν και <strong>ειδικοί αθροιστές</strong>: Θέση (κατάταξη), Ποσοστό επί του συνόλου, Προοδευτικό άθροισμα, Προοδευτική ποσοστιαία συμμετοχή (Pareto).</p>
+<h3 id="concepts-s4">3. Περίοδοι (χρονικά διαστήματα)</h3>
+<p>Κάθε αθροιστής έχει <strong>δική του περίοδο</strong>, με <strong>Από</strong> και <strong>Έως</strong>. Έτσι, στην ίδια αναφορά έχετε φέτος, πέρυσι και τον προηγούμενο μήνα δίπλα δίπλα.</p>
+<p>Τρεις τρόποι να ορίσετε το Από και το Έως:</p>
+<ul>
+<li><strong>Δυναμική περίοδος</strong> από λίστα, π.χ. «Εναρξη Ετους», «Σήμερα», «Λήξη Ετους». Ενημερώνεται μόνη της κάθε μέρα.</li>
+<li><strong>Δυναμική περίοδος + «Πριν από έτη».</strong> Η ίδια περίοδος, πριν από 1, 2 ή περισσότερα χρόνια. Έτσι στήνεται το «πέρυσι σαν σήμερα».</li>
+<li><strong>Σταθερή ημερομηνία</strong> (κουμπί <strong>Επιλογή ημερομηνίας</strong>), π.χ. 01/01/2026. Δεν αλλάζει.</li>
+</ul>
+<p><strong>Οριακή ημερομηνία:</strong> αν τη συμπληρώσετε, όλες οι δυναμικές περίοδοι υπολογίζονται σαν «σήμερα» να ήταν εκείνη η μέρα. Έτσι ξανατρέχετε μια αναφορά όπως θα έβγαινε στο τέλος του προηγούμενου μήνα.</p>
+<h3 id="concepts-s5">4. Φίλτρα</h3>
+<p>Το φίλτρο <strong>περιορίζει τα δεδομένα</strong> που μετράνε. Διαλέγετε <strong>ποιο</strong> φίλτρο (π.χ. Ομάδες Ειδών) και <strong>ποιες τιμές</strong> (π.χ. δύο συγκεκριμένες ομάδες).</p>
+<p>Το ιδιαίτερο στο MARS: κάθε φίλτρο το εφαρμόζετε <strong>σε όποιες στήλες θέλετε</strong>. Μια στήλη μπορεί να δείχνει όλες τις πωλήσεις και η διπλανή μόνο μιας κατηγορίας, στην ίδια αναφορά.</p>
+<p>Υπάρχουν επίσης:</p>
+<ul>
+<li><strong>Αριθμητικά φίλτρα</strong> στα αποτελέσματα: «από» και «έως» για κάθε στήλη (κουμπί <strong>Εμφάνιση Φίλτρων</strong>) (π.χ. μόνο πελάτες με τζίρο πάνω από 1.000).</li>
+<li><strong>Συνθήκη γραμμών</strong> στις ρυθμίσεις: π.χ. «δείξε μόνο όσους πούλησαν φέτος περισσότερα από πέρυσι».</li>
+<li><strong>Αυτόματα φίλτρα δικαιωμάτων</strong> που ορίζει ο διαχειριστής. Π.χ. ένας πωλητής βλέπει μόνο τις δικές του πωλήσεις, χωρίς να κάνει τίποτα.</li>
+</ul>
+<h3 id="concepts-s6">5. Στήλες</h3>
+<p>Οι στήλες είναι <strong>αυτό που εμφανίζεται</strong> στην αναφορά. Συνήθως κάθε στήλη δείχνει έναν αθροιστή (π.χ. a1). Μπορεί όμως να δείχνει και <strong>πράξη</strong> ανάμεσα σε αθροιστές: π.χ. τη διαφορά φέτος μείον πέρυσι (a1-a2). Κάθε αναφορά έχει έως 10 στήλες.</p>
+<figure class="shot" id="shot-S28"><img src="../media/shots/S28.png" alt="Επικεφαλίδες στηλών με Από/Έως και στήλη με πράξη" width="1656" height="1049" loading="lazy"><figcaption>Επικεφαλίδες στηλών με Από/Έως και στήλη με πράξη</figcaption></figure></article><article class="doc" id="glossary" data-url="kb/glossary.html"><h2 class="one-title"><a href="#glossary" title="Στην αρχή του άρθρου">3. Γλωσσάρι του MARS</a></h2><p class="lead">Οι όροι που συναντάτε στο MARS, με απλή εξήγηση, σε αλφαβητική σειρά.</p><figure class="shot" id="shot-S56"><img src="../media/shots/S56.png" alt="Οι βασικοί όροι του MARS πάνω στην οθόνη αποτελεσμάτων" width="1656" height="1032" loading="lazy"><figcaption>Οι βασικοί όροι του MARS πάνω στην οθόνη αποτελεσμάτων</figcaption></figure>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Όρος</th>
+<th>Τι σημαίνει</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>a1 … a0</strong></td>
+<td>Οι 10 θέσεις αθροιστών μιας αναφοράς. Τις γράφετε στις στήλες και στις πράξεις (π.χ. a1-a2). Το a0 είναι ο 10ος αθροιστής.</td>
+</tr>
+<tr>
+<td><strong>AI Assistant</strong></td>
+<td>Βοηθός μέσα στην οθόνη αποτελεσμάτων. Του κάνετε ερωτήσεις σε απλά ελληνικά για τα δεδομένα της αναφοράς.</td>
+</tr>
+<tr>
+<td><strong>Αθροιστής</strong></td>
+<td>Το νούμερο που υπολογίζεται σε κάθε γραμμή, π.χ. «Καθαρή Αξία Πωλήσεων».</td>
+</tr>
+<tr>
+<td><strong>Ανάπτυξη / Σύμπτυξη</strong></td>
+<td>Ανοίγει ή κλείνει όλες τις ομάδες της λίστας ή όλες τις γραμμές της 2ης διάστασης.</td>
+</tr>
+<tr>
+<td><strong>Αναφορές Αρχείου</strong></td>
+<td>Όλες οι εκτελέσεις σας. Οι σημερινές με όλα τα αποτελέσματα, οι παλαιότερες με τα σύνολα της στιγμής που έτρεξαν.</td>
+</tr>
+<tr>
+<td><strong>Αναφορές Συστήματος</strong></td>
+<td>Οι έτοιμες αναφορές του συστήματος, κοινές για όλους.</td>
+</tr>
+<tr>
+<td><strong>Αναφορές Χρήστη</strong></td>
+<td>Οι προσωπικές σας αναφορές, αποθηκευμένες με τις δικές σας ρυθμίσεις. Τις βλέπετε μόνο εσείς.</td>
+</tr>
+<tr>
+<td><strong>Αριθμητικό φίλτρο (από / έως)</strong></td>
+<td>Κρατά μόνο γραμμές με τιμή μέσα σε ένα εύρος, π.χ. πάνω από 1.000.</td>
+</tr>
+<tr>
+<td><strong>Γρήγορες επιλογές</strong></td>
+<td>Το παράθυρο που ανοίγει όταν πατάτε μια αναφορά. Αλλάζετε διάσταση, φίλτρο, εταιρείες και ημερομηνία χωρίς να ανοίξετε τις ρυθμίσεις.</td>
+</tr>
+<tr>
+<td><strong>Γρήγορο Φίλτρο</strong></td>
+<td>Ένα φίλτρο που ορίζεται στην αναφορά και ζητά τιμή τη στιγμή της εκτέλεσης, π.χ. «ποιος πελάτης;».</td>
+</tr>
+<tr>
+<td><strong>Group διάστασης / φίλτρου</strong></td>
+<td>Μια λίστα διαστάσεων που έχει ετοιμάσει ο διαχειριστής, για να διαλέγετε γρήγορα στις Γρήγορες επιλογές.</td>
+</tr>
+<tr>
+<td><strong>Default εταιρίες</strong></td>
+<td>Οι εταιρείες που είναι επιλεγμένες από πριν όταν ανοίγετε μια αναφορά. Τις ορίζετε εσείς.</td>
+</tr>
+<tr>
+<td><strong>Διάσταση</strong></td>
+<td>Ο τρόπος ομαδοποίησης των γραμμών: πελάτες, είδη, πωλητές, κατηγορίες κ.λπ.</td>
+</tr>
+<tr>
+<td><strong>Διάσταση 1 / Διάσταση 2</strong></td>
+<td>Η κύρια ομαδοποίηση και η προαιρετική δεύτερη ανάλυση μέσα σε αυτήν.</td>
+</tr>
+<tr>
+<td><strong>Drill-down</strong></td>
+<td>Πατάτε μια γραμμή της 1ης διάστασης και βλέπετε την ανάλυσή της στη 2η διάσταση.</td>
+</tr>
+<tr>
+<td><strong>Δυναμική περίοδος</strong></td>
+<td>Περίοδος που ενημερώνεται μόνη της (π.χ. «από αρχή έτους έως σήμερα»), χωρίς να αλλάζετε ημερομηνίες.</td>
+</tr>
+<tr>
+<td><strong>Εγκατάσταση</strong></td>
+<td>Μία βάση SoftOne που συνδέεται με το MARS. Αν δουλεύετε σε περισσότερες, διαλέγετε στην είσοδο.</td>
+</tr>
+<tr>
+<td><strong>Εμφάνιση Αναφοράς</strong></td>
+<td>Το κουμπί που τρέχει την αναφορά με τα τρέχοντα δεδομένα.</td>
+</tr>
+<tr>
+<td><strong>Εταιρεία / Εταιρία</strong></td>
+<td>Εταιρεία μέσα στην εγκατάσταση SoftOne. Μια αναφορά μπορεί να καλύπτει μία ή περισσότερες.</td>
+</tr>
+<tr>
+<td><strong>Εταιρικός αθροιστής</strong></td>
+<td>Αθροιστής φτιαγμένος για τη δική σας εταιρεία. Δεν εμφανίζεται σε άλλους πελάτες.</td>
+</tr>
+<tr>
+<td><strong>Επανάληψη Συνόλου</strong></td>
+<td>Ειδικός αθροιστής που γράφει το σύνολο της στήλης σε κάθε γραμμή. Χρήσιμος σε πράξεις.</td>
+</tr>
+<tr>
+<td><strong>Θέση</strong></td>
+<td>Ειδικός αθροιστής: η κατάταξη της γραμμής (1η, 2η, …) με βάση έναν αθροιστή.</td>
+</tr>
+<tr>
+<td><strong>Λίστα Αναφορών</strong></td>
+<td>Εμφάνιση των αναφορών ως απλή λίστα, χωρίς ομάδες.</td>
+</tr>
+<tr>
+<td><strong>Μορφή στήλης</strong></td>
+<td>Πώς εμφανίζεται μια στήλη: Αξία, Διαφορά Αξιών, Ποσοστό, Διαφορά Ποσοστών, Θέση, Διαφορά Θέσεων, Ποσότητες, Διαφορά Ποσοτήτων.</td>
+</tr>
+<tr>
+<td><strong>Ομάδες Αναφορών</strong></td>
+<td>Εμφάνιση των αναφορών σε ομάδες ανά κατηγορίες αθροιστών (π.χ. πωλήσεις, αγορές).</td>
+</tr>
+<tr>
+<td><strong>Οριακή ημ/νία</strong></td>
+<td>Η ημερομηνία που θεωρείται «σήμερα» για όλες τις δυναμικές περιόδους της αναφοράς. Κενή = η σημερινή.</td>
+</tr>
+<tr>
+<td><strong>Pareto (80-20)</strong></td>
+<td>Ανάλυση που δείχνει ποιοι λίγοι πελάτες ή είδη φέρνουν το μεγαλύτερο μέρος του τζίρου. Στο MARS: Προοδευτική ποσοστιαία συμμετοχή.</td>
+</tr>
+<tr>
+<td><strong>Περίοδος (Από / Έως)</strong></td>
+<td>Το χρονικό διάστημα κάθε αθροιστή.</td>
+</tr>
+<tr>
+<td><strong>Πριν από έτη</strong></td>
+<td>Μετακινεί μια δυναμική περίοδο 1, 2 ή περισσότερα χρόνια πίσω.</td>
+</tr>
+<tr>
+<td><strong>Ποσοστό επί του συνόλου (% Συνόλου)</strong></td>
+<td>Ειδικός αθροιστής: πόσο τοις εκατό του συνόλου είναι η γραμμή.</td>
+</tr>
+<tr>
+<td><strong>Προοδευτικό άθροισμα</strong></td>
+<td>Ειδικός αθροιστής: το άθροισμα από την πρώτη γραμμή έως την τρέχουσα.</td>
+</tr>
+<tr>
+<td><strong>Προοδευτική ποσοστιαία συμμετοχή</strong></td>
+<td>Ειδικός αθροιστής: το προοδευτικό άθροισμα ως ποσοστό του συνόλου. Βάση της ανάλυσης Pareto.</td>
+</tr>
+<tr>
+<td><strong>Πράξη / Υπολογισμένη στήλη</strong></td>
+<td>Στήλη που υπολογίζεται από άλλους αθροιστές, π.χ. a1-a2 ή (a1-a2)/a2*100.</td>
+</tr>
+<tr>
+<td><strong>Ρυθμίσεις αναφοράς</strong></td>
+<td>Η οθόνη με όλες τις παραμέτρους μιας αναφοράς.</td>
+</tr>
+<tr>
+<td><strong>Σύνολα</strong></td>
+<td>Η γραμμή με τα σύνολα κάθε στήλης, πάνω και κάτω στον πίνακα.</td>
+</tr>
+<tr>
+<td><strong>Συνθήκη γραμμών</strong></td>
+<td>Κανόνας που κρατά μόνο τις γραμμές που τον ικανοποιούν, π.χ. a1&gt;a2.</td>
+</tr>
+<tr>
+<td><strong>Φίλτρο στήλης</strong></td>
+<td>Φίλτρο που εφαρμόζεται μόνο στις στήλες που διαλέγετε.</td>
+</tr>
+</tbody>
+</table></div></article><article class="doc" id="create-report" data-url="kb/create-report.html"><h2 class="one-title"><a href="#create-report" title="Στην αρχή του άρθρου">4. Δημιουργία αναφοράς</a></h2><p class="lead">Πώς φτιάχνετε τη δική σας αναφορά στο MARS. Ξεκινάτε από μια υπάρχουσα, αλλάζετε τις ρυθμίσεις και την αποθηκεύετε στις Αναφορές Χρήστη.</p><h3 id="create-report-s1">Τι κάνει</h3>
+<p>Στο MARS δεν ξεκινάτε από λευκή σελίδα. Ανοίγετε μια υπάρχουσα αναφορά (συνήθως μια από τις Αναφορές Συστήματος), αλλάζετε διαστάσεις, αθροιστές, περιόδους και φίλτρα, και την κρατάτε ως δική σας στις <strong>Αναφορές Χρήστη</strong>. Η αρχική αναφορά μένει όπως ήταν.</p>
+<h3 id="create-report-s2">Πότε το χρησιμοποιώ</h3>
+<p>Ο διευθυντής πωλήσεων θέλει κάθε Δευτέρα τις πωλήσεις ανά πωλητή, φέτος και πέρυσι, μόνο για δύο ομάδες ειδών. Τη στήνει μία φορά, την προσθέτει στις Αναφορές Χρήστη και από εκεί και πέρα την ανοίγει με ένα κλικ.</p>
+<h3 id="create-report-s3">Βήματα</h3>
+<h4 id="create-report-s4">Α. Ανοίξτε τις ρυθμίσεις</h4>
+<ol>
+<li>Στη λίστα αναφορών επιλέξτε <strong>Αναφορές Συστήματος</strong> και βρείτε μια αναφορά κοντά σε αυτό που θέλετε.</li>
+<li>Πατήστε πάνω της. Στο παράθυρο <strong>Γρήγορες επιλογές</strong> πατήστε το εικονίδιο με το γρανάζι, δίπλα στο <strong>Ανοιγμα αναφοράς σε νέα σελίδα</strong>.</li>
+<li>Ανοίγει η οθόνη ρυθμίσεων.</li>
+</ol>
+<figure class="shot" id="shot-S05"><img src="../media/shots/S05.png" alt="Ολόκληρη η οθόνη ρυθμίσεων (επισκόπηση ενοτήτων)" width="1656" height="1124" loading="lazy"><figcaption>Ολόκληρη η οθόνη ρυθμίσεων (επισκόπηση ενοτήτων)</figcaption></figure>
+<h4 id="create-report-s5">Β. Ορίστε τι θα δείχνει</h4>
+<ol start="4">
+<li><strong>Περιγραφή:</strong> δώστε ένα όνομα που θα αναγνωρίζετε, π.χ. «Πωλήσεις πωλητών φέτος-πέρυσι».</li>
+<li><strong>Εταιρία/ες:</strong> επιλέξτε μία ή περισσότερες εταιρείες.</li>
+<li>
+<p><strong>Διαστάσεις:</strong> η διάσταση ορίζει τι θα είναι κάθε γραμμή της αναφοράς (π.χ. πελάτης, μήνας, είδος). Πατήστε το κουμπί κάτω από <strong>Διάσταση 1</strong>. Στο παράθυρο <strong>Επιλέξτε Διάσταση 1</strong> γράψτε στην <strong>Αναζήτηση</strong> αυτό που ψάχνετε και πατήστε <strong>Επιλογή</strong> δίπλα του. Αν θέλετε δεύτερη ανάλυση, κάντε το ίδιο στη <strong>Διάσταση 2</strong>.</p>
+<figure class="shot" id="shot-S11"><img src="../media/shots/S11.png" alt="Παράθυρο «Επιλέξτε Διάσταση 1»" width="1656" height="1132" loading="lazy"><figcaption>Παράθυρο «Επιλέξτε Διάσταση 1»</figcaption></figure>
+</li>
+<li>
+<p><strong>Αθροιστές:</strong> ο αθροιστής είναι το νούμερο που υπολογίζεται σε κάθε γραμμή. Στη θέση <strong>Αθροιστής (a1)</strong> πατήστε το κουμπί του (σε κενή θέση γράφει <strong>Επιλέξτε αθροιστή</strong>). Στο παράθυρο <strong>Επιλέξτε Αθροιστή</strong> γράψτε στην <strong>Αναζήτηση</strong> και πατήστε <strong>Επιλογή</strong> δίπλα σε αυτόν που θέλετε, π.χ. «Καθαρή Αξία Πωλήσεων». Για να αδειάσετε τη θέση, πατήστε <strong>Καθαρισμός αθροιστή</strong>.</p>
+<figure class="shot" id="shot-S14"><img src="../media/shots/S14.png" alt="Παράθυρο «Επιλέξτε Αθροιστή»" width="1656" height="1150" loading="lazy"><figcaption>Παράθυρο «Επιλέξτε Αθροιστή»</figcaption></figure>
+</li>
+<li>
+<p><strong>Περίοδος:</strong> κάθε αθροιστής έχει δικό του διάστημα. Πατήστε το κουμπί <strong>Από</strong> (σε κενή θέση <strong>Επιλέξτε από</strong>) κάτω από τον αθροιστή. Στο παράθυρο πατήστε <strong>Επιλογή</strong> στην περίοδο που θέλετε, π.χ. <strong>Εναρξη Ετους</strong>, ή διαλέξτε σταθερή ημερομηνία. Κάντε το ίδιο στο <strong>Έως</strong>. Για σύγκριση με πέρυσι, βάλτε τον ίδιο αθροιστή στο <strong>Αθροιστής (a2)</strong> και, πριν πατήσετε <strong>Επιλογή</strong>, γράψτε <code>1</code> στο <strong>Πριν από έτη</strong> της ίδιας γραμμής, και στο Από και στο Έως.</p>
+<figure class="shot" id="shot-S15"><img src="../media/shots/S15.png" alt="Παράθυρο «Επιλέξτε Ημερομηνία ή Ημερομηνιακό Διάστημα Έναρξης» με τον αριθμό «1» στο «Πριν από έτη» της γραμμής «Εναρξη Ετους»" width="1656" height="1150" loading="lazy"><figcaption>Παράθυρο «Επιλέξτε Ημερομηνία ή Ημερομηνιακό Διάστημα Έναρξης» με τον αριθμό «1» στο «Πριν από έτη» της γραμμής «Εναρξη Ετους»</figcaption></figure>
+</li>
+<li>
+<p><strong>Στήλες:</strong> ορίζουν τι θα εμφανίζεται στην αναφορά. Σε κάθε στήλη γράφετε έναν αθροιστή ή μια πράξη. Στην <strong>1η Στήλη</strong> γράψτε <code>a1</code> και στη <strong>2η Στήλη</strong> <code>a2</code>. Για τη διαφορά, γράψτε <code>a1-a2</code> στην <strong>3η Στήλη</strong> και διαλέξτε μορφή <strong>Διαφορά Αξιών</strong>. Για το ποσοστό μεταβολής, γράψτε <code>100*(a1-a2)/abs[a2]</code> και διαλέξτε <strong>Διαφορά Ποσοστών</strong>. Το <code>abs[a2]</code> σημαίνει την τιμή του a2 χωρίς πρόσημο.</p>
+<figure class="shot" id="shot-S43"><img src="../media/shots/S43.png" alt="Πεδία στήλης με αθροιστή ή πράξη (a1, a2, a1-a2, ποσοστό μεταβολής)" width="1656" height="1080" loading="lazy"><figcaption>Πεδία στήλης με αθροιστή ή πράξη (a1, a2, a1-a2, ποσοστό μεταβολής)</figcaption></figure>
+<p><strong>Μορφή στήλης:</strong> το κουμπί κάτω από το πεδίο της στήλης (π.χ. <strong>Αξία</strong>) ορίζει πώς εμφανίζεται η τιμή. Πατήστε το και διαλέξτε: <strong>Αξία</strong>, <strong>Διαφορά Αξιών</strong>, <strong>Ποσοστό</strong>, <strong>Διαφορά Ποσοστών</strong>, <strong>Θέση</strong>, <strong>Διαφορά Θέσεων</strong>, <strong>Ποσότητες</strong> ή <strong>Διαφορά Ποσοτήτων</strong>.</p>
+<figure class="shot" id="shot-S44"><img src="../media/shots/S44.png" alt="Ανοιχτή λίστα μορφής στήλης (Αξία, Διαφορά Αξιών, Ποσοστό …)" width="1656" height="1072" loading="lazy"><figcaption>Ανοιχτή λίστα μορφής στήλης (Αξία, Διαφορά Αξιών, Ποσοστό …)</figcaption></figure>
+</li>
+<li>
+<p><strong>Φίλτρα στηλών</strong> (προαιρετικά): στο <strong>1ο Φίλτρο</strong> πατήστε <strong>Επιλέξτε φίλτρο</strong>, στο παράθυρο πατήστε <strong>Επιλογή</strong> δίπλα στο φίλτρο που θέλετε, μετά <strong>Επιλέξτε τιμές φίλτρου</strong>, και στο <strong>Εφαρμογή σε στήλες</strong> διαλέξτε σε ποιες στήλες ισχύει.</p>
+<p>Φίλτρα που το όνομά τους αρχίζει από <strong>X_</strong> δουλεύουν ανάποδα: οι τιμές που διαλέγετε <strong>εξαιρούνται</strong>. Π.χ. με το <strong>X_Εμπορικές Κατηγορίες Ειδών</strong> η στήλη δείχνει τα νούμερα χωρίς τις κατηγορίες που διαλέξατε. Με <strong>Καθαρισμός φίλτρου</strong> βγάζετε το φίλτρο από τη θέση.</p>
+<figure class="shot" id="shot-S22"><img src="../media/shots/S22.png" alt="Λίστα φίλτρων όπου φαίνονται φίλτρα «X_…» (εξαίρεσης)" width="1656" height="1160" loading="lazy"><figcaption>Λίστα φίλτρων όπου φαίνονται φίλτρα «X_…» (εξαίρεσης)</figcaption></figure>
+<p><strong>Τιμές φίλτρου:</strong> στο παράθυρο των τιμών τσεκάρετε όσες θέλετε (με την <strong>Αναζήτηση</strong> τις βρίσκετε πιο γρήγορα) και πατήστε <strong>Αποδοχή</strong>. Με <strong>Καθαρισμός</strong> ξετσεκάρονται όλες.</p>
+<figure class="shot" id="shot-S20"><img src="../media/shots/S20.png" alt="Παράθυρο τιμών φίλτρου με τσεκαρισμένες τιμές και το «Αποδοχή»" width="1656" height="1116" loading="lazy"><figcaption>Παράθυρο τιμών φίλτρου με τσεκαρισμένες τιμές και το «Αποδοχή»</figcaption></figure>
+<p><strong>Εφαρμογή σε στήλες:</strong> ανοίξτε το κάτω από το φίλτρο, τσεκάρετε τις στήλες (ή <strong>Επιλογή όλων</strong>) και πατήστε <strong>Πατήστε για εφαρμογή</strong>. Π.χ. με <strong>1, 2</strong> το φίλτρο ισχύει μόνο στην 1η και τη 2η στήλη. Με <strong>Καθαρισμός</strong> ξετσεκάρονται όλες.</p>
+<figure class="shot" id="shot-S21"><img src="../media/shots/S21.png" alt="Ανοιχτό «Εφαρμογή σε στήλες» με επιλεγμένες στήλες" width="1656" height="1116" loading="lazy"><figcaption>Ανοιχτό «Εφαρμογή σε στήλες» με επιλεγμένες στήλες</figcaption></figure>
+</li>
+<li>
+<p><strong>Ταξινόμηση</strong> (προαιρετικά): ορίζει με ποια σειρά βγαίνουν οι γραμμές. Πατήστε το κουμπί ταξινόμησης κάτω από τη <strong>Διάσταση 1</strong> και διαλέξτε: <strong>Διάσταση Α-&gt;Ω</strong> ή <strong>Ω-&gt;Α</strong> για αλφαβητική σειρά, ή <strong>Στήλη N Max-&gt;Min</strong> / <strong>Min-&gt;Max</strong> για σειρά με βάση τα νούμερα μιας στήλης (π.χ. <strong>Στήλη 1 Max-&gt;Min</strong> = πρώτες οι μεγαλύτερες τιμές).</p>
+<figure class="shot" id="shot-S12"><img src="../media/shots/S12.png" alt="Ανοιχτή λίστα «Επιλέξτε ταξινόμηση»" width="1656" height="1049" loading="lazy"><figcaption>Ανοιχτή λίστα «Επιλέξτε ταξινόμηση»</figcaption></figure>
+<p><strong>Συνθήκη γραμμών</strong> (προαιρετικά): στο πεδίο <strong>Επιλέξτε πράξη</strong> γράψτε ποιες γραμμές θέλετε να βγαίνουν. Παράδειγμα, με Διάσταση 1 τους πελάτες, Διάσταση 2 τις <strong>Μάρκες Ειδών</strong>, <code>a1</code> τις φετινές πωλήσεις (αρχή έτους έως σήμερα) και <code>a2</code> την ίδια περίοδο πέρυσι:</p>
+<ul>
+<li>Στη <strong>Διάσταση 1</strong> γράψτε <code>a1&gt;1000</code>: έρχονται μόνο οι πελάτες με φετινές πωλήσεις πάνω από 1.000 €.</li>
+<li>Στη <strong>Διάσταση 2</strong> γράψτε <code>(a1-a2)&gt;0</code>: μέσα σε κάθε πελάτη φαίνονται μόνο οι μάρκες με αύξηση σε σχέση με πέρυσι.</li>
+</ul>
+<figure class="shot" id="shot-S42"><img src="../media/shots/S42.png" alt="Πεδίο «Επιλέξτε πράξη» με συνθήκες στη Διάσταση 1 και στη Διάσταση 2" width="1656" height="1072" loading="lazy"><figcaption>Πεδίο «Επιλέξτε πράξη» με συνθήκες στη Διάσταση 1 και στη Διάσταση 2</figcaption></figure>
+</li>
+</ol>
+<h4 id="create-report-s6">Γ. Τρέξτε και κρατήστε την</h4>
+<ol start="12">
+<li>
+<p>Πατήστε <strong>Εμφάνιση Αναφοράς</strong>. Η αναφορά τρέχει και ανοίγουν τα αποτελέσματα.
+    Στην αναφορά που ήρθε υπάρχει το κουμπί <strong>Εμφάνιση Φίλτρων</strong>. Τα φίλτρα του είναι <strong>προσωρινά</strong>: αλλάζουν μόνο ό,τι βλέπετε στην οθόνη και δεν αποθηκεύονται. Για φίλτρο που θα ισχύει <strong>κάθε φορά</strong>, ορίστε το στις <strong>ρυθμίσεις</strong> (<strong>Φίλτρα στηλών</strong> ή συνθήκη γραμμών) και αποθηκεύστε την αναφορά. Δείτε «Αριθμητικά φίλτρα και ταξινόμηση».</p>
+</li>
+<li>
+<p>Αν σας κάνει, ανοίξτε το μενού ▼ πάνω αριστερά στα αποτελέσματα και πατήστε <strong>Προσθήκη σε Αναφορές Χρήστη</strong>.</p>
+<figure class="shot" id="shot-S07"><img src="../media/shots/S07.png" alt="Αποτελέσματα με ανοιχτό το μενού ▼ πάνω αριστερά (όλες οι επιλογές ορατές)" width="1656" height="1160" loading="lazy"><figcaption>Αποτελέσματα με ανοιχτό το μενού ▼ πάνω αριστερά (όλες οι επιλογές ορατές)</figcaption></figure>
+</li>
+<li>
+<p>Θα δείτε το μήνυμα «Δημιουργήθηκε αντίγραφο της εκτύπωσης στη λίστα των Αναφορών Χρήστη». Από εκεί πατήστε <strong>Μετάβαση στη λίστα των Αναφορών Χρήστη</strong> ή <strong>Μετάβαση στις ρυθμίσεις της Αναφοράς Χρήστη</strong>, αλλιώς <strong>Κλείσιμο</strong>.</p>
+<figure class="shot" id="shot-S08"><img src="../media/shots/S08.png" alt="Μήνυμα «Δημιουργήθηκε αντίγραφο της εκτύπωσης…» μετά το «Προσθήκη σε Αναφορές Χρήστη»" width="1656" height="1116" loading="lazy"><figcaption>Μήνυμα «Δημιουργήθηκε αντίγραφο της εκτύπωσης…» μετά το «Προσθήκη σε Αναφορές Χρήστη»</figcaption></figure>
+</li>
+</ol>
+<h4 id="create-report-s7">Δ. Αλλαγές αργότερα</h4>
+<ol start="15">
+<li>Ανοίξτε την αναφορά από τις <strong>Αναφορές Χρήστη</strong> και πηγαίνετε στις ρυθμίσεις.</li>
+<li>
+<p>Μόλις αλλάξετε ένα πεδίο, π.χ. μια συνθήκη γραμμών ή τη μορφή μιας στήλης, γίνεται πορτοκαλί και εμφανίζονται τα κουμπιά <strong>Αποθήκευση αλλαγών</strong> και <strong>Αναίρεση αλλαγών</strong>.</p>
+<figure class="shot" id="shot-S06"><img src="../media/shots/S06.png" alt="Αλλαγμένο πεδίο (πορτοκαλί) με τα κουμπιά «Αποθήκευση αλλαγών» και «Αναίρεση αλλαγών» ορατά" width="1656" height="1116" loading="lazy"><figcaption>Αλλαγμένο πεδίο (πορτοκαλί) με τα κουμπιά «Αποθήκευση αλλαγών» και «Αναίρεση αλλαγών» ορατά</figcaption></figure>
+</li>
+<li>
+<p>Πατήστε <strong>Αποθήκευση αλλαγών</strong> για να κρατήσετε τις αλλαγές, ή <strong>Αναίρεση αλλαγών</strong> για να γυρίσετε στην προηγούμενη μορφή.</p>
+</li>
+</ol>
+<h3 id="create-report-s8">Συμβουλές και συχνά λάθη</h3>
+<ul>
+<li><strong>Δεν βρίσκω κουμπί «Νέα αναφορά».</strong> Δεν υπάρχει. Ξεκινάτε πάντα από μια υπάρχουσα αναφορά.</li>
+<li><strong>Δεν βλέπω «Αποθήκευση αλλαγών» σε αναφορά συστήματος.</strong> Είναι φυσιολογικό. Οι αναφορές συστήματος αλλάζουν μόνο από τον διαχειριστή. Εσείς τρέχετε με τις αλλαγές σας και προσθέτετε το αποτέλεσμα στις Αναφορές Χρήστη.</li>
+<li><strong>Η «Εμφάνιση Αναφοράς» δεν αλλάζει την αποθηκευμένη αναφορά.</strong> Τρέχει με όσα βλέπετε στην οθόνη και γράφει μια εγγραφή στις <strong>Αναφορές Αρχείου</strong>. Για να αλλάξει η αναφορά χρήστη, πατήστε <strong>Αποθήκευση αλλαγών</strong>.</li>
+<li><strong>Ελληνικά γράμματα στις πράξεις.</strong> Αν γράψετε «α1», το MARS το μετατρέπει μόνο του σε «a1».</li>
+<li><strong>Δεν βλέπω τον αθροιστή που χρειάζομαι.</strong> Ίσως δεν σας έχει δοθεί πρόσβαση. Ζητήστε τον από τον διαχειριστή.</li>
+<li><strong>Μπορώ να ζητήσω από τον AI Assistant να μου φτιάξει την αναφορά;</strong> Ναι. Δείτε το άρθρο «AI Assistant».</li>
+</ul></article><article class="doc" id="quick-options" data-url="kb/quick-options.html"><h2 class="one-title"><a href="#quick-options" title="Στην αρχή του άρθρου">5. Γρήγορες επιλογές</a></h2><p class="lead">Τρέξτε μια αναφορά με άλλη διάσταση, άλλο φίλτρο, άλλες εταιρείες ή άλλη ημερομηνία, χωρίς να ανοίξετε τις ρυθμίσεις.</p><h3 id="quick-options-s1">Τι κάνει</h3>
+<p>Όταν πατάτε μια αναφορά στη λίστα, ανοίγει το παράθυρο <strong>Γρήγορες επιλογές</strong>. Από εκεί αλλάζετε τα πιο συχνά πράγματα: εταιρείες, ημερομηνία αναφοράς, 1η και 2η διάσταση, φίλτρο. Μετά πατάτε <strong>Εμφάνιση Αναφοράς</strong>. Η αρχική αναφορά δεν αλλάζει.</p>
+<h3 id="quick-options-s2">Πότε το χρησιμοποιώ</h3>
+<p>Έχετε την αναφορά «Πωλήσεις φέτος-πέρυσι» ανά πελάτη. Θέλετε για λίγο να δείτε τα ίδια νούμερα ανά εμπορική κατηγορία ειδών. Αλλάζετε το <strong>1η ΔΙΑΣΤΑΣΗ:</strong> και την τρέχετε. Δεν χρειάζεται νέα αναφορά.</p>
+<h3 id="quick-options-s3">Βήματα</h3>
+<ol>
+<li>
+<p>Στη λίστα αναφορών πατήστε πάνω στην αναφορά. Ανοίγει το παράθυρο <strong>Γρήγορες επιλογές</strong>.</p>
+<figure class="shot"><img src="../media/shots/S04.png" alt="Παράθυρο «Γρήγορες επιλογές» μετά από κλικ σε αναφορά: εταιρείες, Ημ/νία αναφοράς, 1η/2η ΔΙΑΣΤΑΣΗ, ΦΙΛΤΡΟ, πράσινο «Εμφάνιση Αναφοράς», γρανάζι" width="1656" height="1137" loading="lazy"><figcaption>Παράθυρο «Γρήγορες επιλογές» μετά από κλικ σε αναφορά: εταιρείες, Ημ/νία αναφοράς, 1η/2η ΔΙΑΣΤΑΣΗ, ΦΙΛΤΡΟ, πράσινο «Εμφάνιση Αναφοράς», γρανάζι</figcaption></figure>
+</li>
+<li>
+<p><strong>Εταιρείες:</strong> στη λίστα στο κέντρο, επιλέξτε μία ή περισσότερες εταιρείες. Οι <strong>Default εταιρίες</strong> σας είναι ήδη επιλεγμένες.</p>
+</li>
+<li><strong>Ημ/νία αναφοράς (προαιρετικό):</strong> αφήστε το κενό για «σήμερα» ή διαλέξτε μια παλαιότερη ημερομηνία. Η αναφορά θα βγει σαν να τρέχατε εκείνη τη μέρα.</li>
+<li><strong>1η ΔΙΑΣΤΑΣΗ:</strong> διαλέξτε άλλη διάσταση από τη λίστα, αν θέλετε.</li>
+<li>
+<p><strong>2η ΔΙΑΣΤΑΣΗ:</strong> διαλέξτε δεύτερη ανάλυση ή <strong>Χωρίς διάσταση 2</strong>.</p>
+<figure class="shot" id="shot-S53"><img src="../media/shots/S53.png" alt="Η ανοιχτή λίστα «2η ΔΙΑΣΤΑΣΗ» στις «Γρήγορες επιλογές»" width="1656" height="1061" loading="lazy"><figcaption>Η ανοιχτή λίστα «2η ΔΙΑΣΤΑΣΗ» στις «Γρήγορες επιλογές»</figcaption></figure>
+</li>
+<li>
+<p><strong>ΦΙΛΤΡΟ:</strong> αν θέλετε την αναφορά για μία μόνο τιμή (π.χ. έναν πελάτη), διαλέξτε το φίλτρο. Εμφανίζεται πίνακας τιμών. Πατήστε <strong>Επιλογή</strong> δίπλα στην τιμή που θέλετε. Αλλιώς αφήστε <strong>Χωρίς Φίλτρο</strong>.</p>
+</li>
+<li>Αφήστε ή βγάλτε το τσεκ από <strong>Άνοιγμα αναφοράς σε νέα σελίδα</strong>.</li>
+<li>Πατήστε <strong>Εμφάνιση Αναφοράς</strong>.</li>
+</ol>
+<p>Θέλετε περισσότερες αλλαγές; Πατήστε το εικονίδιο με το γρανάζι για να πάτε στις πλήρεις ρυθμίσεις, με τις εταιρείες που επιλέξατε.</p>
+<h3 id="quick-options-s4">Συμβουλές και συχνά λάθη</h3>
+<ul>
+<li><strong>Οι λίστες διαστάσεων είναι σύντομες.</strong> Δείχνουν τις διαστάσεις που έχει ετοιμάσει ο διαχειριστής για αυτή την αναφορά (Groups). Για οποιαδήποτε άλλη διάσταση, πηγαίνετε στις ρυθμίσεις.</li>
+<li><strong>«Παρακαλώ επιλέξτε τουλάχιστον μια εταιρεία».</strong> Επιλέξτε μία από τη λίστα εταιρειών.</li>
+<li><strong>Οι Αναφορές Αρχείου</strong> δεν ανοίγουν Γρήγορες επιλογές. Ανοίγουν κατευθείαν τα αποθηκευμένα αποτελέσματα.</li>
+<li>Κάθε εκτέλεση γράφεται στις <strong>Αναφορές Αρχείου</strong>.</li>
+</ul></article><article class="doc" id="dimensions" data-url="kb/dimensions.html"><h2 class="one-title"><a href="#dimensions" title="Στην αρχή του άρθρου">6. Διαστάσεις</a></h2><p class="lead">Τι είναι η 1η και η 2η διάσταση μιας αναφοράς, πώς τις επιλέγετε και πώς ορίζετε ταξινόμηση και συνθήκη γραμμών.</p><h3 id="dimensions-s1">Τι κάνει</h3>
+<p>Η διάσταση ορίζει <strong>τι είναι κάθε γραμμή</strong> της αναφοράς: ένας πελάτης, ένα είδος, ένας πωλητής, μια κατηγορία. Η <strong>Διάσταση 1</strong> είναι υποχρεωτική. Η <strong>Διάσταση 2</strong> είναι προαιρετική και αναλύει κάθε γραμμή της πρώτης.</p>
+<h3 id="dimensions-s2">Πότε το χρησιμοποιώ</h3>
+<ul>
+<li>Διάσταση 1 = «Πωλητής (Salesman) (Γραμμής)»: πόσα πούλησε κάθε πωλητής.</li>
+<li>Διάσταση 1 = πωλητής, Διάσταση 2 = «Επωνυμίες-ΑΦΜ Συναλ_νων»: σε ποιους πελάτες πούλησε κάθε πωλητής.</li>
+<li>Διάσταση 1 = «Εμπορικές Κατηγορίες Ειδών», Διάσταση 2 = «Ομάδες Ειδών»: ποιες ομάδες ειδών κρύβονται μέσα σε κάθε κατηγορία.</li>
+<li>Διάσταση 1 = «Ετος/Μήνας»: η εξέλιξη μήνα με μήνα. Υπάρχουν και Ετος, Εξάμηνο, Τρίμηνο, Μήνας, Εβδομάδα, Ημέρα.</li>
+</ul>
+<h3 id="dimensions-s3">Βήματα</h3>
+<ol>
+<li>Στις ρυθμίσεις της αναφοράς, στην ενότητα <strong>Διαστάσεις</strong>, πατήστε το κουμπί κάτω από <strong>Διάσταση 1</strong>.</li>
+<li>
+<p>Ανοίγει το <strong>Επιλέξτε Διάσταση 1</strong>, με στήλες <strong>Περιγραφή Διάστασης</strong>, <strong>Κωδικός</strong>, <strong>Κατηγορία</strong>.</p>
+<figure class="shot"><img src="../media/shots/S11.png" alt="Παράθυρο «Επιλέξτε Διάσταση 1»" width="1656" height="1132" loading="lazy"><figcaption>Παράθυρο «Επιλέξτε Διάσταση 1»</figcaption></figure>
+</li>
+<li>
+<p>Γράψτε στην <strong>Αναζήτηση</strong> για να βρείτε γρήγορα αυτό που θέλετε. Με το <strong>Δείξε … εγγραφές</strong> ορίζετε πόσες γραμμές φαίνονται. Με κλικ στον τίτλο μιας στήλης αλλάζετε τη σειρά της λίστας.</p>
+</li>
+<li>Πατήστε <strong>Επιλογή</strong> στη διάσταση που θέλετε.</li>
+<li>
+<p>Κάτω από τη διάσταση, στο <strong>Επιλέξτε ταξινόμηση</strong>, διαλέξτε τη σειρά των γραμμών: <strong>Διάσταση Α-&gt;Ω</strong>, <strong>Διάσταση Ω-&gt;Α</strong>, ή <strong>Στήλη N Max-&gt;Min / Min-&gt;Max</strong>.</p>
+<figure class="shot"><img src="../media/shots/S12.png" alt="Ανοιχτή λίστα «Επιλέξτε ταξινόμηση»" width="1656" height="1049" loading="lazy"><figcaption>Ανοιχτή λίστα «Επιλέξτε ταξινόμηση»</figcaption></figure>
+</li>
+<li>
+<p>Προαιρετικά, στο <strong>Επιλέξτε πράξη (πχ a1&gt;a2 and a3&gt;10)</strong> γράψτε μια συνθήκη για το ποιες γραμμές θα φαίνονται (βλ. «Αριθμητικά φίλτρα και ταξινόμηση»).</p>
+</li>
+<li>
+<p>Για δεύτερη ανάλυση, πατήστε <strong>Επιλέξτε διάσταση 2</strong> και κάντε τα ίδια. Για να τη βγάλετε, πατήστε <strong>Καθαρισμός διάστασης 2</strong> μέσα στο παράθυρο επιλογής.</p>
+<figure class="shot" id="shot-S54"><img src="../media/shots/S54.png" alt="Παράθυρο «Επιλέξτε Διάσταση 2»" width="1656" height="1105" loading="lazy"><figcaption>Παράθυρο «Επιλέξτε Διάσταση 2»</figcaption></figure>
+</li>
+</ol>
+<h3 id="dimensions-s4">Συμβουλές και συχνά λάθη</h3>
+<ul>
+<li><strong>Πόσες διαστάσεις υπάρχουν;</strong> Περίπου 290 διαστάσεις ανάλυσης και περίπου 530 φίλτρα, σε κατηγορίες όπως Ημερομηνιακές διαστάσεις, Στοιχεία Παραστατικών, Αποθήκη, Υπηρεσίες, Πάγια, Υλικά, Πελάτες, Προμηθευτές, Χρεώστες, Πιστωτές, Συναλλασσόμενοι, Χρηματικοί Λογαριασμοί, Έργα, Πρόσωπα/Εργαζόμενοι, Λογαριασμοί Γενικής Λογιστικής. Η στήλη <strong>Κατηγορία</strong> στο παράθυρο επιλογής δείχνει τον αριθμό της κατηγορίας όπου ανήκει η καθεμιά. Χρησιμοποιήστε την αναζήτηση αντί να ψάχνετε με το μάτι.</li>
+<li><strong>Η ταξινόμηση με τη 2η διάσταση</strong> εφαρμόζεται μέσα σε κάθε ομάδα της 1ης.</li>
+<li><strong>Χωρίς συνθήκη,</strong> το MARS κρύβει από μόνο του τις γραμμές όπου όλοι οι αθροιστές είναι μηδέν.</li>
+<li><strong>Ίδια διάσταση και στις δύο θέσεις</strong> δεν προσθέτει πληροφορία. Διαλέξτε δύο διαφορετικές.</li>
+<li><strong>Κάποιες διαστάσεις υπάρχουν μόνο για φίλτρα</strong> και δεν εμφανίζονται εδώ, και το αντίστροφο.</li>
+</ul></article><article class="doc" id="measures" data-url="kb/measures.html"><h2 class="one-title"><a href="#measures" title="Στην αρχή του άρθρου">7. Αθροιστές</a></h2><p class="lead">Οι αθροιστές είναι τα νούμερα της αναφοράς. Βάζετε έως 10, ο καθένας με δική του περίοδο.</p><h3 id="measures-s1">Τι κάνει</h3>
+<p>Ο αθροιστής υπολογίζει ένα ποσό για κάθε γραμμή: αξία πωλήσεων, ποσότητα, κέρδος κ.λπ. Παράδειγμα: «Καθαρή Αξία Πωλήσεων». Μια αναφορά έχει 10 θέσεις αθροιστών, με τα ονόματα <strong>a1</strong> έως <strong>a9</strong> και <strong>a0</strong>. Κάθε θέση έχει δικό της <strong>Από</strong> και <strong>Έως</strong>.</p>
+<h3 id="measures-s2">Πότε το χρησιμοποιώ</h3>
+<p>Θέλετε δίπλα δίπλα τις πωλήσεις φέτος, πέρυσι και τον τρέχοντα μήνα. Βάζετε τον ίδιο αθροιστή τρεις φορές (a1, a2, a3), με τρεις διαφορετικές περιόδους.</p>
+<h3 id="measures-s3">Βήματα</h3>
+<ol>
+<li>Στις ρυθμίσεις, στην ενότητα <strong>Αθροιστές</strong>, βρείτε τη θέση <strong>Αθροιστής (a1)</strong>.</li>
+<li>Πατήστε <strong>Επιλέξτε αθροιστή</strong>. Ανοίγει το <strong>Επιλέξτε Αθροιστή</strong> με τις στήλες <strong>Περιγραφή Αθροιστή</strong> και <strong>Κωδικός</strong>. Γράψτε στην <strong>Αναζήτηση</strong> για να βρείτε γρήγορα αυτόν που θέλετε.</li>
+<li>
+<p>Πατήστε <strong>Επιλογή</strong> στον αθροιστή που θέλετε.</p>
+<figure class="shot"><img src="../media/shots/S14.png" alt="Παράθυρο «Επιλέξτε Αθροιστή»" width="1656" height="1150" loading="lazy"><figcaption>Παράθυρο «Επιλέξτε Αθροιστή»</figcaption></figure>
+</li>
+<li>
+<p>Πατήστε <strong>Επιλέξτε από</strong> και ορίστε την αρχή της περιόδου.</p>
+</li>
+<li>Πατήστε <strong>Επιλέξτε έως</strong> και ορίστε το τέλος της περιόδου.</li>
+<li>Επαναλάβετε για τις επόμενες θέσεις (a2, a3 …) όσες χρειάζεστε.</li>
+<li>Στην ενότητα <strong>Στήλες</strong>, γράψτε σε κάθε στήλη ποιον αθροιστή θα δείχνει (π.χ. <code>a1</code>).</li>
+<li>Για να αδειάσετε μια θέση, ανοίξτε το <strong>Επιλέξτε Αθροιστή</strong> και πατήστε <strong>Καθαρισμός αθροιστή</strong>.</li>
+</ol>
+<figure class="shot" id="shot-S13"><img src="../media/shots/S13.png" alt="Ενότητα «Αθροιστές» με a1-a3 συμπληρωμένους και κενή θέση a4" width="1656" height="1093" loading="lazy"><figcaption>Ενότητα «Αθροιστές» με a1-a3 συμπληρωμένους και κενή θέση a4</figcaption></figure>
+<h3 id="measures-s4">Συμβουλές και συχνά λάθη</h3>
+<ul>
+<li><strong>Ο αθροιστής δεν φαίνεται αν δεν μπει σε στήλη.</strong> Η θέση a1 υπολογίζεται, αλλά για να εμφανιστεί πρέπει να γράψετε <code>a1</code> σε μία από τις <strong>Στήλες</strong>.</li>
+<li><strong>Βλέπετε μόνο όσους αθροιστές σας επιτρέπει ο διαχειριστής.</strong> Σε κάποιους μπορεί να έχει ορίσει και αυτόματο φίλτρο (π.χ. μόνο οι δικές σας πωλήσεις).</li>
+<li><strong>Ο κατάλογος αθροιστών</strong> έχει πάνω από 650 αθροιστές, σε κατηγορίες: Πωλήσεις, Αγορές, Εισπράξεις, Πληρωμές, Λοιπά Εσοδα &amp; Δαπάνες, Αποθήκη, Οικονομικά συναλλασσομένων, Γενική Λογιστική, Λογιστική Β' Κατηγορίας, Ελληνικά/Διεθνή Λογιστικά Πρότυπα, Αναλυτική Λογιστική, Πάγια, Μισθοδοσία, Ενέργειες (CRM), Εικόνα εταιρίας. Στις Πωλήσεις, για παράδειγμα, υπάρχουν ποσότητες, αξίες, ΦΠΑ, κόστος και κέρδος (π.χ. «Καθαρή Αξία Πωλήσεων», «Κέρδος (Αξία - (Μ.Τ.Κ Μήνα X Ποσ.1)) Πωλήσεων»). Επιπλέον, η εταιρεία σας μπορεί να έχει δικούς της <strong>εταιρικούς αθροιστές</strong>.</li>
+<li><strong>Ειδικοί αθροιστές</strong> (Θέση, Ποσοστό, Pareto) δεν είναι ξεχωριστές επιλογές της λίστας. Προκύπτουν από τη στήλη, π.χ. <code>a1t</code> για τη Θέση. Δείτε το σχετικό άρθρο.</li>
+</ul></article><article class="doc" id="date-periods" data-url="kb/date-periods.html"><h2 class="one-title"><a href="#date-periods" title="Στην αρχή του άρθρου">8. Περίοδοι και δυναμικά χρονικά διαστήματα</a></h2><p class="lead">Κάθε αθροιστής έχει δικό του διάστημα «Από – Έως». Με τις δυναμικές περιόδους και το «Πριν από έτη» η αναφορά ενημερώνεται μόνη της κάθε μέρα και συγκρίνει αυτόματα με προηγούμενα χρόνια.</p><h3 id="date-periods-s1">Τι κάνει</h3>
+<p>Για κάθε αθροιστή ορίζετε πότε ξεκινά (<strong>Από</strong>) και πότε τελειώνει (<strong>Έως</strong>) το διάστημα. Έχετε τρεις τρόπους:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Τρόπος</th>
+<th>Τι κάνει</th>
+<th>Παράδειγμα</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Δυναμική περίοδος</strong></td>
+<td>Διαλέγετε από λίστα μια περίοδο που υπολογίζεται μόνη της σε σχέση με το «σήμερα»</td>
+<td>«Εναρξη Ετους», «Σήμερα», «Λήξη Ετους»</td>
+</tr>
+<tr>
+<td><strong>Δυναμική περίοδος + Πριν από έτη</strong></td>
+<td>Η ίδια περίοδος, μετακινημένη προς τα πίσω. Γράφετε αριθμό: 1 = ένα έτος πριν, 5 = πέντε έτη πριν</td>
+<td>«Εναρξη Ετους», 1 έτος πριν</td>
+</tr>
+<tr>
+<td><strong>Σταθερή ημερομηνία</strong></td>
+<td>Μια συγκεκριμένη ημερομηνία που δεν αλλάζει</td>
+<td>01/01/2026</td>
+</tr>
+</tbody>
+</table></div>
+<p>Επειδή κάθε αθροιστής έχει τη δική του περίοδο, στην ίδια αναφορά βλέπετε φέτος, πέρυσι και πρόπερσι δίπλα δίπλα.</p>
+<h3 id="date-periods-s2">Πότε το χρησιμοποιώ</h3>
+<p>«Πέρυσι σαν σήμερα»: θέλετε να ξέρετε πώς πάτε φέτος σε σχέση με το ίδιο σημείο πέρυσι, όχι με όλη την περσινή χρονιά. Βάζετε:</p>
+<ul>
+<li>a1: από «Εναρξη Ετους» έως «Σήμερα».</li>
+<li>a2: από «Εναρξη Ετους» έως «Σήμερα», με <strong>Πριν από έτη = 1</strong> και στα δύο.</li>
+</ul>
+<p>Αύριο η αναφορά θα δείχνει μόνη της μία μέρα παραπάνω και στα δύο έτη.</p>
+<h3 id="date-periods-s3">Βήματα</h3>
+<ol>
+<li>Στις ρυθμίσεις, κάτω από τον αθροιστή (π.χ. <strong>Αθροιστής (a2)</strong>), πατήστε <strong>Επιλέξτε από</strong>.</li>
+<li>Ανοίγει το <strong>Επιλέξτε Ημερομηνία ή Ημερομηνιακό Διάστημα Έναρξης</strong>.</li>
+<li>Για <strong>σταθερή ημερομηνία:</strong> διαλέξτε ημερομηνία στο πεδίο δίπλα στο κουμπί <strong>Επιλογή ημερομηνίας</strong> και μετά πατήστε το κουμπί.</li>
+<li>
+<p>Για <strong>δυναμική περίοδο:</strong> βρείτε τη γραμμή στη στήλη <strong>Περιγραφή Ημερομ.Διαστήματος Έναρξης</strong>.
+   - Αν θέλετε προηγούμενο έτος, γράψτε πρώτα στη στήλη <strong>Πριν από έτη</strong> τον αριθμό των ετών (1, 2, …).
+   - Πατήστε <strong>Επιλογή</strong> στην ίδια γραμμή.</p>
+<figure class="shot"><img src="../media/shots/S15.png" alt="Παράθυρο «Επιλέξτε Ημερομηνία ή Ημερομηνιακό Διάστημα Έναρξης» με τον αριθμό «1» στο «Πριν από έτη» της γραμμής «Εναρξη Ετους»" width="1656" height="1150" loading="lazy"><figcaption>Παράθυρο «Επιλέξτε Ημερομηνία ή Ημερομηνιακό Διάστημα Έναρξης» με τον αριθμό «1» στο «Πριν από έτη» της γραμμής «Εναρξη Ετους»</figcaption></figure>
+</li>
+<li>
+<p>Πατήστε <strong>Επιλέξτε έως</strong> και κάντε τα ίδια στο <strong>Επιλέξτε Ημερομηνία ή Ημερομηνιακό Διάστημα Λήξης</strong>.</p>
+</li>
+<li>
+<p>Το κουμπί δείχνει πλέον, π.χ., «Από: … (1 έτος πριν)» και «Έως: … (1 έτος πριν)».</p>
+<figure class="shot" id="shot-S16"><img src="../media/shots/S16.png" alt="Κουμπιά Από/Έως μετά την επιλογή («Από: Εναρξη Ετους (1 έτος πριν)»)" width="1656" height="1036" loading="lazy"><figcaption>Κουμπιά Από/Έως μετά την επιλογή («Από: Εναρξη Ετους (1 έτος πριν)»)</figcaption></figure>
+</li>
+</ol>
+<h3 id="date-periods-s4">Συμβουλές και συχνά λάθη</h3>
+<ul>
+<li><strong>Βάλτε τα ίδια έτη και στο Από και στο Έως.</strong> Αν βάλετε «1 έτος πριν» μόνο στο Από, το διάστημα θα ξεκινά πέρυσι και θα τελειώνει φέτος.</li>
+<li><strong>Οι ημερομηνίες πρέπει να είναι μετά το 01/01/2000.</strong> Αλλιώς θα δείτε το μήνυμα «Παρακαλώ εισάγετε έγκυρη ημερομηνία μεγαλύτερη από 01/01/2000».</li>
+<li><strong>Η επικεφαλίδα της στήλης</strong> στα αποτελέσματα γράφει τις πραγματικές ημερομηνίες (Από / Έως). Έτσι ξέρετε πάντα τι διάστημα βλέπετε.</li>
+<li><strong>Σταθερή ημερομηνία = δεν αλλάζει ποτέ.</strong> Για αναφορές που θέλετε να ενημερώνονται, προτιμήστε δυναμική περίοδο.</li>
+<li><strong>Θέλετε όλη την αναφορά «σαν να ήταν» άλλη μέρα;</strong> Χρησιμοποιήστε την <strong>Οριακή ημ/νία</strong>.</li>
+</ul></article><article class="doc" id="reference-date" data-url="kb/reference-date.html"><h2 class="one-title"><a href="#reference-date" title="Στην αρχή του άρθρου">9. Οριακή ημερομηνία: η αναφορά όπως θα ήταν μια άλλη μέρα</a></h2><p class="lead">Η Οριακή ημερομηνία κάνει όλες τις δυναμικές περιόδους της αναφοράς να υπολογίζονται σαν «σήμερα» να ήταν η μέρα που διαλέγετε.</p><h3 id="reference-date-s1">Τι κάνει</h3>
+<p>Οι δυναμικές περίοδοι («από αρχή μήνα έως σήμερα», «αρχή έτους» κ.λπ.) υπολογίζονται συνήθως με βάση τη σημερινή ημερομηνία. Αν συμπληρώσετε <strong>Οριακή ημ/νία</strong>, υπολογίζονται με βάση εκείνη. Έτσι η ίδια αναφορά βγαίνει όπως θα έβγαινε εκείνη τη μέρα.</p>
+<h3 id="reference-date-s2">Πότε το χρησιμοποιώ</h3>
+<ul>
+<li>Είναι 5 του μήνα και θέλετε την εικόνα του τέλους του προηγούμενου μήνα, με τις ίδιες περιόδους που χρησιμοποιείτε κάθε μέρα. Βάζετε ως Οριακή ημ/νία την τελευταία μέρα του προηγούμενου μήνα.</li>
+<li>Θέλετε να δείτε πώς ήταν η κατάσταση στο τέλος του περσινού τριμήνου, χωρίς να αλλάξετε μία μία τις περιόδους.</li>
+</ul>
+<h3 id="reference-date-s3">Βήματα</h3>
+<p><strong>Από τη λίστα (Γρήγορες επιλογές):</strong></p>
+<ol>
+<li>Πατήστε την αναφορά στη λίστα.</li>
+<li>Στο <strong>Ημ/νία αναφοράς (προαιρετικό)</strong> διαλέξτε την ημερομηνία.</li>
+<li>Πατήστε <strong>Εμφάνιση Αναφοράς</strong>.</li>
+</ol>
+<p><strong>Από τις ρυθμίσεις:</strong></p>
+<ol>
+<li>Στην κεφαλίδα των ρυθμίσεων, συμπληρώστε το <strong>Οριακή ημ/νία</strong>.</li>
+<li>Πατήστε <strong>Εμφάνιση Αναφοράς</strong>.</li>
+<li>Για να την κρατήσετε σε μια αναφορά χρήστη, πατήστε <strong>Αποθήκευση αλλαγών</strong>.</li>
+</ol>
+<figure class="shot" id="shot-S17"><img src="../media/shots/S17.png" alt="Κεφαλίδα ρυθμίσεων με το «Οριακή ημ/νία» συμπληρωμένο και ανοιχτό ημερολόγιο" width="1656" height="1132" loading="lazy"><figcaption>Κεφαλίδα ρυθμίσεων με το «Οριακή ημ/νία» συμπληρωμένο και ανοιχτό ημερολόγιο</figcaption></figure>
+<h3 id="reference-date-s4">Συμβουλές και συχνά λάθη</h3>
+<ul>
+<li><strong>Επηρεάζει μόνο τις δυναμικές περιόδους.</strong> Οι σταθερές ημερομηνίες μένουν ίδιες.</li>
+<li><strong>Κενό πεδίο = σήμερα.</strong></li>
+<li><strong>Στις Αναφορές Συστήματος η Οριακή ημ/νία δεν αποθηκεύεται.</strong> Ισχύει για την εκτέλεση. Για να την κρατήσετε, φτιάξτε αναφορά χρήστη.</li>
+<li><strong>Η λίστα αναφορών</strong> δείχνει τη στήλη <strong>Οριακή Ημ/νία</strong>, για να ξέρετε ποιες αναφορές έχουν αποθηκευμένη ημερομηνία.</li>
+<li><strong>Η Οριακή ημ/νία δεν είναι «παλιά δεδομένα».</strong> Η αναφορά διαβάζει τα σημερινά δεδομένα του SoftOne για εκείνο το διάστημα. Αν στο μεταξύ καταχωρίστηκαν ή διορθώθηκαν παραστατικά, θα φανούν. Για τα σύνολα όπως ήταν τότε, ανοίξτε την εκτέλεση από τις <strong>Αναφορές Αρχείου</strong>.</li>
+</ul></article><article class="doc" id="column-filters" data-url="kb/column-filters.html"><h2 class="one-title"><a href="#column-filters" title="Στην αρχή του άρθρου">10. Φίλτρα ανά στήλη</a></h2><p class="lead">Κάθε φίλτρο το εφαρμόζετε μόνο στις στήλες που θέλετε. Έτσι στην ίδια αναφορά συγκρίνετε, για παράδειγμα, τις συνολικές πωλήσεις ενός πωλητή με τις πωλήσεις μιας συγκεκριμένης κατηγορίας.</p><h3 id="column-filters-s1">Τι κάνει</h3>
+<p>Μια αναφορά έχει έως <strong>10 φίλτρα στηλών</strong>. Για καθένα ορίζετε τρία πράγματα:</p>
+<ol>
+<li><strong>Ποιο φίλτρο:</strong> π.χ. «Ομάδες Ειδών».</li>
+<li><strong>Ποιες τιμές:</strong> π.χ. δύο συγκεκριμένες ομάδες.</li>
+<li><strong>Σε ποιες στήλες:</strong> π.χ. μόνο στη 2η και στην 4η.</li>
+</ol>
+<p>Οι στήλες που δεν διαλέξατε δεν επηρεάζονται. Αυτό είναι το «ανεξάρτητο φιλτράρισμα»: κάθε στήλη μπορεί να έχει τα δικά της φίλτρα.</p>
+<p><strong>Φίλτρα εξαίρεσης:</strong> στη λίστα φίλτρων, όσα το όνομά τους αρχίζει από <strong>X_</strong> δουλεύουν ανάποδα. Οι τιμές που διαλέγετε <strong>εξαιρούνται</strong> από τον υπολογισμό, αντί να κρατηθούν μόνο αυτές.</p>
+<figure class="shot"><img src="../media/shots/S22.png" alt="Λίστα φίλτρων όπου φαίνεται ένα φίλτρο «X_…» (εξαίρεσης)" width="1656" height="1160" loading="lazy"><figcaption>Λίστα φίλτρων όπου φαίνεται ένα φίλτρο «X_…» (εξαίρεσης)</figcaption></figure>
+<h3 id="column-filters-s2">Πότε το χρησιμοποιώ</h3>
+<ul>
+<li><strong>Σύνολο και μέρος δίπλα δίπλα:</strong> στήλη 1 = όλες οι πωλήσεις του πωλητή, στήλη 2 = πωλήσεις μόνο της ομάδας ειδών «Χ». Βλέπετε αμέσως τι ποσοστό του τζίρου του είναι η «Χ».</li>
+<li><strong>Πωλήσεις χωρίς συγκεκριμένα είδη:</strong> με ένα φίλτρο X_ στις ομάδες ειδών, η στήλη δείχνει τις πωλήσεις χωρίς αυτές τις ομάδες.</li>
+<li><strong>Δύο αγορές στην ίδια αναφορά:</strong> στήλη 1 με φίλτρο μία περιοχή, στήλη 2 με φίλτρο άλλη περιοχή.</li>
+</ul>
+<h3 id="column-filters-s3">Βήματα</h3>
+<ol>
+<li>Στις ρυθμίσεις, πηγαίνετε στην ενότητα <strong>Φίλτρα στηλών</strong>. Βλέπετε 10 θέσεις: <strong>1ο Φίλτρο/Τιμές/Στήλες</strong> έως <strong>10ο Φίλτρο/Τιμές/Στήλες</strong>.</li>
+<li>Στην 1η θέση πατήστε <strong>Επιλέξτε φίλτρο</strong>. Στο παράθυρο, με στήλες <strong>Περιγραφή Διάστασης</strong>, <strong>Κωδικός</strong>, <strong>Κατηγορία</strong>, γράψτε στην <strong>Αναζήτηση</strong> και πατήστε <strong>Επιλογή</strong> δίπλα στο φίλτρο που θέλετε.</li>
+<li>
+<p>Πατήστε <strong>Επιλέξτε τιμές φίλτρου</strong>. Τσεκάρετε τις τιμές που θέλετε και πατήστε <strong>Αποδοχή</strong>. Με <strong>Καθαρισμός</strong> ξετσεκάρονται όλες.</p>
+<figure class="shot"><img src="../media/shots/S20.png" alt="Παράθυρο τιμών φίλτρου με τσεκαρισμένες 2-3 τιμές και το «Αποδοχή»" width="1656" height="1116" loading="lazy"><figcaption>Παράθυρο τιμών φίλτρου με τσεκαρισμένες 2-3 τιμές και το «Αποδοχή»</figcaption></figure>
+</li>
+<li>
+<p>Ανοίξτε το <strong>Εφαρμογή σε στήλες</strong> και διαλέξτε τις στήλες (1-10). Με <strong>Επιλογή όλων</strong> διαλέγετε όλες. Πατήστε <strong>Πατήστε για εφαρμογή</strong>.</p>
+<figure class="shot"><img src="../media/shots/S21.png" alt="Ανοιχτό «Εφαρμογή σε στήλες» με επιλεγμένες στήλες" width="1656" height="1116" loading="lazy"><figcaption>Ανοιχτό «Εφαρμογή σε στήλες» με επιλεγμένες στήλες</figcaption></figure>
+</li>
+<li>
+<p>Πατήστε <strong>Εμφάνιση Αναφοράς</strong>.</p>
+</li>
+<li>Για να βγάλετε ένα φίλτρο, ανοίξτε το <strong>Επιλέξτε φίλτρο</strong> και πατήστε <strong>Καθαρισμός φίλτρου</strong>.</li>
+</ol>
+<figure class="shot" id="shot-S19"><img src="../media/shots/S19.png" alt="Ενότητα «Φίλτρα στηλών» με το 1ο φίλτρο συμπληρωμένο (όνομα φίλτρου + τιμές)" width="1656" height="1113" loading="lazy"><figcaption>Ενότητα «Φίλτρα στηλών» με το 1ο φίλτρο συμπληρωμένο (όνομα φίλτρου + τιμές)</figcaption></figure>
+<h3 id="column-filters-s4">Το Γρήγορο Φίλτρο</h3>
+<p>Στην ενότητα <strong>Γρήγορες Επιλογές</strong> των ρυθμίσεων υπάρχει το <strong>Γρήγορο Φίλτρο</strong>. Εκεί ορίζετε <strong>τύπο φίλτρου</strong> (<strong>Επιλέξτε τύπο φίλτρου</strong>) και στήλες (<strong>Εφαρμογή σε στήλες</strong>), χωρίς τιμή. Την τιμή τη διαλέγετε κάθε φορά που τρέχετε την αναφορά, από τις Γρήγορες επιλογές. Π.χ. μια αναφορά «Καρτέλα πελάτη» που ρωτά κάθε φορά ποιον πελάτη.</p>
+<h3 id="column-filters-s5">Συμβουλές και συχνά λάθη</h3>
+<ul>
+<li><strong>Ξεχάσατε το «Εφαρμογή σε στήλες»;</strong> Χωρίς επιλεγμένες στήλες, το φίλτρο δεν επηρεάζει καμία.</li>
+<li><strong>Πολλά φίλτρα στην ίδια στήλη</strong> ισχύουν όλα μαζί (π.χ. ομάδα ειδών Χ <strong>και</strong> περιοχή Υ).</li>
+<li><strong>Οι τιμές φίλτρου</strong> που βλέπετε αφορούν τις εταιρείες που έχετε επιλέξει στην αναφορά.</li>
+<li><strong>Η επικεφαλίδα κάθε στήλης</strong> γράφει ποια φίλτρα την επηρεάζουν. Αν δεν σας βγαίνουν τα νούμερα, κοιτάξτε πρώτα εκεί.</li>
+<li><strong>Φίλτρα που δεν βάλατε εσείς:</strong> ο διαχειριστής μπορεί να έχει ορίσει αυτόματα φίλτρα (π.χ. μόνο ο πωλητής σας). Αυτά ισχύουν πάντα.</li>
+</ul></article><article class="doc" id="special-measures-rank-pareto" data-url="kb/special-measures-rank-pareto.html"><h2 class="one-title"><a href="#special-measures-rank-pareto" title="Στην αρχή του άρθρου">11. Ειδικοί αθροιστές: Θέση, Ποσοστό, Pareto</a></h2><p class="lead">Με ένα γράμμα μετά τον αθροιστή, μια στήλη δείχνει κατάταξη, ποσοστό επί του συνόλου, προοδευτικό άθροισμα ή ανάλυση Pareto 80-20.</p><h3 id="special-measures-rank-pareto-s1">Τι κάνει</h3>
+<p>Σε κάθε στήλη γράφετε ποιον αθροιστή θα δείχνει, π.χ. <code>a1</code>. Αν προσθέσετε ένα γράμμα, παίρνετε έναν ειδικό υπολογισμό πάνω στον ίδιο αθροιστή:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Γράφετε</th>
+<th>Τι δείχνει</th>
+<th>Η επικεφαλίδα γράφει</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>a1</code></td>
+<td>Την τιμή</td>
+<td>… (a1)</td>
+</tr>
+<tr>
+<td><code>a1t</code></td>
+<td><strong>Θέση</strong>: 1 για τη μεγαλύτερη τιμή, 2 για την επόμενη κ.λπ.</td>
+<td>… (Θέση-a1)</td>
+</tr>
+<tr>
+<td><code>a1p</code></td>
+<td><strong>Ποσοστό επί του συνόλου</strong> της στήλης</td>
+<td>… (%Συνόλου-a1)</td>
+</tr>
+<tr>
+<td><code>a1c</code></td>
+<td><strong>Προοδευτικό άθροισμα</strong>, από την πρώτη γραμμή έως την τρέχουσα</td>
+<td>… (Προοδευτικό άθροισμα-a1)</td>
+</tr>
+<tr>
+<td><code>a1x</code></td>
+<td><strong>Προοδευτική ποσοστιαία συμμετοχή</strong>: το προοδευτικό άθροισμα ως % του συνόλου (Pareto)</td>
+<td>… (Προοδευτική %Συμμετοχη-a1)</td>
+</tr>
+<tr>
+<td><code>a1z</code></td>
+<td><strong>Επανάληψη Συνόλου</strong>: το σύνολο της στήλης σε κάθε γραμμή</td>
+<td>… (Επανάληψη Συνόλου-a1)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Το ίδιο ισχύει για όλους τους αθροιστές: <code>a2t</code>, <code>a3p</code>, <code>a0x</code> κ.λπ.</p>
+<h3 id="special-measures-rank-pareto-s2">Πότε το χρησιμοποιώ</h3>
+<ul>
+<li><strong>Αλλαγή κατάταξης πελατών:</strong> a1 = τζίρος φέτος, a2 = τζίρος πέρυσι. Στήλες <code>a1t</code> και <code>a2t</code>. Βλέπετε ότι ένας πελάτης έπεσε από την 5η στην 8η θέση.</li>
+<li><strong>Pareto 80-20:</strong> ταξινόμηση <strong>Στήλη 1 Max-&gt;Min</strong> και στήλη <code>a1x</code>. Οι πελάτες μέχρι το 80% είναι αυτοί που φέρνουν τα 4/5 του τζίρου.</li>
+<li><strong>Μερίδιο κατηγορίας:</strong> διάσταση εμπορική κατηγορία, στήλη <code>a1p</code>. Βλέπετε τι ποσοστό των πωλήσεων είναι κάθε κατηγορία.</li>
+</ul>
+<h3 id="special-measures-rank-pareto-s3">Βήματα</h3>
+<ol>
+<li>Στις ρυθμίσεις, στη <strong>Διάσταση 1</strong> διαλέξτε τι θα βγαίνει στις γραμμές (π.χ. <strong>Κωδικοί - Περιγραφές Υλικών(mtrl)</strong> για τα είδη).</li>
+<li>Βάλτε τον αθροιστή σε μία θέση (π.χ. <strong>Αθροιστής (a1)</strong>) με την περίοδό του.</li>
+<li>Στην ενότητα <strong>Στήλες</strong>, στο πεδίο <strong>Επιλέξτε αθροιστή/πράξη</strong> μιας στήλης, γράψτε π.χ. <code>a1t</code>.</li>
+<li>Από τη λίστα κάτω από το πεδίο διαλέξτε μορφή: <strong>Θέση</strong> για <code>t</code>, <strong>Ποσοστό</strong> για <code>p</code> και <code>x</code>, <strong>Αξία</strong> για <code>c</code> και <code>z</code>.</li>
+<li>Για Pareto και προοδευτικά, ορίστε ταξινόμηση στη διάσταση (π.χ. <strong>Στήλη 1 Max-&gt;Min</strong>), ώστε η σειρά να έχει νόημα.</li>
+<li>Πατήστε <strong>Εμφάνιση Αναφοράς</strong>.</li>
+</ol>
+<figure class="shot" id="shot-S27"><img src="../media/shots/S27.png" alt="Ρυθμίσεις (πάνω) και αποτέλεσμα (κάτω) με όλους τους ειδικούς αθροιστές" width="1656" height="2060" loading="lazy"><figcaption>Ρυθμίσεις (πάνω) και αποτέλεσμα (κάτω) με όλους τους ειδικούς αθροιστές</figcaption></figure>
+<h3 id="special-measures-rank-pareto-s4">Συμβουλές και συχνά λάθη</h3>
+<ul>
+<li><strong>Η Θέση μετρά από τη μεγαλύτερη τιμή.</strong> Ο πελάτης με τον μεγαλύτερο τζίρο είναι 1ος.</li>
+<li><strong>Για τη διαφορά θέσεων</strong> γράψτε σε άλλη στήλη <code>a2t-a1t</code> και διαλέξτε μορφή <strong>Διαφορά Θέσεων</strong>. Θετικός αριθμός σημαίνει ότι ο πελάτης ανέβηκε.</li>
+<li><strong>Τα προοδευτικά ακολουθούν την ταξινόμηση της διάστασης.</strong> Αν η σειρά είναι αλφαβητική, το Pareto δεν βγάζει νόημα.</li>
+<li><strong>Με 2η διάσταση,</strong> Θέση, ποσοστά και προοδευτικά υπολογίζονται και μέσα σε κάθε ομάδα της 1ης. Π.χ. η θέση κάθε πελάτη μέσα στους πελάτες του πωλητή του.</li>
+<li><strong>Στη γραμμή «Σύνολα»</strong> δεν εμφανίζεται άθροισμα για Θέση, Ποσοστό και Προοδευτική %, γιατί δεν θα είχε νόημα.</li>
+<li><strong>Τα ελληνικά γράμματα</strong> (α, τ, π, χ) μετατρέπονται αυτόματα στα σωστά λατινικά.</li>
+</ul></article><article class="doc" id="calculated-columns" data-url="kb/calculated-columns.html"><h2 class="one-title"><a href="#calculated-columns" title="Στην αρχή του άρθρου">12. Υπολογισμένες στήλες</a></h2><p class="lead">Μια στήλη μπορεί να δείχνει πράξη ανάμεσα σε αθροιστές: διαφορά, ποσοστό μεταβολής, μέση τιμή και ό,τι άλλο χρειάζεστε.</p><h3 id="calculated-columns-s1">Τι κάνει</h3>
+<p>Στο πεδίο <strong>Επιλέξτε αθροιστή/πράξη</strong> κάθε στήλης δεν γράφετε μόνο <code>a1</code>. Γράφετε και πράξεις με τους αθροιστές a1 … a0, με τα σύμβολα <code>+</code>, <code>-</code>, <code>*</code>, <code>/</code> και παρενθέσεις. Το MARS κάνει τον υπολογισμό για κάθε γραμμή και για τα σύνολα.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Θέλετε</th>
+<th>Γράφετε</th>
+<th>Μορφή</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Διαφορά φέτος - πέρυσι</td>
+<td><code>a1-a2</code></td>
+<td>Διαφορά Αξιών</td>
+</tr>
+<tr>
+<td>Ποσοστό μεταβολής</td>
+<td><code>(a1-a2)/(a2)*100</code></td>
+<td>Διαφορά Ποσοστών</td>
+</tr>
+<tr>
+<td>Μέση τιμή μονάδας (αξία / ποσότητα)</td>
+<td><code>a1/(a3)</code></td>
+<td>Αξία</td>
+</tr>
+<tr>
+<td>Απόλυτη διαφορά (χωρίς πρόσημο)</td>
+<td><code>abs[a1-a2]</code></td>
+<td>Διαφορά Αξιών</td>
+</tr>
+<tr>
+<td>Σύνολο χωρίς ένα μέρος</td>
+<td><code>a1-a2</code> (a2 = ίδιος αθροιστής με φίλτρο στο μέρος που αφαιρείτε)</td>
+<td>Αξία</td>
+</tr>
+<tr>
+<td>Ποσοστό γραμμής επί του συνόλου με πράξη</td>
+<td><code>a1/(a1z)*100</code></td>
+<td>Ποσοστό</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="calculated-columns-s2">Πότε το χρησιμοποιώ</h3>
+<p>Ο οικονομικός διευθυντής θέλει, ανά πελάτη, τζίρο φέτος, τζίρο πέρυσι και ποσοστό μεταβολής, ώστε να εντοπίσει όσους πέφτουν πάνω από 20%. Με τρεις στήλες (<code>a1</code>, <code>a2</code>, <code>(a1-a2)/(a2)*100</code>) και μία συνθήκη γραμμών το έχει σε μία αναφορά.</p>
+<h3 id="calculated-columns-s3">Βήματα</h3>
+<ol>
+<li>Ορίστε πρώτα τους αθροιστές που χρειάζεστε στις θέσεις a1, a2 κ.λπ., με τις περιόδους τους.</li>
+<li>
+<p>Στην ενότητα <strong>Στήλες</strong>, στο πεδίο <strong>Επιλέξτε αθροιστή/πράξη</strong> της στήλης, γράψτε την πράξη, π.χ. <code>(a1-a2)/(a2)*100</code>.</p>
+<figure class="shot"><img src="../media/shots/S43.png" alt="Πεδία στήλης με αθροιστή ή πράξη (a1, a2, a1-a2, ποσοστό μεταβολής)" width="1656" height="1080" loading="lazy"><figcaption>Πεδία στήλης με αθροιστή ή πράξη (a1, a2, a1-a2, ποσοστό μεταβολής)</figcaption></figure>
+</li>
+<li>
+<p>Από τη λίστα κάτω από το πεδίο διαλέξτε μορφή: <strong>Αξία</strong>, <strong>Διαφορά Αξιών</strong>, <strong>Ποσοστό</strong>, <strong>Διαφορά Ποσοστών</strong>, <strong>Θέση</strong>, <strong>Διαφορά Θέσεων</strong>, <strong>Ποσότητες</strong>, <strong>Διαφορά Ποσοτήτων</strong>.</p>
+<figure class="shot"><img src="../media/shots/S44.png" alt="Ανοιχτή λίστα μορφής στήλης (Αξία, Διαφορά Αξιών, Ποσοστό …)" width="1656" height="1072" loading="lazy"><figcaption>Ανοιχτή λίστα μορφής στήλης (Αξία, Διαφορά Αξιών, Ποσοστό …)</figcaption></figure>
+</li>
+<li>
+<p>Πατήστε <strong>Εμφάνιση Αναφοράς</strong>.</p>
+</li>
+</ol>
+<figure class="shot" id="shot-S23"><img src="../media/shots/S23.png" alt="Ενότητα «Στήλες» με τύπους (a1, a2, a1-a2, 100*(a1-a2)/abs[a2])" width="1656" height="1093" loading="lazy"><figcaption>Ενότητα «Στήλες» με τύπους (a1, a2, a1-a2, 100*(a1-a2)/abs[a2])</figcaption></figure>
+<h3 id="calculated-columns-s4">Συμβουλές και συχνά λάθη</h3>
+<ul>
+<li><strong>Διαίρεση με το μηδέν: βάζετε πάντα τον παρονομαστή σε παρένθεση,</strong> π.χ. <code>a1/(a2)</code> και όχι <code>a1/a2</code>. Ό,τι είναι μέσα σε παρένθεση το MARS το προστατεύει: αν βγει μηδέν, η στήλη μένει κενή σε εκείνη τη γραμμή αντί να βγει σφάλμα. Το ίδιο ισχύει και για τον αριθμητή, οπότε μια παρένθεση που βγαίνει μηδέν δίνει κενό αντί για 0.</li>
+<li><strong>Για απόλυτη τιμή</strong> χρησιμοποιήστε αγκύλες: <code>abs[ … ]</code>.</li>
+<li><strong>Ο αθροιστής πρέπει να υπάρχει.</strong> Αν γράψετε <code>a3</code> και η θέση a3 είναι άδεια, η στήλη θα βγει κενή ή μηδέν.</li>
+<li><strong>Η επικεφαλίδα</strong> μιας υπολογισμένης στήλης γράφει την πράξη και «Υπολογισμός Στηλών».</li>
+<li><strong>Ελληνικά γράμματα:</strong> αν γράψετε «α1-α2», μετατρέπεται μόνο του σε «a1-a2».</li>
+<li><strong>Ειδικοί αθροιστές μέσα σε πράξεις:</strong> μπορείτε να γράψετε π.χ. <code>a2t-a1t</code> για τη διαφορά θέσεων.</li>
+</ul></article><article class="doc" id="custom-measures" data-url="kb/custom-measures.html"><h2 class="one-title"><a href="#custom-measures" title="Στην αρχή του άρθρου">13. Εταιρικοί αθροιστές</a></h2><p class="lead">Αθροιστές φτιαγμένοι ειδικά για τη δική σας εταιρεία, με τους δικούς σας κανόνες υπολογισμού. Εμφανίζονται μόνο στη δική σας εγκατάσταση.</p><h3 id="custom-measures-s1">Τι κάνει</h3>
+<p>Ο κατάλογος του MARS έχει έτοιμους αθροιστές για τις συνηθισμένες ανάγκες. Κάθε εταιρεία όμως έχει και δικούς της κανόνες: τι μετράει ως πώληση, ποια παραστατικά εξαιρούνται, πώς υπολογίζεται ένα περιθώριο. Για αυτές τις ανάγκες φτιάχνονται <strong>εταιρικοί αθροιστές</strong>.</p>
+<ul>
+<li>Συνδέονται με τη <strong>δική σας εγκατάσταση</strong>. Δεν εμφανίζονται και δεν επηρεάζουν άλλους πελάτες.</li>
+<li>Μόλις υπάρξουν, τους χρησιμοποιείτε όπως κάθε άλλο αθροιστή: σε θέσεις a1 … a0, με περιόδους, φίλτρα, ειδικούς υπολογισμούς και πράξεις.</li>
+</ul>
+<h3 id="custom-measures-s2">Πότε το χρησιμοποιώ</h3>
+<ul>
+<li>Θέλετε τις πωλήσεις με τον τρόπο που τις μετράει η δική σας εταιρεία, π.χ. χωρίς συγκεκριμένα εσωτερικά παραστατικά.</li>
+<li>Θέλετε πωλήσεις που <strong>εξαιρούν συγκεκριμένους πελάτες</strong>.</li>
+<li>Θέλετε έξοδα <strong>με συγκεκριμένο χαρακτηριστικό</strong>, π.χ. μόνο ορισμένες κατηγορίες.</li>
+<li>Θέλετε έναν δείκτη που συνδυάζει στοιχεία με τρόπο που δεν καλύπτει κανένας έτοιμος αθροιστής.</li>
+</ul>
+<h3 id="custom-measures-s3">Βήματα: πώς αποκτάτε έναν εταιρικό αθροιστή</h3>
+<p>Οι εταιρικοί αθροιστές <strong>δεν δημιουργούνται από την οθόνη</strong> του MARS. Τους στήνει η ομάδα που υποστηρίζει την εγκατάστασή σας.</p>
+<ol>
+<li>Περιγράψτε τι θέλετε να μετρά ο αθροιστής, με ένα παράδειγμα: ποια δεδομένα μπαίνουν, ποια εξαιρούνται και τι αποτέλεσμα περιμένετε για έναν γνωστό πελάτη ή μήνα.</li>
+<li>Στείλτε το αίτημα στη Datalink.</li>
+<li>Όταν σας ενημερώσουν ότι είναι έτοιμος, ζητήστε από τον διαχειριστή σας να σας δώσει πρόσβαση, αν δεν τον βλέπετε.</li>
+<li>
+<p>Στις ρυθμίσεις μιας αναφοράς, πατήστε <strong>Επιλέξτε αθροιστή</strong> και διαλέξτε τον από τη λίστα, όπως κάθε άλλον.</p>
+<figure class="shot" id="shot-S46"><img src="../media/shots/S46.png" alt="Παράθυρο «Επιλέξτε Αθροιστή» με δύο εταιρικούς αθροιστές στο τέλος της λίστας" width="1656" height="1050" loading="lazy"><figcaption>Παράθυρο «Επιλέξτε Αθροιστή» με δύο εταιρικούς αθροιστές στο τέλος της λίστας</figcaption></figure>
+</li>
+<li>
+<p>Ελέγξτε το αποτέλεσμα με το παράδειγμα του βήματος 1.</p>
+</li>
+</ol>
+<h3 id="custom-measures-s4">Συμβουλές και συχνά λάθη</h3>
+<ul>
+<li><strong>Πώς ξεχωρίζουν από τους αθροιστές του συστήματος;</strong> Ο κωδικός δίπλα στο όνομα ξεκινά από <strong>900</strong>, π.χ. 9003001. Το ίδιο ισχύει για τις εταιρικές διαστάσεις.</li>
+<li><strong>Στη λίστα αναφορών,</strong> αναφορές που ανήκουν μόνο στη δική σας εγκατάσταση φαίνονται με την ένδειξη «CUSTOM» στην κατηγορία.</li>
+<li><strong>Δεν τον βλέπω στη λίστα αθροιστών.</strong> Ο διαχειριστής δεν σας έχει δώσει ακόμα πρόσβαση.</li>
+<li><strong>Πριν ζητήσετε νέο αθροιστή,</strong> δείτε αν αρκεί μια υπολογισμένη στήλη ή ένα φίλτρο εξαίρεσης (X_). Συχνά λύνουν το ίδιο πρόβλημα αμέσως.</li>
+</ul></article><article class="doc" id="custom-dimensions" data-url="kb/custom-dimensions.html"><h2 class="one-title"><a href="#custom-dimensions" title="Στην αρχή του άρθρου">14. Εταιρικές διαστάσεις</a></h2><p class="lead">Διαστάσεις και φίλτρα φτιαγμένα για τη δική σας εταιρεία, ώστε να ομαδοποιείτε τα δεδομένα με τον δικό σας τρόπο.</p><h3 id="custom-dimensions-s1">Τι κάνει</h3>
+<p>Όπως οι αθροιστές, έτσι και οι διαστάσεις μπορούν να στηθούν ειδικά για μια εγκατάσταση. Μια εταιρική διάσταση ομαδοποιεί τα δεδομένα με κριτήρια που ισχύουν μόνο στη δική σας εταιρεία. Μπορεί να χρησιμοποιηθεί ως <strong>Διάσταση 1 ή 2</strong>, ως <strong>φίλτρο</strong> ή και ως τα δύο.</p>
+<h3 id="custom-dimensions-s2">Πότε το χρησιμοποιώ</h3>
+<ul>
+<li>Θέλετε τους πελάτες χωρισμένους σε κατηγορίες που χρησιμοποιεί η εταιρεία σας και δεν υπάρχουν έτοιμες.</li>
+<li>Θέλετε φίλτρο με μια ομαδοποίηση ειδών που έχει νόημα μόνο για εσάς.</li>
+</ul>
+<p><strong>Δύο είδη εταιρικών διαστάσεων</strong></p>
+<ul>
+<li><strong>Από δικά σας πεδία ή πίνακες,</strong> που δεν υπάρχουν στην κανονική εφαρμογή.</li>
+<li><strong>Από συνδυασμό στοιχείων</strong> (π.χ. κατηγορίες ειδών, πωλήσεις, πωλητές) που καταλήγει σε διάσταση, με τον ορισμό της δικής σας εταιρείας.</li>
+</ul>
+<p><strong>Παραδείγματα</strong></p>
+<ul>
+<li><strong>Νέοι πελάτες:</strong> η διάσταση φέρνει μόνο τους πελάτες που τιμολογήθηκαν φέτος και θεωρούνται νέοι, όπως τους ορίζετε εσείς. Ο ίδιος ορισμός μπορεί να μπει και σε εταιρική διάσταση κατηγορίας «Νέοι πελάτες».</li>
+<li><strong>Χαμένοι ή κερδισμένοι πελάτες:</strong> όπως τους ορίζει η κάθε εγκατάσταση.</li>
+</ul>
+<h3 id="custom-dimensions-s3">Βήματα: πώς αποκτάτε μια εταιρική διάσταση</h3>
+<p>Οι εταιρικές διαστάσεις <strong>δεν δημιουργούνται από την οθόνη</strong> του MARS. Τις στήνει η ομάδα που υποστηρίζει την εγκατάστασή σας.</p>
+<ol>
+<li>Περιγράψτε πώς θέλετε να χωρίζονται τα δεδομένα και δώστε 2-3 παραδείγματα (π.χ. «ο πελάτης Α ανήκει στην ομάδα Χ»).</li>
+<li>Πείτε αν θα τη χρειάζεστε ως διάσταση, ως φίλτρο ή και ως τα δύο.</li>
+<li>Στείλτε το αίτημα στη Datalink.</li>
+<li>
+<p>Όταν είναι έτοιμη, θα τη βρείτε στο <strong>Επιλέξτε Διάσταση 1</strong> / <strong>Επιλέξτε διάσταση 2</strong> ή στο <strong>Επιλέξτε φίλτρο</strong>.</p>
+<figure class="shot" id="shot-S47"><img src="../media/shots/S47.png" alt="Παράθυρο «Επιλέξτε Διάσταση 1» με δύο εταιρικές διαστάσεις στο τέλος της λίστας" width="1656" height="1050" loading="lazy"><figcaption>Παράθυρο «Επιλέξτε Διάσταση 1» με δύο εταιρικές διαστάσεις στο τέλος της λίστας</figcaption></figure>
+</li>
+</ol>
+<h3 id="custom-dimensions-s4">Διαφορά από τα Groups διαστάσεων</h3>
+<p>Ο διαχειριστής σας μπορεί, μόνος του, να φτιάξει <strong>Groups</strong>: λίστες με τις διαστάσεις που θα εμφανίζονται στις Γρήγορες επιλογές. Τα Groups <strong>δεν φτιάχνουν νέες διαστάσεις</strong>. Απλώς διαλέγουν ποιες από τις υπάρχουσες προτείνονται.</p>
+<h3 id="custom-dimensions-s5">Συμβουλές και συχνά λάθη</h3>
+<ul>
+<li><strong>Πώς ξεχωρίζουν από τις διαστάσεις του συστήματος;</strong> Ο κωδικός δίπλα στο όνομα ξεκινά από <strong>900</strong>, π.χ. 900201. Το ίδιο ισχύει για τους εταιρικούς αθροιστές.</li>
+<li><strong>Πριν ζητήσετε νέα διάσταση,</strong> ψάξτε στον κατάλογο. Είναι μεγάλος και ίσως υπάρχει ήδη αυτό που χρειάζεστε.</li>
+<li><strong>Δεν τη βλέπω στη λίστα των διαστάσεων αλλά στα φίλτρα</strong> (ή το αντίστροφο). Κάθε διάσταση ορίζεται για διάσταση, για φίλτρο ή και για τα δύο.</li>
+</ul></article><article class="doc" id="ai-assistant" data-url="kb/ai-assistant.html"><h2 class="one-title"><a href="#ai-assistant" title="Στην αρχή του άρθρου">15. AI Assistant: ρωτήστε την αναφορά σας</a></h2><p class="lead">Μέσα σε κάθε αναφορά υπάρχει βοηθός AI. Του κάνετε ερωτήσεις σε απλά ελληνικά και απαντά με κείμενο, πίνακα ή γράφημα. Μπορεί και να σας φτιάξει νέα αναφορά.</p><h3 id="ai-assistant-s1">Τι κάνει</h3>
+<ul>
+<li><strong>Απαντά σε ερωτήσεις</strong> για τα δεδομένα της αναφοράς που έχετε ανοιχτή, π.χ. «ποιοι 10 πελάτες έπεσαν περισσότερο;», «πόσο πούλησε το είδος Χ;».</li>
+<li><strong>Κάνει γενική ανάλυση</strong> με ένα κουμπί: <strong>Γενική ανάλυση δεδομένων</strong>.</li>
+<li><strong>Δείχνει τα αποτελέσματα</strong> ως κείμενο, πίνακα ή γράφημα.</li>
+<li><strong>Ρωτά όταν κάτι δεν είναι σαφές.</strong> Σας δίνει επιλογές με κουμπιά ή λίστες, π.χ. ποιον αθροιστή, ποια περίοδο, ποιες εταιρείες.</li>
+<li><strong>Φτιάχνει νέα αναφορά</strong> από την περιγραφή σας και την αποθηκεύει <strong>μόνο αν το επιβεβαιώσετε</strong>.</li>
+</ul>
+<h3 id="ai-assistant-s2">Πότε το χρησιμοποιώ</h3>
+<p>Ο Sales Manager έχει ανοιχτή την αναφορά πωλήσεων ανά πελάτη. Αντί να φιλτράρει και να ταξινομεί, γράφει: «Δείξε μου τους 5 πελάτες με τη μεγαλύτερη πτώση φέτος». Παίρνει αμέσως πίνακα και γράφημα.</p>
+<h3 id="ai-assistant-s3">Βήματα</h3>
+<ol>
+<li>Τρέξτε μια αναφορά.</li>
+<li>Πατήστε <strong>AI</strong> στη γραμμή κουμπιών πάνω αριστερά. Ανοίγει το παράθυρο συνομιλίας <strong>AI Assistant</strong>: «Πώς μπορώ να σας βοηθήσω;».</li>
+<li>Γράψτε την ερώτησή σας και πατήστε <strong>Αποστολή</strong>. Ή πατήστε <strong>Γενική ανάλυση δεδομένων</strong>.</li>
+<li>Αν ο βοηθός σας ρωτήσει κάτι, διαλέξτε από τις επιλογές που δίνει και επιβεβαιώστε.</li>
+<li>Για νέα αναφορά, περιγράψτε τι θέλετε (π.χ. «πωλήσεις ανά πωλητή φέτος και πέρυσι»). Όταν σας προτείνει την αναφορά, πατήστε <strong>Ναι, αποθήκευσε το report</strong>.</li>
+<li>
+<p>Θα δείτε «Το report αποθηκεύτηκε με id: …» και τον σύνδεσμο <strong>Άνοιγμα report</strong>.</p>
+<figure class="shot" id="shot-S34"><img src="../media/shots/S34.png" alt="Ο βοηθός αποθηκεύει νέο report («Το report αποθηκεύτηκε με id…»)" width="1656" height="1085" loading="lazy"><figcaption>Ο βοηθός αποθηκεύει νέο report («Το report αποθηκεύτηκε με id…»)</figcaption></figure>
+</li>
+</ol>
+<p>Το παράθυρο μετακινείται με σύρσιμο και κλείνει με το Χ.</p>
+<figure class="shot" id="shot-S33"><img src="../media/shots/S33.png" alt="Συνομιλία με ερώτηση και απάντηση με γράφημα" width="1656" height="1129" loading="lazy"><figcaption>Συνομιλία με ερώτηση και απάντηση με γράφημα</figcaption></figure>
+<h3 id="ai-assistant-s4">Τι δεδομένα χρησιμοποιεί</h3>
+<ul>
+<li>Ο βοηθός δουλεύει <strong>μόνο πάνω στα αποτελέσματα της αναφοράς</strong> που έχετε ανοιχτή. Αυτά έχουν ήδη περάσει από τα δικαιώματά σας. Δεν ψάχνει ελεύθερα στη βάση του SoftOne.</li>
+<li>Για να απαντήσει, χρησιμοποιεί εξωτερική υπηρεσία τεχνητής νοημοσύνης.</li>
+<li><strong>Ανωνυμοποίηση (έρχεται σύντομα):</strong> πριν σταλούν στην υπηρεσία AI, τα ονόματα (π.χ. επωνυμίες πελατών, ονόματα ειδών, πωλητών, αθροιστών) θα αντικαθίστανται με κωδικούς. Η υπηρεσία θα βλέπει, για παράδειγμα, «η τιμή [D35003_3000123] είχε 10.000 στον αθροιστή [R1010040]», όχι το όνομα του πελάτη. Τα ποσά και οι ημερομηνίες θα στέλνονται όπως είναι. Στην απάντηση που βλέπετε εσείς θα εμφανίζονται τα πραγματικά ονόματα.</li>
+</ul>
+<h3 id="ai-assistant-s5">Συμβουλές και συχνά λάθη</h3>
+<ul>
+<li><strong>Ρωτήστε για ό,τι υπάρχει στην αναφορά.</strong> Αν η αναφορά δεν έχει τα περσινά νούμερα, ο βοηθός δεν μπορεί να συγκρίνει με πέρυσι. Προσθέστε πρώτα τον αθροιστή ή ζητήστε του να φτιάξει νέα αναφορά.</li>
+<li><strong>Πείτε ονόματα όπως τα ξέρετε.</strong> Ο βοηθός ψάχνει και με μέρος του ονόματος.</li>
+<li><strong>Ελέγχετε πάντα τα νούμερα</strong> με τον πίνακα της αναφοράς, ειδικά πριν τα στείλετε παραπέρα.</li>
+<li><strong>«Δεν έλαβα απάντηση από το σύστημα σε αυτόν τον γύρο».</strong> Πιθανό προσωρινό πρόβλημα. Ξαναστείλτε το μήνυμα.</li>
+</ul></article><article class="doc" id="numeric-filters-sorting" data-url="kb/numeric-filters-sorting.html"><h2 class="one-title"><a href="#numeric-filters-sorting" title="Στην αρχή του άρθρου">16. Αριθμητικά φίλτρα και ταξινόμηση</a></h2><p class="lead">Κρατήστε μόνο τις γραμμές που σας ενδιαφέρουν (π.χ. τζίρος πάνω από 1.000) και ταξινομήστε με ένα κλικ, είτε στα αποτελέσματα είτε μόνιμα από τις ρυθμίσεις.</p><h3 id="numeric-filters-sorting-s1">Τι κάνει</h3>
+<p>Υπάρχουν δύο επίπεδα:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Πού</th>
+<th>Τι κάνετε</th>
+<th>Πόσο κρατά</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Στα αποτελέσματα</strong></td>
+<td><strong>Εμφάνιση Φίλτρων</strong>: πεδία <strong>από</strong> / <strong>έως</strong> κάτω από κάθε στήλη και φίλτρο κειμένου στη διάσταση. Κλικ στην επικεφαλίδα για ταξινόμηση</td>
+<td>Μόνο για όσο βλέπετε την οθόνη</td>
+</tr>
+<tr>
+<td><strong>Στις ρυθμίσεις</strong></td>
+<td><strong>Επιλέξτε ταξινόμηση</strong> και συνθήκη γραμμών <strong>Επιλέξτε πράξη (πχ a1&gt;a2 and a3&gt;10)</strong></td>
+<td>Κάθε φορά που τρέχει η αναφορά</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Προσοχή, είναι διαφορετικά πράγματα:</strong></p>
+<ul>
+<li><strong>Εμφάνιση Φίλτρων</strong> (στα αποτελέσματα): φίλτρα πάνω στην αναφορά που ήδη ήρθε. Αλλάζουν μόνο ό,τι βλέπετε στην οθόνη και <strong>δεν αποθηκεύονται</strong>.</li>
+<li><strong>Φίλτρα και συνθήκες των ρυθμίσεων</strong>: αποθηκεύονται <strong>μόνιμα</strong> μαζί με την αναφορά και ισχύουν κάθε φορά που τρέχει.</li>
+</ul>
+<h3 id="numeric-filters-sorting-s2">Πότε το χρησιμοποιώ</h3>
+<ul>
+<li>Μόνο πελάτες με υπόλοιπο πάνω από 100 €: πατήστε <strong>Εμφάνιση Φίλτρων</strong> και γράψτε <code>100</code> στο <strong>από</strong> της στήλης του υπολοίπου.</li>
+<li>Μόνο είδη που πούλησαν λιγότερο από πέρυσι, κάθε φορά: συνθήκη γραμμών <code>a1&lt;a2</code>.</li>
+<li>Οι 20 μεγαλύτεροι πελάτες: ταξινόμηση <strong>Στήλη 1 Max-&gt;Min</strong> και πλήθος γραμμών 20.</li>
+</ul>
+<h3 id="numeric-filters-sorting-s3">Βήματα</h3>
+<h4 id="numeric-filters-sorting-s4">Στα αποτελέσματα</h4>
+<ol>
+<li>Πατήστε <strong>Εμφάνιση Φίλτρων</strong>, στη γραμμή των συνόλων. Ανοίγουν πεδία κάτω από αυτήν.</li>
+<li>Στο <strong>Φίλτρο Διάστασης 1</strong> γράψτε κείμενο για να βρείτε γραμμές με βάση το όνομα. Αν η αναφορά έχει 2η διάσταση, το <strong>Φίλτρο Διάστασης 2</strong> φιλτράρει τις γραμμές της.</li>
+<li>
+<p>Κάτω από κάθε στήλη γράψτε στο <strong>από</strong> την ελάχιστη και στο <strong>έως</strong> τη μέγιστη τιμή. Ο πίνακας φιλτράρεται αμέσως.</p>
+<figure class="shot" id="shot-S25"><img src="../media/shots/S25.png" alt="Αποτελέσματα με ανοιχτά τα φίλτρα (Εμφάνιση Φίλτρων)" width="1656" height="1113" loading="lazy"><figcaption>Αποτελέσματα με ανοιχτά τα φίλτρα (Εμφάνιση Φίλτρων)</figcaption></figure>
+</li>
+<li>
+<p>Πατήστε την επικεφαλίδα μιας στήλης για ταξινόμηση. Ξαναπατήστε για αντίστροφη σειρά.</p>
+</li>
+<li>Για να βγάλετε τα φίλτρα, πατήστε <strong>Κατάργηση Φίλτρων</strong>.</li>
+</ol>
+<h4 id="numeric-filters-sorting-s5">Μόνιμα, στις ρυθμίσεις</h4>
+<ol>
+<li>Κάτω από τη <strong>Διάσταση 1</strong>, στο <strong>Επιλέξτε ταξινόμηση</strong>, διαλέξτε π.χ. <strong>Στήλη 2 Max-&gt;Min</strong>.</li>
+<li>Στο πεδίο <strong>Επιλέξτε πράξη (πχ a1&gt;a2 and a3&gt;10)</strong> γράψτε τη συνθήκη. Χρησιμοποιήστε τους αθροιστές a1 … a0, τα σύμβολα <code>&gt;</code>, <code>&lt;</code>, <code>=</code> και τις λέξεις <code>and</code>, <code>or</code>.</li>
+<li>
+<p>Κάντε το ίδιο στη <strong>Διάσταση 2</strong>, αν υπάρχει. Π.χ. <code>a1&gt;1000</code> στη Διάσταση 1 (πελάτες με φετινές πωλήσεις πάνω από 1.000 €) και <code>(a1-a2)&gt;0</code> στη Διάσταση 2 (μόνο οι μάρκες με αύξηση σε σχέση με πέρυσι), όταν <code>a1</code> είναι οι φετινές και <code>a2</code> οι περσινές πωλήσεις της ίδιας περιόδου.</p>
+<figure class="shot"><img src="../media/shots/S42.png" alt="Πεδίο «Επιλέξτε πράξη» με συνθήκες στη Διάσταση 1 και στη Διάσταση 2" width="1656" height="1072" loading="lazy"><figcaption>Πεδίο «Επιλέξτε πράξη» με συνθήκες στη Διάσταση 1 και στη Διάσταση 2</figcaption></figure>
+</li>
+<li>
+<p>Πατήστε <strong>Εμφάνιση Αναφοράς</strong> (και <strong>Αποθήκευση αλλαγών</strong> σε αναφορά χρήστη).</p>
+</li>
+</ol>
+<h3 id="numeric-filters-sorting-s6">Συμβουλές και συχνά λάθη</h3>
+<ul>
+<li><strong>Τα από / έως της οθόνης δεν αποθηκεύονται.</strong> Αν θέλετε τον περιορισμό κάθε φορά, βάλτε τον ως συνθήκη στις ρυθμίσεις.</li>
+<li><strong>Τα σύνολα μετά από φίλτρο οθόνης:</strong> Η γραμμή «Σύνολα» ακολουθεί τα φίλτρα της οθόνης: δείχνει το σύνολο των φιλτραρισμένων γραμμών.</li>
+<li><strong>Χωρίς συνθήκη,</strong> κρύβονται αυτόματα οι γραμμές όπου όλοι οι αθροιστές είναι μηδέν.</li>
+<li><strong>Η συνθήκη αφορά αθροιστές (a1, a2 …),</strong> όχι αριθμούς στηλών.</li>
+<li><strong>Ελληνικά γράμματα</strong> στη συνθήκη μετατρέπονται αυτόματα.</li>
+<li><strong>Η ταξινόμηση και η συνθήκη</strong> γράφονται στον υπότιτλο της αναφοράς (π.χ. «Ταξ.Δ1: …», «Φιλ.Δ1: …»), για να ξέρει όποιος τη διαβάζει πώς βγήκε.</li>
+</ul></article><article class="doc" id="drill-down" data-url="kb/drill-down.html"><h2 class="one-title"><a href="#drill-down" title="Στην αρχή του άρθρου">17. Drill-down: από τη σύνοψη στη λεπτομέρεια</a></h2><p class="lead">Σε αναφορά με δύο διαστάσεις, πατάτε μια γραμμή της 1ης διάστασης και βλέπετε από τι αποτελείται στη 2η.</p><h3 id="drill-down-s1">Τι κάνει</h3>
+<p>Όταν η αναφορά έχει <strong>Διάσταση 1</strong> και <strong>Διάσταση 2</strong>, τα αποτελέσματα ανοίγουν συνοπτικά: μία γραμμή για κάθε τιμή της 1ης διάστασης. Πατάτε σε μια γραμμή και εμφανίζονται από κάτω οι γραμμές της 2ης διάστασης που την αποτελούν.</p>
+<h3 id="drill-down-s2">Πότε το χρησιμοποιώ</h3>
+<p>Βλέπετε ότι ένας πωλητής έπεσε 15% σε σχέση με πέρυσι. Πατάτε πάνω του και βλέπετε ποιοι πελάτες του (2η διάσταση) έφεραν την πτώση.</p>
+<h3 id="drill-down-s3">Βήματα</h3>
+<ol>
+<li>Ορίστε στις ρυθμίσεις <strong>Διάσταση 1</strong> (π.χ. πωλητής) και <strong>Διάσταση 2</strong> (π.χ. πελάτες). Μπορείτε να το κάνετε και από τις Γρήγορες επιλογές (<strong>1η ΔΙΑΣΤΑΣΗ:</strong> και <strong>2η ΔΙΑΣΤΑΣΗ:</strong>).</li>
+<li>Πατήστε <strong>Εμφάνιση Αναφοράς</strong>.</li>
+<li>Στα αποτελέσματα, πατήστε πάνω σε μια γραμμή. Ανοίγουν οι γραμμές της 2ης διάστασης.</li>
+<li>Πατήστε ξανά την ίδια γραμμή για να κλείσουν.</li>
+<li>Με τα εικονίδια <strong>σύμπτυξης</strong> και <strong>ανάπτυξης</strong> (βελάκια), πάνω αριστερά, κλείνετε ή ανοίγετε όλες τις γραμμές μαζί.</li>
+</ol>
+<figure class="shot" id="shot-S26"><img src="../media/shots/S26.png" alt="Αποτελέσματα με 2 διαστάσεις και μία γραμμή ανοιχτή" width="1656" height="1093" loading="lazy"><figcaption>Αποτελέσματα με 2 διαστάσεις και μία γραμμή ανοιχτή</figcaption></figure>
+<h3 id="drill-down-s4">Συμβουλές και συχνά λάθη</h3>
+<ul>
+<li><strong>Δεν ανοίγει τίποτα όταν πατάω;</strong> Η αναφορά δεν έχει 2η διάσταση.</li>
+<li><strong>Το drill-down φτάνει ως τη 2η διάσταση.</strong> Δεν ανοίγει παραστατικά. Για πιο βαθιά ανάλυση, τρέξτε άλλη αναφορά με φίλτρο την τιμή που σας ενδιαφέρει (π.χ. από τις Γρήγορες επιλογές, <strong>ΦΙΛΤΡΟ:</strong>).</li>
+<li><strong>Θέση και ποσοστά</strong> της 2ης διάστασης υπολογίζονται μέσα σε κάθε ομάδα. Π.χ. «1ος πελάτης του πωλητή Χ», όχι «1ος πελάτης της εταιρείας».</li>
+<li><strong>Για να φιλτράρετε τις γραμμές της 2ης διάστασης,</strong> χρησιμοποιήστε τη σειρά <strong>Φίλτρο Διάστασης 2</strong> και τα δικά της πεδία <strong>από</strong> / <strong>έως</strong> (κουμπί <strong>Εμφάνιση Φίλτρων</strong>).</li>
+</ul></article><article class="doc" id="export-print" data-url="kb/export-print.html"><h2 class="one-title"><a href="#export-print" title="Στην αρχή του άρθρου">18. Εξαγωγή και εκτύπωση</a></h2><p class="lead">Στείλτε μια αναφορά σε Excel, PDF, εκτυπωτή ή στο πρόχειρο, με ένα κλικ από την οθόνη αποτελεσμάτων.</p><h3 id="export-print-s1">Τι κάνει</h3>
+<p>Στην οθόνη αποτελεσμάτων, το μενού ▼ πάνω αριστερά έχει:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Επιλογή</th>
+<th>Τι κάνει</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Copy to Clipboard</strong></td>
+<td>Αντιγράφει τον πίνακα για επικόλληση σε email ή έγγραφο</td>
+</tr>
+<tr>
+<td><strong>Λήψη Excel</strong></td>
+<td>Κατεβάζει αρχείο Excel. Το όνομα του αρχείου έχει την αναφορά, τον αριθμό και την ημερομηνία. Η γραμμή τίτλου μέσα στο φύλλο έχει το όνομα της αναφοράς. Οι αριθμοί μένουν αριθμοί, έτοιμοι για πράξεις</td>
+</tr>
+<tr>
+<td><strong>Λήψη Pdf</strong></td>
+<td>Κατεβάζει PDF, οριζόντιο, με αρίθμηση «Σελίδα X από Y»</td>
+</tr>
+<tr>
+<td><strong>Αποστολή σε Εκτυπωτή</strong></td>
+<td>Ανοίγει προβολή εκτύπωσης</td>
+</tr>
+</tbody>
+</table></div>
+<p>Στο ίδιο μενού υπάρχουν και: <strong>Ανανέωση</strong>, <strong>Ρυθμίσεις (Σε ΙΔΙΟ παράθυρο)</strong>, <strong>Ρυθμίσεις (Σε ΝΕΟ παράθυρο)</strong>, οι σύνδεσμοι <strong>Αντιγραφή Link</strong> (δείτε «Σύνδεσμοι, σελιδοδείκτες και κινητό») και <strong>Προσθήκη σε Αναφορές Χρήστη</strong>.</p>
+<p>Όλες οι εξαγωγές περιέχουν <strong>μόνο τις στήλες που φαίνονται</strong> στην οθόνη.</p>
+<h3 id="export-print-s2">Πότε το χρησιμοποιώ</h3>
+<ul>
+<li>Ο οικονομικός διευθυντής θέλει τα νούμερα για να συνεχίσει σε δικό του φύλλο: <strong>Λήψη Excel</strong>.</li>
+<li>Η αναφορά πάει στο διοικητικό συμβούλιο: <strong>Λήψη Pdf</strong>.</li>
+<li>Θέλετε πέντε γραμμές μέσα σε ένα email: φιλτράρετε και πατάτε <strong>Copy to Clipboard</strong>.</li>
+</ul>
+<h3 id="export-print-s3">Βήματα</h3>
+<ol>
+<li>Τρέξτε την αναφορά.</li>
+<li>Αν θέλετε, φιλτράρετε ή ταξινομήστε τον πίνακα.</li>
+<li>Ανοίξτε το μενού ▼ πάνω αριστερά.</li>
+<li>Πατήστε <strong>Λήψη Excel</strong>, <strong>Λήψη Pdf</strong>, <strong>Αποστολή σε Εκτυπωτή</strong> ή <strong>Copy to Clipboard</strong>.</li>
+<li>Για Excel και PDF, το αρχείο κατεβαίνει στον φάκελο λήψεων του browser.</li>
+</ol>
+<figure class="shot" id="shot-S52"><img src="../media/shots/S52.png" alt="Το αρχείο της «Λήψη Excel» ανοιχτό" width="1656" height="1057" loading="lazy"><figcaption>Το αρχείο της «Λήψη Excel» ανοιχτό</figcaption></figure>
+<figure class="shot"><img src="../media/shots/S07.png" alt="Αποτελέσματα με ανοιχτό το μενού ▼ πάνω αριστερά (όλες οι επιλογές ορατές)" width="1656" height="1160" loading="lazy"><figcaption>Αποτελέσματα με ανοιχτό το μενού ▼ πάνω αριστερά (όλες οι επιλογές ορατές)</figcaption></figure>
+<h3 id="export-print-s4">Συμβουλές και συχνά λάθη</h3>
+<ul>
+<li><strong>Το PDF βγαίνει πάντα οριζόντιο, σε μεγάλο μέγεθος σελίδας (Tabloid).</strong> Δεν υπάρχει ρύθμιση σελίδας. Για άλλη μορφή, κατεβάστε σε Excel και εκτυπώστε από εκεί.</li>
+<li><strong>Πολλές στήλες σε PDF;</strong> Κρύψτε όσες δεν χρειάζεστε πριν την εξαγωγή. Βγαίνουν μόνο οι ορατές.</li>
+<li><strong>Εξάγονται τα φίλτρα της οθόνης;</strong> Ναι. Η εξαγωγή περιέχει μόνο τις φιλτραρισμένες γραμμές.</li>
+<li><strong>Το όνομα του αρχείου</strong> έχει τον αριθμό της αναφοράς. Έτσι ξέρετε από ποια εκτέλεση βγήκε.</li>
+</ul></article><article class="doc" id="bookmarks-mobile" data-url="kb/bookmarks-mobile.html"><h2 class="one-title"><a href="#bookmarks-mobile" title="Στην αρχή του άρθρου">19. Σύνδεσμοι, σελιδοδείκτες και κινητό</a></h2><p class="lead">Κάθε αναφορά έχει τον δικό της σύνδεσμο. Βάλτε τον σε σελιδοδείκτη, στείλτε τον σε συνάδελφο ή κάντε τον εικονίδιο στην αρχική οθόνη του κινητού σας.</p><h3 id="bookmarks-mobile-s1">Τι κάνει</h3>
+<p>Από το μενού ▼ των αποτελεσμάτων αντιγράφετε τέσσερις διαφορετικούς συνδέσμους:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Επιλογή</th>
+<th>Τι ανοίγει ο σύνδεσμος</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Αντιγραφή Link Νέας αναφοράς</strong></td>
+<td>Τρέχει την αναφορά από την αρχή, με τα δεδομένα της στιγμής που πατάτε τον σύνδεσμο</td>
+</tr>
+<tr>
+<td><strong>Αντιγραφή Link Νέας αναφοράς με οριακή ημερομηνία</strong></td>
+<td>Τρέχει νέα αναφορά κρατώντας την ίδια οριακή ημ/νία με αυτήν που βλέπετε</td>
+</tr>
+<tr>
+<td><strong>Αντιγραφή Link Υφιστάμενης αναφοράς</strong></td>
+<td>Ανοίγει αυτή ακριβώς την εκτέλεση, με τα αποθηκευμένα νούμερα (από την επόμενη ημέρα, μόνο τα σύνολα)</td>
+</tr>
+<tr>
+<td><strong>Αντιγραφή Link Ρυθμίσεων</strong></td>
+<td>Ανοίγει τις ρυθμίσεις της αναφοράς</td>
+</tr>
+</tbody>
+</table></div>
+<p>Το MARS ανοίγει και στο κινητό, μέσα από τον browser. Μπορείτε να το προσθέσετε στην αρχική οθόνη σαν εφαρμογή.</p>
+<h3 id="bookmarks-mobile-s2">Πότε το χρησιμοποιώ</h3>
+<ul>
+<li>Κάθε πρωί θέλετε τις χθεσινές πωλήσεις με ένα πάτημα. Αντιγράφετε το <strong>Link Νέας αναφοράς</strong> και το βάζετε σελιδοδείκτη ή εικονίδιο στο κινητό.</li>
+<li>Θέλετε να δείξετε σε συνάδελφο μια συγκεκριμένη εκτέλεση. Του στέλνετε το <strong>Link Υφιστάμενης αναφοράς</strong>. Βλέπει ό,τι του επιτρέπουν τα δικά του δικαιώματα: αν του λείπει κάποιος αθροιστής, η αναφορά δεν εμφανίζεται, και αν έχει φίλτρα σε αθροιστές, τα αποτελέσματα βγαίνουν με αυτά.</li>
+</ul>
+<h3 id="bookmarks-mobile-s3">Βήματα</h3>
+<h4 id="bookmarks-mobile-s4">Σελιδοδείκτης στον υπολογιστή</h4>
+<ol>
+<li>Τρέξτε την αναφορά.</li>
+<li>Μενού ▼ → <strong>Αντιγραφή Link Νέας αναφοράς</strong>.</li>
+<li>Δημιουργήστε σελιδοδείκτη στον browser και επικολλήστε τον σύνδεσμο ως διεύθυνση.</li>
+</ol>
+<h4 id="bookmarks-mobile-s5">Εικονίδιο στην αρχική οθόνη του κινητού</h4>
+<ol>
+<li>Ανοίξτε τον σύνδεσμο της αναφοράς στον browser του κινητού και συνδεθείτε.</li>
+<li><strong>iPhone (Safari):</strong> πατήστε το κουμπί κοινής χρήσης → <strong>Προσθήκη στην οθόνη Αφετηρίας</strong>.</li>
+<li><strong>Android (Chrome):</strong> πατήστε το μενού ⋮ → <strong>Προσθήκη στην αρχική οθόνη</strong>.</li>
+<li>Δώστε ένα όνομα (π.χ. «Πωλήσεις σήμερα») και επιβεβαιώστε.</li>
+</ol>
+<figure class="shot" id="shot-S35"><img src="../media/shots/S35.png" alt="Το MARS στο κινητό: λίστα αναφορών, ρυθμίσεις και αποτελέσματα" width="1656" height="1382" loading="lazy"><figcaption>Το MARS στο κινητό: λίστα αναφορών, ρυθμίσεις και αποτελέσματα</figcaption></figure>
+<h3 id="bookmarks-mobile-s6">Συμβουλές και συχνά λάθη</h3>
+<ul>
+<li><strong>Ο σύνδεσμος δεν παρακάμπτει τα δικαιώματα.</strong> Όποιος τον ανοίξει πρέπει να έχει λογαριασμό και πρόσβαση στην εγκατάσταση. Κάθε χρήστης βλέπει τα δεδομένα που του επιτρέπονται.</li>
+<li><strong>Ζητά κωδικό κάθε φορά στο κινητό;</strong> Βεβαιωθείτε ότι το <strong>Να με θυμάσαι</strong> μένει τσεκαρισμένο στην είσοδο.</li>
+<li><strong>Και η λίστα αναφορών έχει σύνδεσμο.</strong> Η κατηγορία και η ομαδοποίηση που διαλέγετε γράφονται στη διεύθυνση, οπότε μπαίνει κι αυτή σε σελιδοδείκτη.</li>
+<li><strong>Το όνομα του εικονιδίου</strong> το δίνετε εσείς στο βήμα 4. Το προεπιλεγμένο όνομα είναι <strong>MARS</strong>.</li>
+</ul></article><article class="doc" id="system-reports" data-url="kb/system-reports.html"><h2 class="one-title"><a href="#system-reports" title="Στην αρχή του άρθρου">20. Αναφορές Συστήματος</a></h2><p class="lead">Οι Αναφορές Συστήματος είναι η έτοιμη βιβλιοθήκη του MARS. Τις τρέχετε όπως είναι ή τις χρησιμοποιείτε ως βάση για δικές σας.</p><h3 id="system-reports-s1">Τι κάνει</h3>
+<p>Μόλις συνδεθείτε, οι <strong>Αναφορές Συστήματος</strong> σας δίνουν έτοιμες αναφορές για τις συνηθισμένες ερωτήσεις μιας επιχείρησης. Δεν χρειάζεται να στήσετε τίποτα από την αρχή.</p>
+<p>Μερικές αναφορές ανήκουν μόνο στη δική σας εγκατάσταση. Στη λίστα φαίνονται με κατηγορία «CUSTOM».</p>
+<h3 id="system-reports-s2">Πότε το χρησιμοποιώ</h3>
+<ul>
+<li>Ως νέος χρήστης: ψάχνετε στις Αναφορές Συστήματος πριν φτιάξετε οτιδήποτε. Πιθανότατα η αναφορά που θέλετε υπάρχει.</li>
+<li>Ως βάση: βρίσκετε μια αναφορά που είναι «σχεδόν» αυτό που θέλετε, αλλάζετε διάσταση ή περίοδο και την κρατάτε στις Αναφορές Χρήστη.</li>
+</ul>
+<h3 id="system-reports-s3">Βήματα</h3>
+<ol>
+<li>Πατήστε <strong>Αναφορές Συστήματος</strong>.</li>
+<li>Με <strong>Ομάδες Αναφορών</strong> βλέπετε τις αναφορές ανά θέμα. Με <strong>Ανάπτυξη</strong> ανοίγουν όλες οι ομάδες.</li>
+<li>Η στήλη <strong>Κατηγορίες Αθροιστών</strong> δείχνει τι μετρά κάθε αναφορά. Οι στήλες <strong>Διάσταση 1</strong> και <strong>Διάσταση 2</strong> δείχνουν πώς χωρίζεται.</li>
+<li>Πατήστε μια αναφορά για να την τρέξετε από τις <strong>Γρήγορες επιλογές</strong>.</li>
+<li>Για να την προσαρμόσετε, πατήστε το γρανάζι, αλλάξτε ό,τι θέλετε, πατήστε <strong>Εμφάνιση Αναφοράς</strong> και μετά <strong>Προσθήκη σε Αναφορές Χρήστη</strong>.</li>
+</ol>
+<figure class="shot" id="shot-S29"><img src="../media/shots/S29.png" alt="Αναφορές Συστήματος σε Ομάδες Αναφορών" width="1656" height="1176" loading="lazy"><figcaption>Αναφορές Συστήματος σε Ομάδες Αναφορών</figcaption></figure>
+<h3 id="system-reports-s4">Συμβουλές και συχνά λάθη</h3>
+<ul>
+<li><strong>Δεν μπορώ να αλλάξω μια αναφορά συστήματος.</strong> Αλλάζει μόνο ο διαχειριστής. Εσείς κρατάτε τη δική σας εκδοχή στις Αναφορές Χρήστη.</li>
+<li><strong>Αν ο διαχειριστής βελτιώσει μια αναφορά συστήματος,</strong> οι αναφορές χρήστη που φτιάξατε από αυτήν <strong>δεν</strong> αλλάζουν. Είναι ανεξάρτητα αντίγραφα.</li>
+<li><strong>Δεν βλέπετε μια αναφορά που αναφέρει το Wiki;</strong> Η λίστα δείχνει μόνο αναφορές με αθροιστές στους οποίους έχετε πρόσβαση.</li>
+</ul></article><article class="doc" id="archiving-categories" data-url="kb/archiving-categories.html"><h2 class="one-title"><a href="#archiving-categories" title="Στην αρχή του άρθρου">21. Αρχειοθέτηση και κατηγορίες αναφορών</a></h2><p class="lead">Πώς οργανώνονται οι αναφορές στο MARS: Αναφορές Συστήματος, Χρήστη και Αρχείου, με ομάδες και αναζήτηση.</p><h3 id="archiving-categories-s1">Τι κάνει</h3>
+<p>Η λίστα αναφορών χωρίζεται σε τρεις κατηγορίες:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Κατηγορία</th>
+<th>Τι περιέχει</th>
+<th>Ποιος τη βλέπει</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Αναφορές Συστήματος</strong></td>
+<td>Οι έτοιμες αναφορές του συστήματος</td>
+<td>Όλοι οι χρήστες της εγκατάστασης</td>
+</tr>
+<tr>
+<td><strong>Αναφορές Χρήστη</strong></td>
+<td>Οι αναφορές που αποθηκεύσατε με τις δικές σας ρυθμίσεις</td>
+<td>Εσείς</td>
+</tr>
+<tr>
+<td><strong>Αναφορές Αρχείου</strong></td>
+<td>Κάθε εκτέλεση. Από τη χθεσινή ημέρα και πριν μένουν τα σύνολα</td>
+<td>Κάθε χρήστης βλέπει μόνο τις δικές του εκτελέσεις</td>
+</tr>
+</tbody>
+</table></div>
+<p>Μέσα σε κάθε κατηγορία, οι αναφορές <strong>ομαδοποιούνται αυτόματα</strong> ανάλογα με τους αθροιστές τους (π.χ. όλες οι αναφορές πωλήσεων μαζί). Η επικεφαλίδα κάθε ομάδας γράφει πόσες αναφορές έχει.</p>
+<h3 id="archiving-categories-s2">Πότε το χρησιμοποιώ</h3>
+<p>Έχετε 15 αναφορές χρήστη και θέλετε να βρείτε γρήγορα αυτές που αφορούν αγορές. Ανοίγετε <strong>Αναφορές Χρήστη</strong>, πατάτε <strong>Ομάδες Αναφορών</strong> και πηγαίνετε στην ομάδα των αγορών. Ή γράφετε «αγορ» στην <strong>Αναζήτηση</strong>.</p>
+<h3 id="archiving-categories-s3">Βήματα</h3>
+<ol>
+<li>Πατήστε <strong>Αναφορές Συστήματος</strong>, <strong>Αναφορές Χρήστη</strong> ή <strong>Αναφορές Αρχείου</strong>.</li>
+<li>
+<p>Διαλέξτε πώς θα φαίνονται:
+   - <strong>Ομάδες Αναφορών</strong>: ομάδες ανά κατηγορίες αθροιστών.
+   - <strong>Λίστα Αναφορών</strong>: απλή λίστα.</p>
+<figure class="shot"><img src="../media/shots/S29.png" alt="Αναφορές Συστήματος σε Ομάδες Αναφορών" width="1656" height="1176" loading="lazy"><figcaption>Αναφορές Συστήματος σε Ομάδες Αναφορών</figcaption></figure>
+</li>
+<li>
+<p>Με <strong>Ανάπτυξη</strong> / <strong>Σύμπτυξη</strong> ανοίγετε ή κλείνετε όλες τις ομάδες. Με κλικ στην επικεφαλίδα μιας ομάδας ανοίγει ή κλείνει μόνο αυτή.</p>
+</li>
+<li>Γράψτε στην <strong>Αναζήτηση</strong> μέρος του ονόματος ή του κωδικού.</li>
+<li>Για να προσθέσετε μια αναφορά στις <strong>Αναφορές Χρήστη</strong>: τρέξτε την και πατήστε <strong>Προσθήκη σε Αναφορές Χρήστη</strong> στο μενού ▼ των αποτελεσμάτων.</li>
+</ol>
+<p>Η λίστα δείχνει για κάθε αναφορά: <strong>Περιγραφή</strong>, <strong>Κωδικός</strong>, <strong>Διάσταση 1</strong>, <strong>Διάσταση 2</strong>, <strong>Κατηγορίες Αθροιστών</strong>, <strong>Γρήγορο Φίλτρο</strong>, <strong>Οριακή Ημ/νία</strong>, <strong>Ημ/νία Δημιουργίας</strong>.</p>
+<figure class="shot" id="shot-S55"><img src="../media/shots/S55.png" alt="Η λίστα «Αναφορές Αρχείου»" width="1656" height="1149" loading="lazy"><figcaption>Η λίστα «Αναφορές Αρχείου»</figcaption></figure>
+<h3 id="archiving-categories-s4">Συμβουλές και συχνά λάθη</h3>
+<ul>
+<li><strong>Οι Αναφορές Αρχείου</strong> εμφανίζονται πάντα ως απλή λίστα, με την πιο πρόσφατη εκτέλεση πρώτη.</li>
+<li><strong>Η επιλογή σας γράφεται στη διεύθυνση της σελίδας.</strong> Αν βάλετε σελιδοδείκτη στα «Αναφορές Χρήστη σε ομάδες», θα ανοίγει πάντα έτσι.</li>
+<li><strong>Η «Προσθήκη σε Αναφορές Χρήστη» φτιάχνει αντίγραφο.</strong> Αλλαγές στο αντίγραφο δεν επηρεάζουν την αρχική αναφορά.</li>
+<li><strong>Δεν βλέπετε μια αναφορά που βλέπει συνάδελφος;</strong> Η λίστα δείχνει μόνο αναφορές με αθροιστές στους οποίους έχετε πρόσβαση.</li>
+</ul></article><article class="doc" id="historical-reports" data-url="kb/historical-reports.html"><h2 class="one-title"><a href="#historical-reports" title="Στην αρχή του άρθρου">22. Ιστορικές αναφορές</a></h2><p class="lead">Κάθε εκτέλεση αναφοράς καταγράφεται στις Αναφορές Αρχείου. Στις σημερινές βλέπετε όλα τα αποτελέσματα, ενώ από τη χθεσινή ημέρα και πριν μένουν τα σύνολα, όπως ήταν τότε.</p><h3 id="historical-reports-s1">Τι κάνει</h3>
+<p>Με κάθε <strong>Εμφάνιση Αναφοράς</strong> δημιουργείται μια εγγραφή στις <strong>Αναφορές Αρχείου</strong>, με:</p>
+<ul>
+<li>τις ρυθμίσεις που είχε τότε η αναφορά,</li>
+<li>τα αποτελέσματα όπως βγήκαν (από την επόμενη ημέρα μένουν μόνο τα σύνολα),</li>
+<li>την ημερομηνία και ώρα της εκτέλεσης.</li>
+</ul>
+<p>Όταν ανοίγετε μια εκτέλεση από τις Αναφορές Αρχείου, <strong>δεν ξανατρέχει</strong>. Βλέπετε τα αποθηκευμένα νούμερα, ακόμα κι αν στο μεταξύ άλλαξαν τα δεδομένα στο SoftOne. Στις εκτελέσεις από τη χθεσινή ημέρα και πριν μένουν <strong>μόνο τα σύνολα</strong>, όχι οι αναλυτικές γραμμές.</p>
+<h3 id="historical-reports-s2">Πότε το χρησιμοποιώ</h3>
+<ul>
+<li>Στη σύσκεψη του μήνα παρουσιάσατε μια εικόνα πωλήσεων. Μετά από εβδομάδες, κάποιος ρωτά «ποια ήταν τα σύνολα που δείξαμε τότε;». Ανοίγετε την εκτέλεση από τις Αναφορές Αρχείου.</li>
+<li>Θέλετε να δείτε πόσο άλλαξαν τα σύνολα από τότε. Ανοίγετε την παλιά εκτέλεση και, δίπλα, πατάτε <strong>Ανανέωση</strong> για μια νέα.</li>
+</ul>
+<h3 id="historical-reports-s3">Βήματα</h3>
+<ol>
+<li>Στη λίστα, πατήστε <strong>Αναφορές Αρχείου</strong>. Η πιο πρόσφατη εκτέλεση είναι πρώτη.</li>
+<li>Βρείτε την εκτέλεση (αναζήτηση με όνομα ή κωδικό, στήλη <strong>Ημ/νία Δημιουργίας</strong>).</li>
+<li>Πατήστε πάνω της. Ανοίγουν τα αποθηκευμένα αποτελέσματα σε νέα καρτέλα (για παλαιότερες ημέρες, τα σύνολα).</li>
+<li>Πάνω από τον πίνακα βλέπετε την ημερομηνία των δεδομένων και πόσο παλιά είναι (π.χ. «[Πριν από: 2η 3ω 15λ]»).</li>
+<li>Για νέα εκτέλεση με τα τρέχοντα δεδομένα, ανοίξτε το μενού ▼ και πατήστε <strong>Ανανέωση</strong>.</li>
+</ol>
+<figure class="shot" id="shot-S32"><img src="../media/shots/S32.png" alt="Κεφαλίδα αποτελεσμάτων με τίτλο και «[Πριν από: …]»" width="1656" height="1093" loading="lazy"><figcaption>Κεφαλίδα αποτελεσμάτων με τίτλο και «[Πριν από: …]»</figcaption></figure>
+<h3 id="historical-reports-s4">Συμβουλές και συχνά λάθη</h3>
+<ul>
+<li><strong>Αρχείο ή Οριακή ημ/νία;</strong> Οι Αναφορές Αρχείου δείχνουν τα νούμερα <strong>όπως ήταν</strong> τη στιγμή της εκτέλεσης (για παλαιότερες ημέρες, μόνο τα σύνολα). Η Οριακή ημ/νία ξανατρέχει την αναφορά <strong>με τα σημερινά δεδομένα</strong>, σαν να ήταν άλλη μέρα.</li>
+<li><strong>Η εκτέλεση δεν αλλάζει την αρχική αναφορά.</strong> Είναι αντίγραφο.</li>
+<li><strong>Πόσο κρατιούνται οι εκτελέσεις;</strong> Οι εκτελέσεις μένουν στο Αρχείο για πάντα. Από τη χθεσινή ημέρα και πριν κρατιούνται τα σύνολά τους.</li>
+<li><strong>Θέλετε μια εκτέλεση να είναι πάντα εύκολα προσβάσιμη;</strong> Πατήστε <strong>Προσθήκη σε Αναφορές Χρήστη</strong> όσο τη βλέπετε.</li>
+<li><strong>Σύγκριση δύο εκτελέσεων</strong> γίνεται ανοίγοντάς τες σε δύο καρτέλες. Δεν υπάρχει αυτόματη σύγκριση.</li>
+</ul></article><article class="doc" id="use-cases" data-url="kb/use-cases.html"><h2 class="one-title"><a href="#use-cases" title="Στην αρχή του άρθρου">23. Έτοιμα σενάρια: 10 αναφορές βήμα βήμα</a></h2><p class="lead">Δέκα συνηθισμένες επιχειρησιακές ερωτήσεις και πώς στήνεται η αναφορά που τις απαντά.</p><div class="panel panel-note"><span class="panel-icon">ℹ️</span><div><p><strong>Σημείωση για τις περιόδους:</strong> οι περίοδοι «Εναρξη Ετους», «Σήμερα» και «Λήξη Ετους» εμφανίζονται με αυτά τα ονόματα στη λίστα. Όπου τα βήματα περιγράφουν άλλη περίοδο με λόγια (π.χ. «αρχή μήνα»), διαλέξτε την αντίστοιχη γραμμή της λίστας.</p></div></div>
+<p>Σε όλα τα σενάρια:</p>
+<ul>
+<li>ξεκινάτε από τις ρυθμίσεις μιας αναφοράς (λίστα → πατάτε την αναφορά → γρανάζι),</li>
+<li>ο αθροιστής είναι η «Καθαρή Αξία Πωλήσεων», εκτός αν γράφεται άλλος,</li>
+<li>στο τέλος πατάτε <strong>Εμφάνιση Αναφοράς</strong> και, αν θέλετε να την κρατήσετε, <strong>Προσθήκη σε Αναφορές Χρήστη</strong>.</li>
+</ul>
+<hr />
+<h3 id="use-cases-s1">1. «Πέρυσι σαν σήμερα» vs φέτος</h3>
+<p><strong>Ερώτηση:</strong> Πώς πάμε φέτος σε σχέση με το ίδιο σημείο πέρυσι;</p>
+<ol>
+<li><strong>Διάσταση 1:</strong> «Επωνυμίες Πελατών».</li>
+<li><strong>Αθροιστής (a1):</strong> Καθαρή Αξία Πωλήσεων. <strong>Από:</strong> «Εναρξη Ετους». <strong>Έως:</strong> «Σήμερα».</li>
+<li><strong>Αθροιστής (a2):</strong> ίδιος αθροιστής. <strong>Από:</strong> «Εναρξη Ετους» με <strong>Πριν από έτη = 1</strong>. <strong>Έως:</strong> «Σήμερα» με <strong>Πριν από έτη = 1</strong>.</li>
+<li><strong>Στήλες:</strong> 1η <code>a1</code>, 2η <code>a2</code>, 3η <code>a1-a2</code> (μορφή <strong>Διαφορά Αξιών</strong>), 4η <code>(a1-a2)/(a2)*100</code> (μορφή <strong>Διαφορά Ποσοστών</strong>).</li>
+<li><strong>Ταξινόμηση:</strong> <strong>Στήλη 1 Max-&gt;Min</strong>.</li>
+</ol>
+<p>Κάθε μέρα η αναφορά προχωρά μόνη της και στα δύο έτη.</p>
+<figure class="shot" id="shot-S49"><img src="../media/shots/S49.png" alt="Παράδειγμα με μεικτό κέρδος πωλήσεων. Με την Καθαρή Αξία Πωλήσεων η αναφορά στήνεται ακριβώς το ίδιο" width="1656" height="1105" loading="lazy"><figcaption>Παράδειγμα με μεικτό κέρδος πωλήσεων. Με την Καθαρή Αξία Πωλήσεων η αναφορά στήνεται ακριβώς το ίδιο</figcaption></figure>
+<h3 id="use-cases-s2">2. Pareto 80-20 πελατών</h3>
+<p><strong>Ερώτηση:</strong> Ποιοι πελάτες φέρνουν το 80% του τζίρου;</p>
+<ol>
+<li><strong>Διάσταση 1:</strong> «Επωνυμίες Πελατών», ταξινόμηση <strong>Στήλη 1 Max-&gt;Min</strong>.</li>
+<li><strong>Αθροιστής (a1):</strong> Καθαρή Αξία Πωλήσεων, φέτος.</li>
+<li><strong>Στήλες:</strong> 1η <code>a1</code>, 2η <code>a1p</code> (μορφή <strong>Ποσοστό</strong>), 3η <code>a1x</code> (μορφή <strong>Ποσοστό</strong>).</li>
+<li>Στα αποτελέσματα, η 3η στήλη (Προοδευτική %Συμμετοχη) δείχνει πού φτάνετε το 80%. Πατήστε <strong>Εμφάνιση Φίλτρων</strong> και γράψτε <code>80</code> στο <strong>έως</strong> της 3ης στήλης για να μείνουν μόνο αυτοί οι πελάτες.</li>
+</ol>
+<figure class="shot" id="shot-S50"><img src="../media/shots/S50.png" alt="Παράδειγμα Pareto με μεικτό κέρδος. Η ίδια ανάλυση γίνεται και με την Καθαρή Αξία Πωλήσεων ή με άλλον αθροιστή" width="1656" height="794" loading="lazy"><figcaption>Παράδειγμα Pareto με μεικτό κέρδος. Η ίδια ανάλυση γίνεται και με την Καθαρή Αξία Πωλήσεων ή με άλλον αθροιστή</figcaption></figure>
+<h3 id="use-cases-s3">3. Αλλαγή κατάταξης πελατών</h3>
+<p><strong>Ερώτηση:</strong> Ποιοι πελάτες ανέβηκαν ή έπεσαν στην κατάταξη σε σχέση με πέρυσι;</p>
+<ol>
+<li><strong>Διάσταση 1:</strong> «Επωνυμίες Πελατών».</li>
+<li><strong>a1:</strong> Καθαρή Αξία Πωλήσεων φέτος. <strong>a2:</strong> ίδιος αθροιστής πέρυσι (<strong>Πριν από έτη = 1</strong>).</li>
+<li><strong>Στήλες:</strong> 1η <code>a1</code>, 2η <code>a1t</code> (μορφή <strong>Θέση</strong>), 3η <code>a2t</code> (μορφή <strong>Θέση</strong>), 4η <code>a2t-a1t</code> (μορφή <strong>Διαφορά Θέσεων</strong>).</li>
+<li><strong>Ταξινόμηση:</strong> <strong>Στήλη 4 Min-&gt;Max</strong>, για να δείτε πρώτους όσους έπεσαν περισσότερο.</li>
+</ol>
+<p>Θετικός αριθμός στην 4η στήλη = ο πελάτης ανέβηκε θέσεις. Π.χ. από την 5η στην 8η θέση δίνει -3.</p>
+<figure class="shot" id="shot-S51"><img src="../media/shots/S51.png" alt="Παράδειγμα με προμηθευτές και αξία αγορών, ταξινομημένο κατά τη θέση φέτος. Για πελάτες και πωλήσεις η αναφορά στήνεται όπως παραπάνω" width="1656" height="934" loading="lazy"><figcaption>Παράδειγμα με προμηθευτές και αξία αγορών, ταξινομημένο κατά τη θέση φέτος. Για πελάτες και πωλήσεις η αναφορά στήνεται όπως παραπάνω</figcaption></figure>
+<h3 id="use-cases-s4">4. Πωλήσεις πωλητή χωρίς συγκεκριμένα είδη</h3>
+<p><strong>Ερώτηση:</strong> Πόσα πούλησε κάθε πωλητής, και πόσα από αυτά χωρίς τις ομάδες ειδών Χ και Υ;</p>
+<ol>
+<li><strong>Διάσταση 1:</strong> «Πωλητής (Salesman) (Γραμμής)».</li>
+<li><strong>a1:</strong> Καθαρή Αξία Πωλήσεων φέτος. <strong>a2:</strong> ο ίδιος αθροιστής, ίδια περίοδος.</li>
+<li><strong>1ο Φίλτρο:</strong> «X_Ομάδες Ειδών», τιμές Χ και Υ, <strong>Εφαρμογή σε στήλες:</strong> 2.</li>
+<li><strong>Στήλες:</strong> 1η <code>a1</code> (όλες οι πωλήσεις), 2η <code>a2</code> (χωρίς Χ και Υ), 3η <code>a2/(a1)*100</code> (μορφή <strong>Ποσοστό</strong>).</li>
+</ol>
+<p>Τα φίλτρα που αρχίζουν από «X_» <strong>εξαιρούν</strong> τις τιμές που επιλέγετε.</p>
+<h3 id="use-cases-s5">5. Μερίδιο κάθε εμπορικής κατηγορίας</h3>
+<p><strong>Ερώτηση:</strong> Τι ποσοστό των πωλήσεων κάνει κάθε κατηγορία, φέτος και πέρυσι;</p>
+<ol>
+<li><strong>Διάσταση 1:</strong> «Εμπορικές Κατηγορίες Ειδών», ταξινόμηση <strong>Στήλη 1 Max-&gt;Min</strong>.</li>
+<li><strong>a1:</strong> φέτος. <strong>a2:</strong> πέρυσι (<strong>Πριν από έτη = 1</strong>).</li>
+<li><strong>Στήλες:</strong> <code>a1</code>, <code>a1p</code>, <code>a2</code>, <code>a2p</code>, <code>a1p-a2p</code> (μορφή <strong>Διαφορά Ποσοστών</strong>).</li>
+</ol>
+<h3 id="use-cases-s6">6. Πελάτες που πέφτουν πάνω από 20%</h3>
+<p><strong>Ερώτηση:</strong> Ποιοι πελάτες αγόρασαν φέτος πάνω από 20% λιγότερα από πέρυσι;</p>
+<ol>
+<li>Στήστε το σενάριο 1.</li>
+<li>Στο <strong>Επιλέξτε πράξη (πχ a1&gt;a2 and a3&gt;10)</strong> κάτω από τη Διάσταση 1 γράψτε: <code>a1&lt;a2*0.8</code>.</li>
+<li>Η αναφορά θα δείχνει μόνο αυτούς τους πελάτες, κάθε φορά που τρέχει.</li>
+</ol>
+<h3 id="use-cases-s7">7. Πωλητές και οι πελάτες τους (drill-down)</h3>
+<p><strong>Ερώτηση:</strong> Πώς πάει κάθε πωλητής, και ποιοι πελάτες του φέρνουν τη διαφορά;</p>
+<ol>
+<li><strong>Διάσταση 1:</strong> «Πωλητής (Salesman) (Συν/νου)». <strong>Διάσταση 2:</strong> «Επωνυμίες Πελατών».</li>
+<li><strong>a1:</strong> φέτος, <strong>a2:</strong> πέρυσι (Πριν από έτη = 1). Στήλες <code>a1</code>, <code>a2</code>, <code>a1-a2</code>.</li>
+<li>Στα αποτελέσματα, πατήστε σε έναν πωλητή για να ανοίξουν οι πελάτες του.</li>
+<li>Αν προσθέσετε στήλη <code>a1t</code> (μορφή <strong>Θέση</strong>), στις γραμμές της 2ης διάστασης δείχνει τη θέση κάθε πελάτη <strong>μέσα</strong> στους πελάτες του πωλητή.</li>
+</ol>
+<h3 id="use-cases-s8">8. Η αναφορά όπως ήταν στο τέλος του προηγούμενου μήνα</h3>
+<p><strong>Ερώτηση:</strong> Τι θα έδειχνε η αναφορά «μήνας μέχρι σήμερα» την τελευταία μέρα του προηγούμενου μήνα;</p>
+<ol>
+<li>Ανοίξτε μια αναφορά με δυναμικές περιόδους (π.χ. «αρχή μήνα έως σήμερα»).</li>
+<li>Στις <strong>Γρήγορες επιλογές</strong>, στο <strong>Ημ/νία αναφοράς (προαιρετικό)</strong>, διαλέξτε την τελευταία μέρα του προηγούμενου μήνα.</li>
+<li>Πατήστε <strong>Εμφάνιση Αναφοράς</strong>. Όλες οι περίοδοι υπολογίζονται σαν «σήμερα» να ήταν εκείνη η μέρα.</li>
+</ol>
+<h3 id="use-cases-s9">9. Μηνιαία εξέλιξη πωλήσεων ανά περιοχή</h3>
+<p><strong>Ερώτηση:</strong> Πώς κινούνται οι πωλήσεις μήνα με μήνα σε κάθε περιοχή;</p>
+<ol>
+<li><strong>Διάσταση 1:</strong> «Ετος/Μήνας». <strong>Διάσταση 2:</strong> «Περιοχές Πελατών».</li>
+<li><strong>a1:</strong> Καθαρή Αξία Πωλήσεων, από «Εναρξη Ετους» έως «Σήμερα». <strong>a2:</strong> «Ποσ.1 Πωλήσεων», ίδια περίοδος.</li>
+<li><strong>Στήλες:</strong> <code>a1</code>, <code>a2</code>, <code>a1/(a2)</code> (μέση τιμή, μορφή <strong>Αξία</strong>).</li>
+<li><strong>Ταξινόμηση Διάστασης 1:</strong> <strong>Διάσταση Α-&gt;Ω</strong>, για να είναι οι μήνες στη σειρά.</li>
+</ol>
+<h3 id="use-cases-s10">10. Ρωτήστε τον AI Assistant</h3>
+<p><strong>Ερώτηση:</strong> Θέλω γρήγορα μια απάντηση χωρίς να στήσω φίλτρα.</p>
+<ol>
+<li>Τρέξτε την αναφορά του σεναρίου 1.</li>
+<li>Πατήστε <strong>AI</strong>.</li>
+<li>Γράψτε: «Ποιοι 10 πελάτες είχαν τη μεγαλύτερη πτώση σε αξία;» και πατήστε <strong>Αποστολή</strong>.</li>
+<li>Ο βοηθός απαντά με πίνακα και γράφημα. Αν σας ρωτήσει ποια στήλη εννοείτε, διαλέξτε από τις επιλογές.</li>
+</ol>
+<hr /></article><article class="doc" id="faq" data-url="kb/faq.html"><h2 class="one-title"><a href="#faq" title="Στην αρχή του άρθρου">24. Συχνές ερωτήσεις</a></h2><p class="lead">Απαντήσεις στις ερωτήσεις που κάνουν πιο συχνά οι χρήστες του MARS, από τη σύνδεση μέχρι τον AI Assistant.</p><h3 id="faq-s1">Σύνδεση και λογαριασμός</h3>
+<p><strong>1. Ξέχασα τον κωδικό μου. Τι κάνω;</strong>
+Στην οθόνη εισόδου πατήστε <strong>Ξέχασα τον κωδικό μου</strong>. Θα σας έρθει email με σύνδεσμο. Ο σύνδεσμος ισχύει μόνο για λίγα λεπτά, οπότε χρησιμοποιήστε τον αμέσως.</p>
+<figure class="shot" id="shot-S58"><img src="../media/shots/S58.png" alt="Οθόνη εισόδου με τον σύνδεσμο «Ξέχασα τον κωδικό μου»" width="1656" height="580" loading="lazy"><figcaption>Οθόνη εισόδου με τον σύνδεσμο «Ξέχασα τον κωδικό μου»</figcaption></figure>
+<figure class="shot" id="shot-S48"><img src="../media/shots/S48.png" alt="Οθόνη «Επαναφορά κωδικού»" width="1656" height="473" loading="lazy"><figcaption>Οθόνη «Επαναφορά κωδικού»</figcaption></figure>
+<p><strong>2. Μου βγάζει «Ο λογαριασμός είναι απενεργοποιημένος ή δεν υπάρχει».</strong>
+Ελέγξτε ότι γράψατε σωστά το email. Αν είναι σωστό, ο λογαριασμός σας έχει απενεργοποιηθεί. Μιλήστε με τον διαχειριστή.</p>
+<p><strong>3. Έβαλα λάθος κωδικό μερικές φορές και τώρα δεν με αφήνει.</strong>
+Μετά από αρκετές αποτυχημένες προσπάθειες ο λογαριασμός κλειδώνει για λίγο, για ασφάλεια. Περιμένετε λίγα λεπτά και ξαναδοκιμάστε, ή ζητήστε επαναφορά κωδικού.</p>
+<p><strong>4. Γιατί μου ζητά να διαλέξω εγκατάσταση;</strong>
+Έχετε πρόσβαση σε περισσότερες από μία βάσεις SoftOne. Διαλέξτε αυτή που θέλετε. Την αλλάζετε όποτε θέλετε από το <strong>Εγκατάσταση …</strong> στο πάνω μέρος.</p>
+<p><strong>5. Μπορώ να μη βάζω κωδικό κάθε φορά;</strong>
+Ναι. Στην είσοδο αφήστε τσεκαρισμένο το <strong>Να με θυμάσαι</strong> (είναι ήδη τσεκαρισμένο). Αν ο υπολογιστής ή το κινητό δεν είναι δικό σας, ξετσεκάρετέ το.</p>
+<h3 id="faq-s2">Βρίσκω και τρέχω αναφορές</h3>
+<p><strong>6. Πού βρίσκω τις αναφορές που έχω φτιάξει;</strong>
+Πατήστε <strong>Αναφορές Χρήστη</strong>.</p>
+<p><strong>7. Τι είναι το «Αναφορές Αρχείου»;</strong>
+Κάθε φορά που πατάτε <strong>Εμφάνιση Αναφοράς</strong>, η εκτέλεση κρατιέται εκεί με τα νούμερα εκείνης της στιγμής. Μπορείτε να την ξανανοίξετε όποτε θέλετε. Από τη χθεσινή ημέρα και πριν μένουν μόνο τα σύνολα.</p>
+<p><strong>8. Πώς βρίσκω γρήγορα μια αναφορά;</strong>
+Γράψτε μέρος του ονόματος ή του κωδικού της στο πεδίο <strong>Αναζήτηση</strong> της λίστας.</p>
+<p><strong>9. Ο συνάδελφός μου βλέπει μια αναφορά που εγώ δεν βλέπω. Γιατί;</strong>
+Η λίστα δείχνει μόνο αναφορές των οποίων όλους τους αθροιστές έχετε δικαίωμα να δείτε. Ζητήστε από τον διαχειριστή πρόσβαση στους αθροιστές που λείπουν.</p>
+<p><strong>10. Γιατί τα νούμερά μου διαφέρουν από του συναδέλφου μου στην ίδια αναφορά;</strong>
+Πιθανότατα έχετε διαφορετικά δικαιώματα. Π.χ. εσείς βλέπετε μόνο τους δικούς σας πελάτες. Επίσης ελέγξτε αν έχετε επιλέξει τις ίδιες εταιρείες και την ίδια ημερομηνία.</p>
+<p><strong>11. Η αναφορά μου βγαίνει άδεια. Τι φταίει;</strong>
+Ελέγξτε με τη σειρά:
+- Ότι επιλέξατε εταιρεία.
+- Τις περιόδους (μήπως το «Από» είναι μετά το «Έως»;).
+- Τα φίλτρα στηλών.
+- Τη συνθήκη γραμμών.</p>
+<p>Αν όλα είναι σωστά, ρωτήστε τον διαχειριστή αν σας έχει οριστεί σωστά ο πωλητής ή τα αυτόματα φίλτρα.</p>
+<p><strong>12. Μου βγάζει «Παρακαλώ επιλέξτε τουλάχιστον μια εταιρεία».</strong>
+Στις Γρήγορες επιλογές ή στις ρυθμίσεις, επιλέξτε μία ή περισσότερες εταιρείες από τη λίστα.</p>
+<h3 id="faq-s3">Φτιάχνω τη δική μου αναφορά</h3>
+<p><strong>13. Πού είναι το κουμπί «Νέα αναφορά»;</strong>
+Δεν υπάρχει. Ανοίγετε μια υπάρχουσα (π.χ. από τις Αναφορές Συστήματος), την αλλάζετε και την προσθέτετε στις Αναφορές Χρήστη. Ή ζητάτε από τον <strong>AI Assistant</strong> να τη φτιάξει.</p>
+<p><strong>14. Άλλαξα τις ρυθμίσεις, αλλά την επόμενη φορά η αναφορά είναι όπως πριν. Γιατί;</strong>
+Η <strong>Εμφάνιση Αναφοράς</strong> τρέχει με τις αλλαγές, αλλά δεν τις αποθηκεύει. Σε αναφορά χρήστη πατήστε <strong>Αποθήκευση αλλαγών</strong>. Σε αναφορά συστήματος, πατήστε <strong>Προσθήκη σε Αναφορές Χρήστη</strong> από τα αποτελέσματα.</p>
+<p><strong>15. Γιατί δεν βλέπω «Αποθήκευση αλλαγών»;</strong>
+Εμφανίζεται μόνο σε αναφορές χρήστη και μόνο αφού αλλάξετε κάτι. Οι αναφορές συστήματος αλλάζουν μόνο από τον διαχειριστή.</p>
+<p><strong>16. Πώς βάζω φέτος και πέρυσι δίπλα δίπλα;</strong>
+Βάλτε τον ίδιο αθροιστή στα a1 και a2. Στο a2 γράψτε <strong>Πριν από έτη = 1</strong> και στο «Από» και στο «Έως». Δείτε το σενάριο «Πέρυσι σαν σήμερα».</p>
+<p><strong>17. Μπορώ να έχω στην ίδια αναφορά όλες τις πωλήσεις και μόνο μιας κατηγορίας;</strong>
+Ναι. Βάλτε τον ίδιο αθροιστή δύο φορές και, στα <strong>Φίλτρα στηλών</strong>, εφαρμόστε το φίλτρο της κατηγορίας μόνο στη μία στήλη.</p>
+<p><strong>18. Θέλω τις πωλήσεις χωρίς κάποια είδη. Πώς τα εξαιρώ;</strong>
+Χρησιμοποιήστε φίλτρο που αρχίζει από «X_» (π.χ. «X_Ομάδες Ειδών»). Οι τιμές που επιλέγετε εκεί εξαιρούνται.</p>
+<p><strong>19. Πώς υπολογίζω ποσοστό μεταβολής;</strong>
+Σε μια στήλη γράψτε <code>(a1-a2)/(a2)*100</code> και διαλέξτε μορφή <strong>Διαφορά Ποσοστών</strong>. Βάζετε πάντα τον παρονομαστή σε παρένθεση.</p>
+<p><strong>20. Γράφω «α1» με ελληνικά. Πειράζει;</strong>
+Όχι. Το MARS το μετατρέπει μόνο του σε «a1».</p>
+<p><strong>21. Πόσες διαστάσεις και πόσους αθροιστές μπορώ να βάλω;</strong>
+Μέχρι 2 διαστάσεις, 10 αθροιστές, 10 στήλες και 10 φίλτρα στηλών ανά αναφορά.</p>
+<p><strong>22. Χρειάζομαι έναν υπολογισμό που δεν υπάρχει στη λίστα αθροιστών.</strong>
+Δοκιμάστε πρώτα μια υπολογισμένη στήλη ή ένα φίλτρο εξαίρεσης. Αν δεν αρκούν, ζητήστε <strong>εταιρικό αθροιστή</strong>. Φτιάχνεται ειδικά για την εταιρεία σας και δεν τον βλέπουν άλλοι πελάτες.</p>
+<h3 id="faq-s4">Αποτελέσματα, εξαγωγή, κινητό</h3>
+<p><strong>23. Πώς βλέπω μόνο τους πελάτες με τζίρο πάνω από 1.000;</strong>
+Στα αποτελέσματα, πατήστε <strong>Εμφάνιση Φίλτρων</strong> και γράψτε <code>1000</code> στο <strong>από</strong> κάτω από τη στήλη του τζίρου. Για να ισχύει κάθε φορά, βάλτε στις ρυθμίσεις τη συνθήκη <code>a1&gt;1000</code>.</p>
+<p><strong>24. Πατάω σε μια γραμμή και ανοίγουν άλλες γραμμές από κάτω. Τι είναι;</strong>
+Είναι το drill-down. Η αναφορά έχει 2η διάσταση και βλέπετε την ανάλυση της γραμμής. Ξαναπατήστε για να κλείσει.</p>
+<p><strong>25. Πώς στέλνω την αναφορά σε Excel;</strong>
+Μενού ▼ πάνω αριστερά → <strong>Λήψη Excel</strong>. Εξάγονται οι στήλες που φαίνονται.</p>
+<p><strong>26. Μπορώ να αλλάξω το PDF σε κάθετο;</strong>
+Όχι. Το PDF βγαίνει πάντα οριζόντιο. Αν χρειάζεστε άλλη μορφή, κατεβάστε σε Excel και εκτυπώστε από εκεί.</p>
+<p><strong>27. Πώς ανοίγω μια αναφορά με ένα κλικ κάθε πρωί;</strong>
+Μενού ▼ → <strong>Αντιγραφή Link Νέας αναφοράς</strong>, και βάλτε τον σύνδεσμο σε σελιδοδείκτη ή ως εικονίδιο στην αρχική οθόνη του κινητού.</p>
+<p><strong>28. Αν στείλω τον σύνδεσμο σε συνάδελφο, θα δει τα δικά μου νούμερα;</strong>
+Με το <strong>Link Υφιστάμενης αναφοράς</strong> ανοίγει την ίδια εκτέλεση (από την επόμενη ημέρα, μόνο τα σύνολά της). Πρέπει να έχει λογαριασμό και πρόσβαση στην εγκατάσταση, και ισχύουν τα δικά του δικαιώματα. Αν δεν έχει πρόσβαση έστω και σε έναν από τους αθροιστές της αναφοράς, η αναφορά δεν εμφανίζεται καθόλου. Αν έχει πρόσβαση σε όλους αλλά με φίλτρα, βλέπει τα αποτελέσματα με τα φίλτρα του εφαρμοσμένα.</p>
+<p><strong>29. Τι σημαίνει το «[Πριν από: 2η 3ω 15λ]» πάνω από την αναφορά;</strong>
+Πόσο παλιά είναι τα δεδομένα που βλέπετε. Για φρέσκα νούμερα, μενού ▼ → <strong>Ανανέωση</strong>.</p>
+<p><strong>30. Ποια η διαφορά Αναφορών Αρχείου και Οριακής ημερομηνίας;</strong>
+Οι <strong>Αναφορές Αρχείου</strong> δείχνουν τα νούμερα όπως ήταν τη στιγμή της εκτέλεσης (για παλαιότερες ημέρες, μόνο τα σύνολα). Η <strong>Οριακή ημ/νία</strong> ξανατρέχει την αναφορά με τα σημερινά δεδομένα, σαν «σήμερα» να ήταν άλλη μέρα.</p>
+<h3 id="faq-s5">AI Assistant</h3>
+<p><strong>31. Τι μπορώ να ρωτήσω τον AI Assistant;</strong>
+Οτιδήποτε αφορά τα δεδομένα της αναφοράς που έχετε ανοιχτή. Π.χ. «οι 10 μεγαλύτεροι πελάτες», «ποιο είδος έπεσε περισσότερο», «κάνε μια γενική ανάλυση». Μπορεί επίσης να σας φτιάξει νέα αναφορά.</p>
+<p><strong>32. Τα δεδομένα μου φεύγουν προς την υπηρεσία AI;</strong>
+Ο βοηθός χρησιμοποιεί εξωτερική υπηρεσία AI και δουλεύει μόνο με τα αποτελέσματα της αναφοράς σας, όπως τα βλέπετε εσείς. Έρχεται σύντομα ανωνυμοποίηση: τα ονόματα (πελάτες, είδη, πωλητές) θα αντικαθίστανται με κωδικούς πριν σταλούν. Τα ποσά και οι ημερομηνίες θα στέλνονται όπως είναι.</p>
+<p><strong>33. Ο βοηθός έγραψε «Δεν έλαβα απάντηση από το σύστημα σε αυτόν τον γύρο».</strong>
+Προσωρινό πρόβλημα. Ξαναστείλτε το μήνυμα.</p></article><article class="doc" id="roles" data-url="kb/roles.html"><h2 class="one-title"><a href="#roles" title="Στην αρχή του άρθρου">25. Ρόλοι και δικαιώματα</a></h2><p class="lead">Στο MARS, το τι βλέπει ο καθένας δεν εξαρτάται μόνο από τον ρόλο του. Εξαρτάται κυρίως από τους αθροιστές που του έχουν δοθεί και τα αυτόματα φίλτρα που τους συνοδεύουν. Έτσι ο ίδιος ρόλος δίνει «πωλητή», «διευθυντή» ή «οικονομικό».</p><h3 id="roles-s1">Πώς λειτουργεί</h3>
+<p>Για κάθε άτομο, ο διαχειριστής ορίζει τρία πράγματα:</p>
+<ol>
+<li><strong>Ρόλο:</strong> τι μπορεί να κάνει στην εφαρμογή (π.χ. αν διαχειρίζεται χρήστες).</li>
+<li><strong>Πρόσβαση:</strong> σε ποιες εγκαταστάσεις και ποιες εταιρείες έχει πρόσβαση.</li>
+<li><strong>Αθροιστές και αυτόματα φίλτρα:</strong> ποια νούμερα βλέπει, και με ποιον περιορισμό. Για παράδειγμα, «Καθαρή Αξία Πωλήσεων, μόνο για τον πωλητή Χ» ή «… μόνο για την περιοχή Βορείου Ελλάδος».</li>
+</ol>
+<p>Το τρίτο είναι το πιο σημαντικό. Όταν ο χρήστης διαλέγει έναν αθροιστή, το φίλτρο του μπαίνει <strong>αυτόματα</strong>. Δεν μπορεί να το αφαιρέσει, ούτε χρειάζεται να το θυμάται.</p>
+<h3 id="roles-s2">Οι ρόλοι της εφαρμογής</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Ρόλος</th>
+<th>Σε απλά λόγια</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>SYSTEM ADMIN</strong></td>
+<td>Ο διαχειριστής. Βλέπει το μενού <strong>Διαχείριση</strong> και ορίζει εγκαταστάσεις, χρήστες, δικαιώματα, Groups και ρυθμίσεις AI. Αλλάζει τις Αναφορές Συστήματος. Μπορεί να δει τη λίστα αναφορών όπως τη βλέπει άλλος χρήστης.</td>
+</tr>
+<tr>
+<td><strong>SN</strong></td>
+<td>Χρήστης της εγκατάστασης. Βλέπει τις Αναφορές Συστήματος της εγκατάστασής του, τις κοινές αναφορές του συστήματος, και τις δικές του Αναφορές Χρήστη και Αναφορές Αρχείου.</td>
+</tr>
+<tr>
+<td><strong>CUSTOM SN</strong></td>
+<td>Όπως ο SN, με μία διαφορά: βλέπει μόνο τις δικές του αναφορές. Ο SN βλέπει μαζί και τις δικές του και του συστήματος.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="roles-s3">Πώς στήνονται οι συνηθισμένοι «ρόλοι» της επιχείρησης</h3>
+<p>Αυτά δεν είναι ξεχωριστοί ρόλοι στην εφαρμογή. Είναι <strong>συνδυασμοί</strong> ρόλου, πρόσβασης και αθροιστών με φίλτρα.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Θέλετε</th>
+<th>Πώς το στήνει ο διαχειριστής</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Πωλητής</strong> που βλέπει μόνο τις δικές του πωλήσεις</td>
+<td>Κανονικός χρήστης με συγκεκριμένους αθροιστές πωλήσεων και αυτόματο φίλτρο στον ίδιο ως πωλητή</td>
+</tr>
+<tr>
+<td><strong>Υπεύθυνος ομάδας</strong> που βλέπει τους πωλητές του</td>
+<td>Αθροιστές πωλήσεων με αυτόματο φίλτρο στους πωλητές της ομάδας</td>
+</tr>
+<tr>
+<td><strong>Περιφερειακός διευθυντής</strong></td>
+<td>Αθροιστές με αυτόματο φίλτρο στην περιοχή του</td>
+</tr>
+<tr>
+<td><strong>Διευθυντής πωλήσεων</strong></td>
+<td>Όλοι οι αθροιστές πωλήσεων, χωρίς φίλτρο</td>
+</tr>
+<tr>
+<td><strong>Οικονομικός διευθυντής</strong></td>
+<td>Αθροιστές πωλήσεων, αγορών και οικονομικών, χωρίς φίλτρο, σε όλες τις εταιρείες</td>
+</tr>
+<tr>
+<td><strong>Υπεύθυνος μιας εταιρείας του ομίλου</strong></td>
+<td>Πρόσβαση μόνο σε εκείνη την εταιρεία</td>
+</tr>
+<tr>
+<td><strong>Διαχειριστής</strong></td>
+<td>SYSTEM ADMIN</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="roles-s4">Τι σημαίνει αυτό για τον χρήστη</h3>
+<ul>
+<li><strong>Δύο συνάδελφοι ανοίγουν την ίδια αναφορά και βλέπουν διαφορετικά νούμερα.</strong> Είναι σωστό: ο καθένας βλέπει όσα του επιτρέπονται.</li>
+<li><strong>Δεν βλέπετε κάποια αναφορά;</strong> Η λίστα δείχνει μόνο αναφορές με αθροιστές στους οποίους έχετε πρόσβαση.</li>
+<li><strong>Η επικεφαλίδα κάθε στήλης</strong> γράφει και τα φίλτρα που εφαρμόστηκαν. Έτσι φαίνεται και ο αυτόματος περιορισμός.</li>
+<li><strong>Χρειάζεστε περισσότερα;</strong> Ζητήστε το από τον διαχειριστή σας.</li>
+</ul></article><article class="doc" id="admin-guide" data-url="kb/admin-guide.html"><h2 class="one-title"><a href="#admin-guide" title="Στην αρχή του άρθρου">26. Οδηγός διαχειριστή</a></h2><p class="lead">Για τον διαχειριστή του MARS: εγκαταστάσεις, χρήστες, δικαιώματα, αυτόματα φίλτρα (data fencing), Groups διαστάσεων, εταιρικοί αθροιστές, Αναφορές Συστήματος και ρυθμίσεις AI.</p><h3 id="admin-guide-s1">Τι κάνει</h3>
+<p>Ο διαχειριστής (ρόλος SYSTEM ADMIN) βλέπει στο πάνω μενού το <strong>Διαχείριση</strong> με τις επιλογές <strong>Εγκαταστάσεις</strong>, <strong>Ρόλοι</strong>, <strong>Χρήστες</strong>, <strong>Διαστάσεις</strong>, <strong>Ημερομηνίες</strong>, <strong>Ρυθμίσεις AI</strong>, <strong>Agents</strong>, <strong>Workflow</strong>. Όταν έχει επιλέξει εγκατάσταση, βλέπει και τις <strong>Ρυθμίσεις Group</strong>.</p>
+<h3 id="admin-guide-s2">1. Εγκαταστάσεις</h3>
+<p>Κάθε εγκατάσταση είναι μία βάση SoftOne συνδεδεμένη με το MARS.</p>
+<ol>
+<li><strong>Διαχείριση → Εγκαταστάσεις</strong>. Η λίστα δείχνει Εγκατάσταση, Serial Number, Ενεργό.</li>
+<li>Για νέα ή υπάρχουσα εγκατάσταση, συμπληρώστε: <strong>Επωνυμία</strong>, <strong>ΑΦΜ</strong>, <strong>Serial Number</strong>, <strong>Όνομα χρήστη</strong>, <strong>Κωδικός</strong>, <strong>App Id</strong>, <strong>Url</strong>, <strong>Ενεργή</strong>.</li>
+<li>Στον πίνακα από κάτω προσθέστε τις εταιρείες της εγκατάστασης (<strong>id Εταιρείας</strong>, <strong>Περιγραφή</strong>).</li>
+<li>
+<p>Πατήστε <strong>Αποθήκευση</strong> (ή <strong>Ενημέρωση</strong>).</p>
+<figure class="shot" id="shot-S36"><img src="../media/shots/S36.png" alt="Φόρμα εγκατάστασης (στοιχεία σύνδεσης θολωμένα)" width="1656" height="1185" loading="lazy"><figcaption>Φόρμα εγκατάστασης (στοιχεία σύνδεσης θολωμένα)</figcaption></figure>
+</li>
+<li>
+<p>Σε νέα εγκατάσταση, πατήστε <strong>Δημιουργία πινάκων</strong>. Έτσι στήνονται στη βάση του πελάτη όσα χρειάζεται το MARS.</p>
+</li>
+</ol>
+<p>Τα στοιχεία σύνδεσης με το SoftOne τα δίνει ο πελάτης (ο υπεύθυνος μηχανογράφησής του).</p>
+<h3 id="admin-guide-s3">2. Χρήστες</h3>
+<ol>
+<li><strong>Διαχείριση → Χρήστες</strong> → νέος χρήστης: <strong>Email</strong>, <strong>Επίθετο</strong>, <strong>Όνομα</strong>, <strong>Κωδικός</strong>, <strong>Επαλήθευση κωδικού</strong>, <strong>Ρόλος</strong>. Πατήστε <strong>Αποθήκευση</strong>.</li>
+<li>Ανοίξτε τον χρήστη (<strong>Διαχείριση χρήστη</strong>). Εκεί αλλάζετε <strong>Όνομα</strong>, <strong>Επώνυμο</strong>, <strong>Ρόλος</strong> και <strong>Ενεργός</strong>. Το «Ενεργός» το βγάζετε για να κλείσετε έναν λογαριασμό χωρίς να τον σβήσετε.</li>
+<li>Στον πίνακα των εγκαταστάσεων, προσθέστε μια γραμμή για κάθε εγκατάσταση που θα βλέπει ο χρήστης:
+   - <strong>Εγκατάσταση</strong>
+   - <strong>Χρήστης Softone</strong>: ο αντίστοιχος χρήστης στο SoftOne.
+   - <strong>Πρόσβαση σε εταιρείες</strong>: ποιες εταιρείες της εγκατάστασης βλέπει.
+   - <strong>Default εταιρείες</strong>: ποιες είναι προεπιλεγμένες.</li>
+<li>
+<p>Πατήστε <strong>Ενημέρωση</strong>.</p>
+<figure class="shot" id="shot-S37"><img src="../media/shots/S37.png" alt="«Διαχείριση χρήστη» με τον πίνακα εγκαταστάσεων" width="1656" height="1185" loading="lazy"><figcaption>«Διαχείριση χρήστη» με τον πίνακα εγκαταστάσεων</figcaption></figure>
+</li>
+</ol>
+<h3 id="admin-guide-s4">3. Δικαιώματα αθροιστών και αυτόματα φίλτρα (data fencing)</h3>
+<p>Εδώ ορίζετε <strong>τι νούμερα βλέπει ο καθένας</strong>. Αυτό κάνει ένα άτομο «πωλητή», «υπεύθυνο περιοχής» ή «διευθυντή».</p>
+<ol>
+<li>Στη <strong>Διαχείριση χρήστη</strong>, στη γραμμή της εγκατάστασης, πατήστε το εικονίδιο με το βέλος. Εκεί ορίζετε ποιους αθροιστές έχει δικαίωμα να βλέπει ο χρήστης σε αυτή την εγκατάσταση.</li>
+<li>Ανοίγει ο πίνακας με στήλες <strong>Αθροιστής</strong>, <strong>Φίλτρο</strong>, <strong>Τιμές Φίλτρου</strong>.</li>
+<li>
+<p>Σε κάθε γραμμή:
+   - Πατήστε στο <strong>Αθροιστής</strong> και διαλέξτε από το <strong>Επιλέξτε Αθροιστή</strong> (μπορείτε να επιλέξετε πολλούς). Πατήστε <strong>Αποδοχή</strong>.</p>
+<figure class="shot" id="shot-S38"><img src="../media/shots/S38.png" alt="Παράθυρο «Επιλέξτε Αθροιστή»: οι αθροιστές που θα βλέπει ο χρήστης" width="1656" height="1097" loading="lazy"><figcaption>Παράθυρο «Επιλέξτε Αθροιστή»: οι αθροιστές που θα βλέπει ο χρήστης</figcaption></figure>
+</li>
+</ol>
+<ul>
+<li>Αν ο χρήστης πρέπει να βλέπει τους αθροιστές αυτούς <strong>περιορισμένους</strong>, πατήστε στο <strong>Φίλτρο</strong> και διαλέξτε διάσταση (π.χ. πωλητής, περιοχή, αποθήκη).</li>
+<li>Πατήστε στο <strong>Τιμές Φίλτρου</strong> και τσεκάρετε τις τιμές (π.χ. οι τρεις πωλητές της ομάδας). Πατήστε <strong>Αποδοχή</strong>.
+4. Πατήστε <strong>Ενημέρωση</strong>.</li>
+</ul>
+<p><strong>Τι πετυχαίνετε:</strong></p>
+<ul>
+<li>Ο χρήστης βλέπει στη λίστα <strong>μόνο</strong> αναφορές των οποίων <strong>όλους</strong> τους αθροιστές έχει δικαίωμα να δει.</li>
+<li>Όταν διαλέγει αθροιστή, βλέπει μόνο τους επιτρεπόμενους.</li>
+<li>Όταν τρέχει αναφορά, το φίλτρο του αθροιστή μπαίνει <strong>αυτόματα</strong> στις στήλες αυτού του αθροιστή. Ο χρήστης δεν μπορεί να το αφαιρέσει.</li>
+</ul>
+<p><strong>Παραδείγματα:</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Άτομο</th>
+<th>Αθροιστές</th>
+<th>Φίλτρο</th>
+<th>Τιμές</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Πωλητής</td>
+<td>Αθροιστές πωλήσεων</td>
+<td>Πωλητής</td>
+<td>Ο ίδιος</td>
+</tr>
+<tr>
+<td>Υπεύθυνος ομάδας</td>
+<td>Αθροιστές πωλήσεων</td>
+<td>Πωλητής</td>
+<td>Οι πωλητές της ομάδας</td>
+</tr>
+<tr>
+<td>Υπεύθυνος καταστήματος</td>
+<td>Αθροιστές πωλήσεων και αποθήκης</td>
+<td>Αποθήκη</td>
+<td>Η αποθήκη του καταστήματος</td>
+</tr>
+<tr>
+<td>Διευθυντής πωλήσεων</td>
+<td>Όλοι οι αθροιστές πωλήσεων</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<div class="panel panel-note"><span class="panel-icon">ℹ️</span><div><p>Ο <strong>πωλητής</strong> είναι κανονικός χρήστης: του δίνετε συγκεκριμένους αθροιστές, με φίλτρα που τον περιορίζουν <strong>μόνο στις δικές του πωλήσεις</strong>.</p></div></div>
+<h3 id="admin-guide-s5">4. Groups διαστάσεων και φίλτρων</h3>
+<p>Τα Groups είναι οι σύντομες λίστες που εμφανίζονται στις <strong>Γρήγορες επιλογές</strong> (1η ΔΙΑΣΤΑΣΗ, 2η ΔΙΑΣΤΑΣΗ, ΦΙΛΤΡΟ). Έτσι ο χρήστης αλλάζει διάσταση με ένα κλικ, χωρίς να ψάχνει σε όλο τον κατάλογο.</p>
+<ol>
+<li><strong>Ρυθμίσεις Group</strong> (στο πάνω μενού). Η λίστα <strong>Group Διαστάσεων/Φίλτρου</strong> δείχνει Id, Κωδικός, Περιγραφή, Εταιρείες, Sn, Σχετικό Group, Περιγραφή Σχετικού Group.</li>
+<li>Νέο ή επεξεργασία: συμπληρώστε <strong>Κωδικός</strong> και <strong>Περιγραφή</strong>. Το <strong>Serial Number</strong> φαίνεται για ενημέρωση.</li>
+<li>Στον πίνακα προσθέστε διαστάσεις (<strong>Διάσταση</strong>, <strong>Περιγραφή Διάστασης</strong>, <strong>Κατηγορία</strong>). Η <strong>Κατηγορία</strong> ορίζει πού εμφανίζεται η γραμμή: <strong>1</strong> = μόνο στο Group διαστάσεων, <strong>2</strong> = μόνο στο Group φίλτρων, <strong>3</strong> = και στα δύο.</li>
+<li>
+<p>Πατήστε <strong>Αποθήκευση</strong>.</p>
+<figure class="shot" id="shot-S40"><img src="../media/shots/S40.png" alt="Group Διάστασης: λίστα (πάνω) και επεξεργασία (κάτω)" width="1656" height="1556" loading="lazy"><figcaption>Group Διάστασης: λίστα (πάνω) και επεξεργασία (κάτω)</figcaption></figure>
+</li>
+<li>
+<p>Στις ρυθμίσεις μιας αναφοράς, στην ενότητα <strong>Γρήγορες Επιλογές</strong>, ορίστε <strong>Group 1ης Διάστασης</strong>, <strong>Group 2ης Διάστασης</strong> και <strong>Group Φίλτρου</strong>.</p>
+</li>
+</ol>
+<h3 id="admin-guide-s6">5. Αναφορές Συστήματος</h3>
+<p>Ο διαχειριστής είναι ο μόνος που αλλάζει τις Αναφορές Συστήματος. Ανοίγει τις ρυθμίσεις, κάνει τις αλλαγές και πατά <strong>Αποθήκευση αλλαγών</strong>. Οι αλλαγές ισχύουν για όλους, <strong>εκτός</strong> από αναφορές χρήστη που έχουν ήδη αντιγραφεί από αυτήν.</p>
+<h3 id="admin-guide-s7">6. Διαστάσεις, περίοδοι και εταιρικοί αθροιστές</h3>
+<ul>
+<li><strong>Διαχείριση → Διαστάσεις</strong> και <strong>Διαχείριση → Ημερομηνίες</strong>: βλέπετε τον κατάλογο και πατάτε <strong>Συγχρονισμός με Datalink Demo</strong> για να φέρετε την τελευταία έκδοση του κεντρικού καταλόγου.</li>
+<li><strong>Εταιρικοί αθροιστές και διαστάσεις</strong> δημιουργούνται εκτός οθόνης, απευθείας στη βάση. Συνδέονται με τη συγκεκριμένη εγκατάσταση του πελάτη και δεν επηρεάζουν άλλες εγκαταστάσεις. Αφού δημιουργηθούν, δώστε τους στους χρήστες από τα δικαιώματα αθροιστών (ενότητα 3). Για νέο εταιρικό αθροιστή ή διάσταση στείλτε αίτημα στη Datalink.</li>
+</ul>
+<h3 id="admin-guide-s8">7. Προβολή ως άλλος χρήστης</h3>
+<p>Πάνω δεξιά, η λίστα <strong>-- Εγώ --</strong> σας δείχνει τη λίστα αναφορών όπως τη βλέπει κάποιος άλλος χρήστης της εγκατάστασης. Χρήσιμο για να ελέγξετε τα δικαιώματα που ορίσατε.</p>
+<figure class="shot" id="shot-S41"><img src="../media/shots/S41.png" alt="Ανοιχτή λίστα «-- Εγώ --» (προβολή ως άλλος χρήστης)" width="1656" height="1096" loading="lazy"><figcaption>Ανοιχτή λίστα «-- Εγώ --» (προβολή ως άλλος χρήστης)</figcaption></figure>
+<h3 id="admin-guide-s9">8. Ρυθμίσεις AI</h3>
+<ul>
+<li><strong>Ρυθμίσεις AI</strong>: οι οδηγίες (prompts) που καθοδηγούν τον βοηθό.</li>
+<li><strong>Agents</strong> και <strong>Workflow</strong>: προχωρημένες ρυθμίσεις για το πώς συνεργάζονται τα βήματα του βοηθού. Αλλάξτε τες μόνο με οδηγίες της Datalink.</li>
+</ul>
+<h3 id="admin-guide-s10">Συμβουλές και συχνά λάθη</h3>
+<ul>
+<li><strong>Ο χρήστης δεν βλέπει καμία αναφορά:</strong> δεν έχει γραμμή εγκατάστασης ή δεν έχει δικαίωμα σε κανέναν αθροιστή.</li>
+<li><strong>Ο χρήστης δεν βλέπει μια συγκεκριμένη αναφορά:</strong> του λείπει δικαίωμα σε έναν από τους αθροιστές της.</li>
+<li><strong>Ελέγξτε πάντα με «-- Εγώ --»</strong> μετά από αλλαγή δικαιωμάτων.</li>
+</ul></article><article class="doc" id="technical-architecture" data-url="kb/technical-architecture.html"><h2 class="one-title"><a href="#technical-architecture" title="Στην αρχή του άρθρου">27. MARS — Δεδομένα και πρόσβαση (για IT)</a></h2><p class="lead">Πού μένουν τα δεδομένα του MARS, ποιος βλέπει τι και τι στέλνεται στην υπηρεσία AI.</p><h3 id="technical-architecture-s1">Πού μένουν τα δεδομένα</h3>
+<figure class="shot" id="shot-S57"><img src="../media/shots/S57.png" alt="Διάγραμμα ροής δεδομένων: χρήστης, εφαρμογή MARS, οι δύο βάσεις και η υπηρεσία AI" width="1600" height="1130" loading="lazy"><figcaption>Διάγραμμα ροής δεδομένων: χρήστης, εφαρμογή MARS, οι δύο βάσεις και η υπηρεσία AI</figcaption></figure>
+<p>Το MARS χρησιμοποιεί δύο βάσεις.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Βάση</th>
+<th>Τι περιέχει</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Βάση SoftOne του πελάτη</strong></td>
+<td>Τα δεδομένα του ERP, τα αποτελέσματα των αναφορών και οι βοηθητικοί πίνακες του MARS</td>
+</tr>
+<tr>
+<td><strong>Βάση της εφαρμογής MARS</strong></td>
+<td>Χρήστες και ρόλοι, εγκαταστάσεις, δικαιώματα, Groups, ορισμοί αναφορών, κατάλογοι διαστάσεων, αθροιστών και περιόδων, αντίγραφο αποτελεσμάτων για την οθόνη και τον AI Assistant, ρυθμίσεις και ιστορικό του AI</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Η αναφορά εκτελείται πάνω στα δεδομένα της βάσης SoftOne του πελάτη.</li>
+<li>Στις <strong>Αναφορές Αρχείου</strong>, από τη χθεσινή ημέρα και πριν μένουν μόνο τα σύνολα των εκτελέσεων.</li>
+</ul>
+<h3 id="technical-architecture-s2">Ποιος βλέπει τι</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Τι περιορίζεται</th>
+<th>Πώς</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Εγκαταστάσεις και εταιρείες</strong></td>
+<td>Ο διαχειριστής ορίζει σε ποιες έχει πρόσβαση ο κάθε χρήστης</td>
+</tr>
+<tr>
+<td><strong>Αθροιστές</strong></td>
+<td>Ο κάθε χρήστης έχει λίστα επιτρεπόμενων αθροιστών. Μια αναφορά εμφανίζεται μόνο αν του επιτρέπονται όλοι οι αθροιστές της</td>
+</tr>
+<tr>
+<td><strong>Αυτόματα φίλτρα</strong></td>
+<td>Σε κάθε αθροιστή μπορεί να οριστεί φίλτρο για τον χρήστη. Εφαρμόζεται αυτόματα</td>
+</tr>
+<tr>
+<td><strong>Αναφορές Αρχείου</strong></td>
+<td>Κάθε χρήστης βλέπει μόνο τις δικές του εκτελέσεις</td>
+</tr>
+<tr>
+<td><strong>Σύνδεσμος σε συνάδελφο</strong></td>
+<td>Ισχύουν τα δικαιώματα και τα φίλτρα εκείνου που τον ανοίγει</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="technical-architecture-s3">AI Assistant και δεδομένα</h3>
+<ul>
+<li>Ο βοηθός δουλεύει πάνω στα αποτελέσματα της αναφοράς που είναι ανοιχτή.</li>
+<li>Το μοντέλο AI <strong>δεν γράφει SQL</strong>. Προτείνει ένα δομημένο ερώτημα (στήλες, όριο, ταξινόμηση, συνθήκες), το οποίο ελέγχεται ως προς τα επιτρεπόμενα πεδία και τελεστές πριν εφαρμοστεί στα αποθηκευμένα αποτελέσματα.</li>
+<li>Χρησιμοποιείται εξωτερική υπηρεσία AI. Σήμερα στέλνονται σε αυτήν οι γραμμές του αποτελέσματος που χρειάζεται η ερώτηση, με τα ονόματα και τις τιμές τους.</li>
+<li><strong>Ανωνυμοποίηση (έρχεται σύντομα):</strong> τα ονόματα διαστάσεων, τιμών και αθροιστών θα αντικαθίστανται με κωδικούς πριν σταλούν. Τα ποσά και οι ημερομηνίες θα στέλνονται όπως είναι. Ο χρήστης θα βλέπει στην απάντηση τα πραγματικά ονόματα.</li>
+<li>Τα βήματα κάθε συνομιλίας καταγράφονται.</li>
+</ul></article></main>
+<aside class="toc"><div class="toc-title">Σε αυτή τη σελίδα</div><a class="toc-l2" href="#getting-started">1. Ξεκινώντας με το MARS</a><a class="toc-l2" href="#concepts">2. Βασικές έννοιες: διαστάσεις, αθροιστές, περίοδοι, φίλτρα</a><a class="toc-l2" href="#glossary">3. Γλωσσάρι του MARS</a><a class="toc-l2" href="#create-report">4. Δημιουργία αναφοράς</a><a class="toc-l2" href="#quick-options">5. Γρήγορες επιλογές</a><a class="toc-l2" href="#dimensions">6. Διαστάσεις</a><a class="toc-l2" href="#measures">7. Αθροιστές</a><a class="toc-l2" href="#date-periods">8. Περίοδοι και δυναμικά χρονικά διαστήματα</a><a class="toc-l2" href="#reference-date">9. Οριακή ημερομηνία: η αναφορά όπως θα ήταν μια άλλη μέρα</a><a class="toc-l2" href="#column-filters">10. Φίλτρα ανά στήλη</a><a class="toc-l2" href="#special-measures-rank-pareto">11. Ειδικοί αθροιστές: Θέση, Ποσοστό, Pareto</a><a class="toc-l2" href="#calculated-columns">12. Υπολογισμένες στήλες</a><a class="toc-l2" href="#custom-measures">13. Εταιρικοί αθροιστές</a><a class="toc-l2" href="#custom-dimensions">14. Εταιρικές διαστάσεις</a><a class="toc-l2" href="#ai-assistant">15. AI Assistant: ρωτήστε την αναφορά σας</a><a class="toc-l2" href="#numeric-filters-sorting">16. Αριθμητικά φίλτρα και ταξινόμηση</a><a class="toc-l2" href="#drill-down">17. Drill-down: από τη σύνοψη στη λεπτομέρεια</a><a class="toc-l2" href="#export-print">18. Εξαγωγή και εκτύπωση</a><a class="toc-l2" href="#bookmarks-mobile">19. Σύνδεσμοι, σελιδοδείκτες και κινητό</a><a class="toc-l2" href="#system-reports">20. Αναφορές Συστήματος</a><a class="toc-l2" href="#archiving-categories">21. Αρχειοθέτηση και κατηγορίες αναφορών</a><a class="toc-l2" href="#historical-reports">22. Ιστορικές αναφορές</a><a class="toc-l2" href="#use-cases">23. Έτοιμα σενάρια: 10 αναφορές βήμα βήμα</a><a class="toc-l2" href="#faq">24. Συχνές ερωτήσεις</a><a class="toc-l2" href="#roles">25. Ρόλοι και δικαιώματα</a><a class="toc-l2" href="#admin-guide">26. Οδηγός διαχειριστή</a><a class="toc-l2" href="#technical-architecture">27. MARS — Δεδομένα και πρόσβαση (για IT)</a></aside>
 </div>
 <footer class="footer"><div>© 2026 Datalink · M.A.R.S. (My Advanced Reporting System)</div>
 <div><a href="../privacy.html">Πολιτική απορρήτου και cookies</a> · <a href="#" onclick="MARSConsent.reset();return false">Ρυθμίσεις cookies</a></div></footer>
@@ -53,6 +1626,6 @@
 </div>
 <script src="../assets/search-index.js?v=f7d78362"></script>
 <script src="../assets/shots-index.js?v=059f555a"></script>
-<script src="../assets/app.js?v=61f6da98"></script>
+<script src="../assets/app.js?v=e9a039f6"></script>
 </body>
 </html>

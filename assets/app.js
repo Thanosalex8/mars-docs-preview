@@ -66,7 +66,8 @@
 
   // ---------- «Σε αυτή τη σελίδα» ----------
   var tocLinks = Array.prototype.slice.call(document.querySelectorAll(".toc a"));
-  if (tocLinks.length && "IntersectionObserver" in window) {
+  var wiki = Array.prototype.slice.call(document.querySelectorAll("main article[data-url]"));
+  if (!wiki.length && tocLinks.length && "IntersectionObserver" in window) {
     var heads = tocLinks.map(function (a) { return document.getElementById(a.getAttribute("href").slice(1)); });
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
@@ -76,6 +77,36 @@
       });
     }, {rootMargin: "-64px 0px -70% 0px"});
     heads.forEach(function (h) { if (h) io.observe(h); });
+  }
+
+  // ---------- Wiki: το αριστερό μενού ακολουθεί την ανάγνωση ----------
+  if (wiki.length) {
+    var side = document.querySelector(".sidebar"), now = null;
+    var follow = function () {
+      // τρέχον είναι το τελευταίο άρθρο που έφτασε στην κορυφή· στο τέλος της σελίδας, το τελευταίο
+      var art = wiki[0];
+      wiki.forEach(function (a) { if (a.getBoundingClientRect().top <= 120) art = a; });
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) art = wiki[wiki.length - 1];
+      if (art === now) return;
+      now = art;
+      var link = null;
+      side.querySelectorAll("a.side-art").forEach(function (l) {
+        var on = l.getAttribute("href") === "#" + art.id;
+        l.classList.toggle("current", on);
+        if (on) { link = l; l.setAttribute("aria-current", "true"); } else l.removeAttribute("aria-current");
+      });
+      side.querySelectorAll("details").forEach(function (d) { d.open = !!link && d.contains(link); });
+      tocLinks.forEach(function (l) { l.classList.toggle("on", l.getAttribute("href") === "#" + art.id); });
+      [[side, link], [document.querySelector(".toc"), document.querySelector(".toc a.on")]].forEach(function (p) {
+        if (!p[0] || !p[1]) return;  // κυλάει μόνο το μενού, όχι η σελίδα
+        var box = p[0].getBoundingClientRect(), el = p[1].getBoundingClientRect();
+        if (el.top < box.top + 40 || el.bottom > box.bottom - 40) p[0].scrollTop += el.top - box.top - box.height / 3;
+      });
+    };
+    window.addEventListener("scroll", follow, {passive: true});
+    window.addEventListener("resize", follow);
+    window.addEventListener("load", follow);
+    follow();
   }
 
   // Κλείσιμο μενού στο κινητό μετά από επιλογή
@@ -204,6 +235,15 @@
   function find(sid) {
     for (var i = 0; i < SHOTS.length; i++) if (SHOTS[i].s === sid) return i;
     return -1;
+  }
+
+  // Wiki: ο σύνδεσμος προς άρθρο μένει στην ίδια σελίδα, στην εικόνα του άρθρου αν την έχει
+  function inWiki(href, i) {
+    var m = href.match(/\/kb\/([a-z0-9-]+)(\.html)?(#.*)?$/);
+    var art = m && document.querySelector('main article[data-url="kb/' + m[1] + '.html"]');
+    if (!art) return null;
+    var img = /#shot-/.test(m[3] || "") && list[i].s && art.querySelector('img[src$="/' + list[i].s + '.png"]');
+    return {art: art, el: img ? img.parentNode : art};
   }
 
   // ---------- μεγέθυνση ----------
@@ -349,7 +389,7 @@
     box.querySelectorAll(".lb-nav").forEach(function (b) { b.hidden = list.length < 2; });
     box.classList.add("open");
     document.body.style.overflow = "hidden";
-    var art = img.closest("article[data-url]");  // Wiki 1 page: το άρθρο μέσα στο οποίο είναι η εικόνα
+    var art = img.closest("article[data-url]");  // Wiki: το άρθρο μέσα στο οποίο είναι η εικόνα
     show(i, own ? own.href : art ? P + art.getAttribute("data-url") : location.href);
     box.focus({preventScroll: true});
   }
@@ -369,7 +409,11 @@
     if (e.target.closest(".lb-down")) { glide(); return; }
     var a = e.target.closest("a");
     if (a) {  // σύνδεσμος: κλείνουν όλα και ανοίγει το άρθρο (σε νέα καρτέλα η προβολή μένει)
-      if (!e.metaKey && !e.ctrlKey && !e.shiftKey) close(false);
+      if (!e.metaKey && !e.ctrlKey && !e.shiftKey) {
+        close(false);
+        var spot = inWiki(a.href, current);
+        if (spot) { e.preventDefault(); history.pushState(null, "", "#" + spot.art.id); spot.el.scrollIntoView(); }
+      }
       return;
     }
     var img = e.target.closest(".lb-read figure.shot img");  // άλλη εικόνα μέσα στο άρθρο
