@@ -63,11 +63,6 @@
       if (e.key === "/" && document.activeElement.tagName !== "INPUT") { e.preventDefault(); input.focus(); }
     });
   }
-  var q2 = document.getElementById("q2");
-  if (q2 && input) {
-    q2.addEventListener("input", function () { input.value = q2.value; show(q2.value); window.scrollTo({top: 0}); });
-    q2.addEventListener("focus", function () { input.focus(); input.value = q2.value; });
-  }
 
   // ---------- «Σε αυτή τη σελίδα» ----------
   var tocLinks = Array.prototype.slice.call(document.querySelectorAll(".toc a"));
@@ -164,24 +159,48 @@
   }
 })();
 
-/* Μεγέθυνση εικόνων με κλικ */
+/* Μεγέθυνση εικόνων με κλικ, με βελάκια για την προηγούμενη και την επόμενη */
 (function () {
+  var imgs = Array.prototype.slice.call(document.querySelectorAll("figure.shot img"));
   var box = document.createElement("div");
   box.className = "lightbox";
   box.setAttribute("role", "dialog");
   box.setAttribute("aria-label", "Μεγέθυνση εικόνας");
-  box.innerHTML = '<button class="lb-close" aria-label="Κλείσιμο">✕</button><img alt=""><div class="lb-cap"></div>';
+  box.innerHTML = '<button class="lb-close" aria-label="Κλείσιμο">✕</button>' +
+    '<button class="lb-nav lb-prev" aria-label="Προηγούμενη εικόνα">‹</button>' +
+    '<img alt=""><div class="lb-cap"></div>' +
+    '<button class="lb-nav lb-next" aria-label="Επόμενη εικόνα">›</button>';
   document.body.appendChild(box);
+  var current = 0;
+  function show(i) {  // μετά την τελευταία ξαναρχίζει από την πρώτη, και αντίστροφα
+    current = (i + imgs.length) % imgs.length;
+    var img = imgs[current], big = box.querySelector("img");
+    big.src = img.src;
+    big.alt = img.alt;
+    var cap = img.parentNode.querySelector("figcaption");
+    box.querySelector(".lb-cap").textContent = cap ? cap.textContent : "";
+  }
   function close() { box.classList.remove("open"); document.body.style.overflow = ""; }
   box.addEventListener("click", close);
-  document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
-  document.querySelectorAll("figure.shot img").forEach(function (img) {
+  box.querySelectorAll(".lb-nav").forEach(function (b) {
+    b.hidden = imgs.length < 2;
+    b.addEventListener("click", function (e) {
+      e.stopPropagation();  // το κλικ στο βελάκι δεν κλείνει τη μεγέθυνση
+      show(current + (b.classList.contains("lb-next") ? 1 : -1));
+    });
+  });
+  document.addEventListener("keydown", function (e) {
+    if (!box.classList.contains("open")) return;
+    if (e.key === "Escape") close();
+    else if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+      e.preventDefault();
+      show(current + (e.key === "ArrowRight" ? 1 : -1));
+    }
+  });
+  imgs.forEach(function (img, i) {
     img.setAttribute("title", "Πατήστε για μεγέθυνση");
     img.addEventListener("click", function () {
-      box.querySelector("img").src = img.src;
-      box.querySelector("img").alt = img.alt;
-      var cap = img.parentNode.querySelector("figcaption");
-      box.querySelector(".lb-cap").textContent = cap ? cap.textContent : "";
+      show(i);
       box.classList.add("open");
       document.body.style.overflow = "hidden";
     });
