@@ -1,4 +1,4 @@
-/* M.A.R.S. Wiki — αναζήτηση, περιεχόμενα σελίδας, cookies/analytics */
+/* M.A.R.S. — αναζήτηση, περιεχόμενα σελίδας, cookies/analytics */
 (function () {
   var P = (window.MARS && window.MARS.prefix) || "";
   var DATA = window.MARS_SEARCH || [];
@@ -488,12 +488,13 @@
   "use strict";
   var opened = [];
   var title = null;
-  // Το όνομα του αρχείου PDF το παίρνει ο browser από τον τίτλο της σελίδας: π.χ. «MARS Wiki», «MARS Παρουσίαση»,
-  // και για ένα άρθρο «MARS Wiki - Δημιουργία αναφοράς»
+  // Το όνομα του αρχείου PDF το παίρνει ο browser από τον τίτλο της σελίδας: π.χ. «MARS», «MARS Παρουσίαση»,
+  // και για ένα άρθρο «MARS - Δημιουργία αναφοράς»
   var pdfName = function () {
     var tab = document.querySelector(".tab.active");
     var h1 = document.querySelector("article.doc:not([data-url]) > h1");
-    return "MARS " + (tab ? tab.textContent.trim() : "Wiki") + (h1 ? " - " + h1.textContent.trim() : "");
+    var section = tab ? tab.textContent.trim() : "";
+    return "MARS" + (section && section !== "Wiki" ? " " + section : "") + (h1 ? " - " + h1.textContent.trim() : "");
   };
   var prep = function () {
     if (title === null) { title = document.title; document.title = pdfName(); }

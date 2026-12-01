@@ -65,7 +65,7 @@
       "Τηλέφωνο: " + (v("phone") || "-"), "",
       "Ερωτήσεις που θέλω να δω στην επίδειξη:",
       v("questions") || "-", "",
-      "(Από τη σελίδα Παρουσίαση του M.A.R.S. Wiki)"
+      "(Από τη σελίδα Παρουσίαση του M.A.R.S.)"
     ].join("\r\n");
     var href = "mailto:" + to + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
     window.location.href = href;  // ανοίγει το πρόγραμμα email του επισκέπτη, που στέλνει το μήνυμα ο ίδιος
