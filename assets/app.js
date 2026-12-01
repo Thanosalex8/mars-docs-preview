@@ -159,96 +159,223 @@
   }
 })();
 
-/* Μεγέθυνση εικόνων με κλικ, με βελάκια για την προηγούμενη και την επόμενη */
+/* Κλικ σε εικόνα: η εικόνα σε όλο το παράθυρο, με μεγέθυνση, και από κάτω το άρθρο ή τα άρθρα της.
+   Τα βελάκια προχωρούν σε όλες τις εικόνες με τη σειρά του εγχειριδίου. Το ✕ αφήνει τη σελίδα εκεί που ήταν. */
 (function () {
   var imgs = Array.prototype.slice.call(document.querySelectorAll("figure.shot img"));
+  if (!imgs.length) return;
+  var P = (window.MARS && window.MARS.prefix) || "";
+  var SHOTS = window.MARS_SHOTS || [];  // [{s: κωδικός, c: λεζάντα, a: [{t: τίτλος άρθρου, u: διεύθυνση}]}]
+  var ZOOM_MAX = 4, ZOOM_STEP = 0.5;
+
   var box = document.createElement("div");
   box.className = "lightbox";
   box.setAttribute("role", "dialog");
-  box.setAttribute("aria-label", "Μεγέθυνση εικόνας");
+  box.setAttribute("aria-modal", "true");
+  box.setAttribute("aria-label", "Εικόνα και άρθρα");
+  box.tabIndex = -1;  // για κύλιση με το πληκτρολόγιο
   box.innerHTML = '<button class="lb-close" aria-label="Κλείσιμο">✕</button>' +
-    '<button class="lb-full" aria-pressed="false"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 5V1h4M11 1h4v4M15 11v4h-4M5 15H1v-4"/></svg><span></span></button>' +
+    '<div class="lb-stage">' +
+    '<div class="lb-zoom"><button class="lb-out" aria-label="Σμίκρυνση">−</button><span aria-live="polite"></span>' +
+    '<button class="lb-in" aria-label="Μεγέθυνση">+</button></div>' +
+    '<div class="lb-frame"><div class="lb-pan"><img alt="" draggable="false"></div>' +
     '<button class="lb-nav lb-prev" aria-label="Προηγούμενη εικόνα">‹</button>' +
-    '<img alt=""><div class="lb-cap"></div><div class="lb-links"></div>' +
-    '<button class="lb-nav lb-next" aria-label="Επόμενη εικόνα">›</button>';
+    '<button class="lb-nav lb-next" aria-label="Επόμενη εικόνα">›</button></div>' +
+    '<div class="lb-cap"></div><div class="lb-links"></div></div>' +
+    '<div class="lb-read"></div>';
   document.body.appendChild(box);
-  var current = 0, opened = 0;
+  var pan = box.querySelector(".lb-pan"), big = pan.querySelector("img"), read = box.querySelector(".lb-read");
   var links = box.querySelector(".lb-links");
-  links.addEventListener("click", function (e) {
-    e.stopPropagation();  // το κλικ εδώ δεν κλείνει τη μεγέθυνση
-    if (e.target.closest("a")) close();  // σύνδεσμος άρθρου: κλείνουν όλα και ανοίγει το άρθρο
-  });
+  var zoomIn = box.querySelector(".lb-in"), zoomOut = box.querySelector(".lb-out");
+  var list = [], current = 0, back = null, asked = 0, pages = {}, zoom = 1, shown = [];
 
-  // ---------- πλήρης οθόνη ----------
-  var fullBtn = box.querySelector(".lb-full");
-  function fsElement() { return document.fullscreenElement || document.webkitFullscreenElement; }
-  function setFull(on) {
-    box.classList.toggle("full", on);
-    fullBtn.setAttribute("aria-pressed", String(on));
-    fullBtn.querySelector("span").textContent = on ? "Έξοδος από πλήρη οθόνη" : "Πλήρης οθόνη";
-    // όπου ο browser δεν δίνει πλήρη οθόνη (π.χ. iPhone), η εικόνα απλώς γεμίζει το παράθυρο
-    var req = box.requestFullscreen || box.webkitRequestFullscreen;
-    var exit = document.exitFullscreen || document.webkitExitFullscreen;
-    var p = null;
-    if (on && req && !fsElement()) p = req.call(box);
-    else if (!on && exit && fsElement() === box) p = exit.call(document);
-    if (p && p.catch) p.catch(function () {});
+  function sidOf(src) { var m = (src || "").match(/\/(S\d+)\.png/); return m ? m[1] : null; }
+  function bare(url) { return new URL(url, location.href).pathname.replace(/\.html$/, ""); }
+  function find(sid) {
+    for (var i = 0; i < SHOTS.length; i++) if (SHOTS[i].s === sid) return i;
+    return -1;
   }
-  setFull(false);
-  fullBtn.addEventListener("click", function (e) {
-    e.stopPropagation();
-    setFull(!box.classList.contains("full"));
+
+  // ---------- μεγέθυνση ----------
+  function setZoom(z) {  // 1 = η εικόνα χωρά ολόκληρη· πάνω από 1 σύρεται μέσα στο πλαίσιο
+    z = Math.min(ZOOM_MAX, Math.max(1, z));
+    if (z > 1 && !big.naturalWidth) return;  // δεν έχει φορτώσει ακόμη
+    // το σημείο που ήταν στο κέντρο μένει στο κέντρο
+    var cx = (pan.scrollLeft + pan.clientWidth / 2) / pan.scrollWidth;
+    var cy = (pan.scrollTop + pan.clientHeight / 2) / pan.scrollHeight;
+    zoom = z;
+    pan.classList.toggle("zoomed", z > 1);
+    if (z > 1) {
+      var fit = Math.min(pan.clientWidth, pan.clientHeight * big.naturalWidth / big.naturalHeight);
+      big.style.width = Math.round(fit * z) + "px";
+      pan.scrollLeft = cx * pan.scrollWidth - pan.clientWidth / 2;
+      pan.scrollTop = cy * pan.scrollHeight - pan.clientHeight / 2;
+    } else {
+      big.style.width = "";
+      pan.scrollLeft = pan.scrollTop = 0;
+    }
+    box.querySelector(".lb-zoom span").textContent = Math.round(z * 100) + "%";
+    zoomOut.disabled = z <= 1;
+    zoomIn.disabled = z >= ZOOM_MAX;
+    if (document.activeElement === document.body || (document.activeElement || {}).disabled) box.focus({preventScroll: true});
+  }
+  zoomIn.addEventListener("click", function () { setZoom(zoom + ZOOM_STEP); });
+  zoomOut.addEventListener("click", function () { setZoom(zoom - ZOOM_STEP); });
+  window.addEventListener("resize", function () { if (box.classList.contains("open") && zoom > 1) setZoom(zoom); });
+  var drag = null;  // σύρσιμο με το ποντίκι· στην αφή κυλάει μόνο του
+  pan.addEventListener("pointerdown", function (e) {
+    if (zoom <= 1 || e.pointerType !== "mouse" || e.button !== 0) return;
+    drag = {x: e.clientX + pan.scrollLeft, y: e.clientY + pan.scrollTop};
+    pan.setPointerCapture(e.pointerId);
+    e.preventDefault();
   });
-  ["fullscreenchange", "webkitfullscreenchange"].forEach(function (name) {
-    document.addEventListener(name, function () {  // έξοδος με Esc: γυρίζει στην απλή μεγέθυνση
-      if (!fsElement() && box.classList.contains("full")) setFull(false);
+  pan.addEventListener("pointermove", function (e) {
+    if (!drag) return;
+    pan.scrollLeft = drag.x - e.clientX;
+    pan.scrollTop = drag.y - e.clientY;
+  });
+  ["pointerup", "pointercancel"].forEach(function (n) { pan.addEventListener(n, function () { drag = null; }); });
+
+  // ---------- τα άρθρα κάτω από την εικόνα ----------
+  function getPage(url) {  // το άρθρο της ανοιχτής σελίδας υπάρχει ήδη, τα άλλα φορτώνονται μία φορά
+    if (bare(url) === bare(location.href) && document.querySelector("main article.doc")) return Promise.resolve(document);
+    if (!pages[url]) {
+      pages[url] = fetch(url).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        return r.text();
+      }).then(function (t) { return new DOMParser().parseFromString(t, "text/html"); });
+      pages[url].catch(function () { delete pages[url]; });
+    }
+    return pages[url];
+  }
+  function fillRead(sid, arts) {
+    var turn = ++asked;
+    read.innerHTML = "";
+    arts.forEach(function (a, n) {
+      var url = new URL(P + a.u, location.href).href;
+      var part = document.createElement("section");
+      part.className = "lb-part";
+      part.setAttribute("data-url", a.u);
+      if (arts.length > 1) {
+        var count = document.createElement("p");
+        count.className = "lb-count";
+        count.textContent = "Άρθρο " + (n + 1) + " από " + arts.length;
+        part.appendChild(count);
+      }
+      read.appendChild(part);
+      getPage(url).then(function (doc) {
+        if (turn !== asked) return;  // στο μεταξύ άλλαξε η εικόνα
+        var art = document.createElement("article");
+        art.className = "doc";
+        Array.prototype.forEach.call(doc.querySelector("main article.doc").children, function (k) {
+          if (!k.matches(".meta, .related, .helpful, .prevnext")) art.appendChild(document.importNode(k, true));
+        });
+        art.querySelectorAll(".anchor, figure#shot-" + sid).forEach(function (el) { el.remove(); });
+        art.querySelectorAll("[id]").forEach(function (el) { el.removeAttribute("id"); });
+        // σύνδεσμοι και εικόνες: ως προς τη διεύθυνση του άρθρου
+        art.querySelectorAll("a[href]").forEach(function (l) { l.href = new URL(l.getAttribute("href"), url).href; });
+        art.querySelectorAll("img[src]").forEach(function (m) { m.src = new URL(m.getAttribute("src"), url).href; });
+        var end = document.createElement("a");
+        end.className = "btn btn-primary";
+        end.href = url + "#shot-" + sid;
+        end.textContent = "Πήγαινε στο άρθρο →";
+        art.appendChild(end);
+        part.appendChild(art);
+      }).catch(function () {  // χωρίς δίκτυο (ή από αρχείο): μένει ο σύνδεσμος
+        if (turn !== asked) return;
+        var fail = document.createElement("p");
+        fail.className = "lb-fail";
+        var l = document.createElement("a");
+        l.href = url + "#shot-" + sid;
+        l.textContent = a.t + " →";
+        fail.append("Το άρθρο δεν φορτώθηκε εδώ. Ανοίξτε το: ", l);
+        part.appendChild(fail);
+      });
     });
-  });
-  function show(i) {  // μετά την τελευταία ξαναρχίζει από την πρώτη, και αντίστροφα
-    current = (i + imgs.length) % imgs.length;
-    var img = imgs[current], big = box.querySelector("img");
-    big.src = img.src;
-    big.alt = img.alt;
-    var cap = img.parentNode.querySelector("figcaption");
-    box.querySelector(".lb-cap").textContent = cap ? cap.textContent : "";
-    // στις Φωτογραφίες: οι ίδιοι σύνδεσμοι άρθρου που έχει η εικόνα από κάτω
-    var own = img.parentNode.querySelector(".gallery-links");
-    links.innerHTML = own ? own.innerHTML : "";
   }
-  function close() {
+  function fillLinks(sid, arts) {
+    links.innerHTML = "";
+    if (!arts.length) return;
+    var more = document.createElement("button");
+    more.className = "lb-more";
+    more.textContent = (arts.length > 1 ? "Τα άρθρα (" + arts.length + ") από κάτω ↓" : "Το άρθρο από κάτω ↓");
+    links.appendChild(more);
+    arts.forEach(function (a) {
+      var l = document.createElement("a");
+      l.href = P + a.u + "#shot-" + sid;
+      l.textContent = a.t + " →";
+      links.appendChild(l);
+    });
+  }
+  function show(i, url) {  // μετά την τελευταία ξαναρχίζει από την πρώτη, και αντίστροφα
+    current = (i + list.length) % list.length;
+    var item = list[current];
+    // πρώτο το άρθρο από το οποίο ήρθατε, μετά τα υπόλοιπα
+    var from = bare(url || location.href);
+    shown = item.a.slice().sort(function (x, y) { return (bare(P + y.u) === from) - (bare(P + x.u) === from); });
+    setZoom(1);
+    big.src = item.src;
+    big.alt = item.c;
+    box.querySelector(".lb-cap").textContent = item.c;
+    fillLinks(item.s, shown);
+    box.scrollTop = 0;  // νέα εικόνα: ξεκινάμε από αυτήν
+    fillRead(item.s, shown);
+  }
+  function open(img) {
+    var i = find(sidOf(img.src));
+    var own = img.parentNode.querySelector(".gallery-links a");  // Φωτογραφίες: το πρώτο άρθρο της εικόνας
+    if (i >= 0) {
+      list = SHOTS.map(function (d) { return {s: d.s, c: d.c, a: d.a, src: P + "media/shots/" + d.s + ".png"}; });
+    } else {  // εικόνα που δεν ανήκει στη σειρά: φαίνεται μόνη της
+      list = [{src: img.src, c: img.alt, a: []}];
+      i = 0;
+    }
+    back = {x: window.scrollX, y: window.scrollY};
+    box.querySelectorAll(".lb-nav").forEach(function (b) { b.hidden = list.length < 2; });
+    box.classList.add("open");
+    document.body.style.overflow = "hidden";
+    show(i, own ? own.href : location.href);
+    box.focus({preventScroll: true});
+  }
+
+  // ---------- κλείσιμο και μετακίνηση ----------
+  function close(stay) {
     if (!box.classList.contains("open")) return;
-    setFull(false);
+    setZoom(1);
     box.classList.remove("open");
     document.body.style.overflow = "";
-    // αν αλλάξατε εικόνα, η σελίδα πηγαίνει σε αυτήν που βλέπατε τελευταία
-    if (current !== opened) imgs[current].parentNode.scrollIntoView({block: "center"});
+    // πάμε σε άρθρο (stay false): δεν γυρίζουμε στην παλιά θέση
+    if (stay && back) window.scrollTo({left: back.x, top: back.y, behavior: "instant"});
   }
-  box.addEventListener("click", function () {
-    if (!box.classList.contains("full")) close();  // σε πλήρη οθόνη ένα τυχαίο κλικ δεν κλείνει
+  box.querySelector(".lb-close").addEventListener("click", function () { close(true); });
+  box.addEventListener("click", function (e) {
+    if (e.target.closest(".lb-more")) { read.scrollIntoView({behavior: "smooth", block: "start"}); return; }
+    var a = e.target.closest("a");
+    if (a) {  // σύνδεσμος: κλείνουν όλα και ανοίγει το άρθρο (σε νέα καρτέλα η προβολή μένει)
+      if (!e.metaKey && !e.ctrlKey && !e.shiftKey) close(false);
+      return;
+    }
+    var img = e.target.closest(".lb-read figure.shot img");  // άλλη εικόνα μέσα στο άρθρο
+    if (img) {
+      var i = find(sidOf(img.src));
+      if (i >= 0) show(i, P + img.closest(".lb-part").getAttribute("data-url"));
+    }
   });
-  box.querySelector(".lb-close").addEventListener("click", close);
   box.querySelectorAll(".lb-nav").forEach(function (b) {
-    b.hidden = imgs.length < 2;
-    b.addEventListener("click", function (e) {
-      e.stopPropagation();  // το κλικ στο βελάκι δεν κλείνει τη μεγέθυνση
-      show(current + (b.classList.contains("lb-next") ? 1 : -1));
-    });
+    b.addEventListener("click", function () { show(current + (b.classList.contains("lb-next") ? 1 : -1)); });
   });
   document.addEventListener("keydown", function (e) {
-    if (!box.classList.contains("open")) return;
-    if (e.key === "Escape") { if (box.classList.contains("full")) setFull(false); else close(); }
+    if (!box.classList.contains("open") || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (e.key === "Escape") close(true);
+    else if (e.key === "+" || e.key === "=") setZoom(zoom + ZOOM_STEP);
+    else if (e.key === "-") setZoom(zoom - ZOOM_STEP);
     else if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
       e.preventDefault();
       show(current + (e.key === "ArrowRight" ? 1 : -1));
     }
   });
-  imgs.forEach(function (img, i) {
-    img.setAttribute("title", "Πατήστε για μεγέθυνση");
-    img.addEventListener("click", function () {
-      opened = i;
-      show(i);
-      box.classList.add("open");
-      document.body.style.overflow = "hidden";
-    });
+  imgs.forEach(function (img) {
+    img.setAttribute("title", "Πατήστε για την εικόνα μαζί με το άρθρο");
+    img.addEventListener("click", function () { open(img); });
   });
 })();
