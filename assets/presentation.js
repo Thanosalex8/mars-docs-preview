@@ -34,6 +34,26 @@
     });
   });
 
+  // ---------- «MARS & AI»: άνοιγμα / κλείσιμο όλων των οφελών ----------
+  var all = document.querySelector(".ai-all");
+  var bens = document.querySelectorAll(".ai-ben");
+  var sync = function () {
+    if (!all) return;
+    var open = Array.prototype.every.call(bens, function (d) { return d.open; });
+    all.textContent = open ? "Κλείσιμο όλων" : "Άνοιγμα όλων";
+    all.setAttribute("data-open", open ? "1" : "0");
+  };
+  if (all) {
+    all.addEventListener("click", function () {
+      var open = all.getAttribute("data-open") !== "1";
+      bens.forEach(function (d) { d.open = open; });
+      sync();
+    });
+    bens.forEach(function (d) { d.addEventListener("toggle", sync); });
+  }
+  // στο χαρτί φαίνονται όλα τα σημεία
+  window.addEventListener("beforeprint", function () { bens.forEach(function (d) { d.open = true; }); sync(); });
+
   // ---------- φόρμα επίδειξης ----------
   var form = document.getElementById("demo-form");
   if (!form) return;
