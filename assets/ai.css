@@ -1,11 +1,6 @@
 /* Σελίδα «MARS & AI»: πάνω στο presentation.css, μόνο όσα λείπουν από εκεί. */
 .ai-page{--ok:#1F845A;--x:#C9372C}
 
-/* Ετικέτα «Έρχεται σύντομα» */
-.soon{display:inline-block;vertical-align:middle;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
-  line-height:1;padding:5px 9px;border-radius:99px;background:#F3F0FF;color:#5E4DB2;box-shadow:inset 0 0 0 1px #DFD8FD;white-space:nowrap}
-.p-eyebrow .soon{margin-left:8px;letter-spacing:.04em}
-.p-dark .soon,.p-final .soon{background:rgba(184,172,246,.18);color:#D6CCFF;box-shadow:inset 0 0 0 1px rgba(184,172,246,.35)}
 
 /* Κορυφή */
 .ai-hero{padding-bottom:0}
@@ -73,8 +68,15 @@
 .ai-tools{display:flex;justify-content:flex-end;margin:-24px 0 14px}
 .ai-all{font:inherit;font-weight:600;font-size:14.5px;color:var(--blue);background:none;border:0;padding:6px 4px;cursor:pointer}
 .ai-all:hover{text-decoration:underline}
-.ai-bens{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
-.ai-ben{border-radius:16px;background:var(--surface);box-shadow:0 0 0 1px var(--border-soft);transition:box-shadow .2s}
+.ai-bens{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.ai-ben{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:stretch;overflow:hidden;border-radius:20px;background:var(--surface);box-shadow:0 0 0 1px var(--border-soft);transition:box-shadow .2s}
+.ai-ben-ph{position:relative;margin:0;min-height:320px;overflow:hidden;background:var(--sunken)}
+.ai-ben-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.ai-ben-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(12,102,228,.16),rgba(9,30,66,0) 55%)}
+.ai-ben.is-soon .ai-ben-ph::after{background:linear-gradient(135deg,rgba(130,100,240,.2),rgba(9,30,66,0) 55%)}
+.ai-ben:hover .ai-ben-ph img{transform:scale(1.04)}
+.ai-ben:nth-child(even) .ai-ben-ph{order:2}
+.ai-ben-in{display:flex;flex-direction:column;justify-content:center;min-width:0;padding:10px 0}
 .ai-ben:hover,.ai-ben[open]{box-shadow:0 0 0 1px rgba(12,102,228,.25),0 18px 40px -22px rgba(9,30,66,.3)}
 .ai-ben-h{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:16px;padding:22px 24px}
 .ai-ben-n{font-size:30px;font-weight:800;line-height:1;letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px #85B8FF}
@@ -140,10 +142,33 @@
   .ai-num,.ai-num:nth-child(n+4){grid-column:span 1}
   .ai-num:last-child{grid-column:span 2}
 }
+
+/* Προβλήματα: κόκκινο πάνω, πράσινη λύση κάτω, με φωτογραφία */
+.ai-prs{margin-top:8px}
+.ai-pr .ai-ben-ph::after{background:linear-gradient(135deg,rgba(201,55,44,.20),rgba(9,30,66,0) 58%)}
+.ai-pr.is-soon .ai-ben-ph::after{background:linear-gradient(135deg,rgba(201,55,44,.20),rgba(9,30,66,0) 58%)}
+.ai-pr-bad{padding:26px 28px 16px}
+.ai-pr-h{display:flex;align-items:center;gap:14px}
+.ai-pr .ai-x{margin:0;flex:none}
+.ai-xs{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:9px}
+.ai-xs li{position:relative;padding-left:30px;font-size:15px;color:var(--text-subtle);line-height:1.55}
+.ai-xs li::before{content:"";position:absolute;left:0;top:2px;width:20px;height:20px;border-radius:50%;background:#FFECEB url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23C9372C' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='m5 5 6 6M11 5l-6 6'/%3E%3C/svg%3E") center/11px no-repeat}
+.ai-pr-good{margin:0 14px 14px;padding:18px 20px 6px;border-radius:14px;background:var(--green-bg)}
+.ai-pr-gh{display:flex;align-items:center;flex-wrap:wrap;gap:8px;font-weight:700;font-size:15.5px;color:#164B35}
+.ai-pr-gh svg{flex:none;width:20px;height:20px;fill:none;stroke:var(--ok);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.ai-pr-good .p-check{margin:14px 0 12px}
+.ai-pr-good .p-check li{font-size:15px;color:var(--text-subtle);line-height:1.55}
+.ai-pr-good .p-check li b{color:var(--ink)}
+.ai-pr-good .p-check li::before{background-color:rgba(31,132,90,.14);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%231F845A' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4 8.5 2.6 2.5L12 5.5'/%3E%3C/svg%3E")}
+.ai-pr-good .soon{margin-left:4px;font-size:10px;padding:4px 7px}
 @media (max-width:900px){
   .ai-hero .p-hero-grid{grid-template-columns:minmax(0,1fr)}
   .ai-motto{margin-top:40px;padding:22px 20px}
-  .ai-bens{grid-template-columns:minmax(0,1fr)}
+  .ai-ben{grid-template-columns:minmax(0,1fr)}
+  .ai-ben-ph{min-height:0;aspect-ratio:16/9}
+  .ai-ben:nth-child(even) .ai-ben-ph{order:0}
+  .ai-ben-in{padding:0}
+  .ai-pr-bad{padding:20px 20px 12px}
   .ai-tools{margin-top:-28px}
 }
 @media (max-width:620px){
@@ -181,6 +206,8 @@
   .ai-hero .p-hero-grid{grid-template-columns:minmax(0,11fr) minmax(0,9fr)}
   .ai-ben::details-content{content-visibility:visible;display:block}
   .ai-ben-c::after{display:none}
+  .ai-ben-ph{display:none}.ai-ben{display:block}
+  .ai-pr-bad{padding:12px 16px 8px}.ai-pr-good{margin:0 10px 10px;padding:10px 14px 2px}.ai-xs li,.ai-pr-good .p-check li{font-size:12.5px}
   .ai-bens{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
   .ai-ben-h{padding:12px 16px}.ai-ben-body{padding:0 16px 12px}.ai-ben-body .p-check{margin-top:8px;gap:4px}
   .ai-ben-body li{font-size:12.5px}

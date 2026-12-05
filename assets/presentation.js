@@ -54,6 +54,90 @@
   // στο χαρτί φαίνονται όλα τα σημεία
   window.addEventListener("beforeprint", function () { bens.forEach(function (d) { d.open = true; }); sync(); });
 
+
+  // ---------- ζωντανή επίδειξη: ερωτήσεις που αλλάζουν την οθόνη ----------
+  (function () {
+    var root = document.getElementById("demo-q");
+    if (!root) return;
+    var btns = Array.prototype.slice.call(root.querySelectorAll(".dm-qs [role=tab]"));
+    var panes = Array.prototype.slice.call(root.querySelectorAll(".dm-pane"));
+    var cur = 0, timer = null, stopped = false;
+    document.documentElement.classList.add("js-dm");
+    var show = function (i, focus) {
+      cur = i;
+      btns.forEach(function (b, k) { b.setAttribute("aria-selected", k === i ? "true" : "false"); b.tabIndex = k === i ? 0 : -1; });
+      panes.forEach(function (p, k) { p.hidden = k !== i; });
+      if (focus) btns[i].focus();
+    };
+    var stop = function () { stopped = true; if (timer) { clearInterval(timer); timer = null; } };
+    btns.forEach(function (b, i) {
+      b.addEventListener("click", function () { stop(); show(i); });
+      b.addEventListener("keydown", function (e) {
+        var n = {ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1}[e.key];
+        if (!n) return;
+        e.preventDefault(); stop(); show((i + n + btns.length) % btns.length, true);
+      });
+    });
+    show(0);
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!reduce && "IntersectionObserver" in window) {
+      var vis = false;
+      new IntersectionObserver(function (en) { vis = en[0].isIntersecting; }, {threshold: .35}).observe(root);
+      timer = setInterval(function () { if (vis && !stopped) show((cur + 1) % btns.length); }, 6000);
+      root.addEventListener("mouseenter", stop);
+      root.addEventListener("focusin", stop);
+    }
+  })();
+
+  // ---------- αριθμοί που μετρούν ----------
+  (function () {
+    var els = document.querySelectorAll("[data-count]");
+    if (!els.length) return;
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var fmt = function (n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, "."); };
+    var run = function (el) {
+      var to = +el.getAttribute("data-count"), pre = el.getAttribute("data-pre") || "", suf = el.getAttribute("data-suf") || "";
+      var t0 = null, dur = 1400;
+      var step = function (t) {
+        if (t0 === null) t0 = t;
+        var k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+        el.textContent = pre + fmt(Math.round(to * e)) + suf;
+        if (k < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    };
+    if (reduce || !("IntersectionObserver" in window)) return;
+    var io2 = new IntersectionObserver(function (en) {
+      en.forEach(function (x) { if (x.isIntersecting) { run(x.target); io2.unobserve(x.target); } });
+    }, {threshold: .6});
+    els.forEach(function (el) { io2.observe(el); });
+  })();
+
+  // ---------- κλίση της εικόνας της κορυφής με το ποντίκι ----------
+  (function () {
+    var shot = document.querySelector(".p-hero-shot"), fr = document.querySelector(".frame-hero");
+    if (!shot || !fr || (window.matchMedia && (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !window.matchMedia("(hover: hover)").matches))) return;
+    shot.addEventListener("mousemove", function (e) {
+      var r = shot.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+      fr.style.transform = "rotateY(" + (x * 10 - 3) + "deg) rotateX(" + (-y * 8 + 2) + "deg)";
+    });
+    shot.addEventListener("mouseleave", function () { fr.style.transform = ""; });
+  })();
+
+  // ---------- μπάρα ανάγνωσης και κολλητικό κουμπί επίδειξης ----------
+  (function () {
+    var bar = document.querySelector(".read-bar"), cta = document.querySelector(".sticky-cta"), demo = document.getElementById("demo");
+    if (!bar || !cta) return;
+    var tick = function () {
+      var h = document.documentElement.scrollHeight - window.innerHeight, y = window.scrollY;
+      bar.style.transform = "scaleX(" + (h > 0 ? Math.min(1, y / h) : 0) + ")";
+      var nearDemo = demo && demo.getBoundingClientRect().top < window.innerHeight * .8;
+      cta.classList.toggle("on", y > 700 && !nearDemo);
+    };
+    window.addEventListener("scroll", tick, {passive: true});
+    tick();
+  })();
+
   // ---------- φόρμα επίδειξης ----------
   var form = document.getElementById("demo-form");
   if (!form) return;
