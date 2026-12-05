@@ -139,6 +139,15 @@
         if (picked && !(e.target.closest && e.target.closest(".sidebar"))) { picked = null; mark_shot(); }
       }, {passive: true});
     });
+    menu.querySelectorAll("details").forEach(function (d) {  // κλικ σε ενότητα: πάει στην πρώτη της εικόνα και κλείνει η άλλη
+      var sum = d.querySelector("summary"), first = d.querySelector("a.side-art");
+      if (!sum || !first) return;
+      sum.addEventListener("click", function (e) {
+        e.preventDefault();
+        menu.querySelectorAll("details").forEach(function (o) { o.open = o === d; });
+        first.click();
+      });
+    });
     menu.querySelectorAll("a.side-art").forEach(function (l) {  // ξανά κλικ στην ίδια διεύθυνση: χωρίς hashchange
       l.addEventListener("click", function () { setTimeout(pick, 0); });
     });
