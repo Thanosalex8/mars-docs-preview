@@ -504,7 +504,7 @@
   var opened = [];
   var title = null;
   var one = null;  // το άρθρο που βγαίνει μόνο του, από το σηματάκι δίπλα στον τίτλο
-  // Το όνομα του αρχείου PDF το παίρνει ο browser από τον τίτλο της σελίδας: π.χ. «MARS Wiki», «MARS Παρουσίαση»,
+  // Το όνομα του αρχείου PDF το παίρνει ο browser από τον τίτλο της σελίδας: π.χ. «MARS Wiki», «MARS Τι είναι το MARS»,
   // και για ένα άρθρο «MARS Wiki 1 Ξεκινώντας με το MARS»
   var pdfName = function () {
     var icon = one || document.querySelector("article.doc:not([data-url]) [data-pdf]");
