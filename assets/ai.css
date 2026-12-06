@@ -56,7 +56,7 @@
 .ai-nums{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
 .ai-num{grid-column:span 2;display:flex;flex-direction:column;gap:4px;padding:30px 28px;border-radius:18px;background:rgba(255,255,255,.06);
   box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);transition:background .2s,transform .2s}
-.ai-num:nth-child(n+4){grid-column:span 3}
+.ai-num,.ai-num:nth-child(n+4){grid-column:span 3}
 .ai-num:hover{background:rgba(255,255,255,.1);transform:translateY(-3px)}
 .ai-num strong{font-size:clamp(44px,5.4vw,72px);line-height:1;font-weight:800;letter-spacing:-.04em;margin-bottom:10px;
   background:linear-gradient(120deg,#fff 10%,#85B8FF 55%,#B8ACF6);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -140,7 +140,6 @@
   .flow-arrow svg{transform:rotate(90deg)}
   .ai-nums{grid-template-columns:repeat(2,minmax(0,1fr))}
   .ai-num,.ai-num:nth-child(n+4){grid-column:span 1}
-  .ai-num:last-child{grid-column:span 2}
 }
 
 /* Προβλήματα: κόκκινο πάνω, πράσινη λύση κάτω, με φωτογραφία */
@@ -214,7 +213,7 @@
   .ai-probs{grid-template-columns:repeat(5,minmax(0,1fr))}
   .ai-flow{flex-direction:row}.flow-arrow svg{transform:none}
   .ai-nums{grid-template-columns:repeat(6,minmax(0,1fr))}
-  .ai-num{grid-column:span 2}.ai-num:nth-child(n+4){grid-column:span 3}
+  .ai-num,.ai-num:nth-child(n+4){grid-column:span 3}
   .ai-ben,.ai-prob,.flow-box,.ai-num,.tl-item{break-inside:avoid}
 }
 

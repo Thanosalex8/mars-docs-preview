@@ -57,7 +57,7 @@
 <ol>
 <li><strong>Dimension 1:</strong> «<span lang="el">Επωνυμίες Πελατών</span>» (Customer names).</li>
 <li><strong>Measure (a1):</strong> Net Sales Value. <strong>From:</strong> «<span lang="el">Εναρξη Ετους</span>» (Start of Year). <strong>To:</strong> «<span lang="el">Σήμερα</span>» (Today).</li>
-<li><strong>Measure (a2):</strong> the same measure. <strong>From:</strong> «<span lang="el">Εναρξη Ετους</span>» with <strong>Years before = 1</strong> (<span lang="el">Πριν από έτη</span>). <strong>To:</strong> «<span lang="el">Σήμερα</span>» with <strong>Years before = 1</strong>.</li>
+<li><strong>Measure (a2):</strong> the same measure. <strong>From:</strong> «<span lang="el">Εναρξη Ετους</span>» with <strong>Years back = 1</strong> (<span lang="el">Πριν από έτη</span>). <strong>To:</strong> «<span lang="el">Σήμερα</span>» with <strong>Years back = 1</strong>.</li>
 <li><strong>Columns:</strong> 1st <code>a1</code>, 2nd <code>a2</code>, 3rd <code>a1-a2</code> (format <strong>Value Difference</strong>, <span lang="el">Διαφορά Αξιών</span>), 4th <code>(a1-a2)/(a2)*100</code> (format <strong>Percentage Difference</strong>, <span lang="el">Διαφορά Ποσοστών</span>).</li>
 <li><strong>Sorting:</strong> <strong>Column 1 Max-&gt;Min</strong>.</li>
 </ol>
@@ -76,7 +76,7 @@
 <p><strong>Question:</strong> Which customers moved up or down the ranking compared with last year?</p>
 <ol>
 <li><strong>Dimension 1:</strong> «<span lang="el">Επωνυμίες Πελατών</span>» (Customer names).</li>
-<li><strong>a1:</strong> Net Sales Value this year. <strong>a2:</strong> the same measure last year (<strong>Years before = 1</strong>).</li>
+<li><strong>a1:</strong> Net Sales Value this year. <strong>a2:</strong> the same measure last year (<strong>Years back = 1</strong>).</li>
 <li><strong>Columns:</strong> 1st <code>a1</code>, 2nd <code>a1t</code> (format <strong>Rank</strong>, <span lang="el">Θέση</span>), 3rd <code>a2t</code> (format <strong>Rank</strong>), 4th <code>a2t-a1t</code> (format <strong>Rank Difference</strong>, <span lang="el">Διαφορά Θέσεων</span>).</li>
 <li><strong>Sorting:</strong> <strong>Column 4 Min-&gt;Max</strong>, to see first those who fell the most.</li>
 </ol>
@@ -95,21 +95,21 @@
 <p><strong>Question:</strong> What share of sales does each category make, this year and last year?</p>
 <ol>
 <li><strong>Dimension 1:</strong> «<span lang="el">Εμπορικές Κατηγορίες Ειδών</span>» (Item commercial categories), sorted <strong>Column 1 Max-&gt;Min</strong>.</li>
-<li><strong>a1:</strong> this year. <strong>a2:</strong> last year (<strong>Years before = 1</strong>).</li>
+<li><strong>a1:</strong> this year. <strong>a2:</strong> last year (<strong>Years back = 1</strong>).</li>
 <li><strong>Columns:</strong> <code>a1</code>, <code>a1p</code>, <code>a2</code>, <code>a2p</code>, <code>a1p-a2p</code> (format <strong>Percentage Difference</strong>).</li>
 </ol>
 <h2 id="s6">6. Customers down by more than 20%<a class="anchor" href="#s6" aria-label="Link to this section">#</a></h2>
 <p><strong>Question:</strong> Which customers bought more than 20% less this year than last year?</p>
 <ol>
 <li>Set up scenario 1.</li>
-<li>In <strong>Choose operation (e.g. a1&gt;a2 and a3&gt;10)</strong> (<span lang="el">Επιλέξτε πράξη</span>) under Dimension 1, type: <code>a1&lt;a2*0.8</code>.</li>
+<li>In <strong>Choose calculation (e.g. a1&gt;a2 and a3&gt;10)</strong> (<span lang="el">Επιλέξτε πράξη</span>) under Dimension 1, type: <code>a1&lt;a2*0.8</code>.</li>
 <li>The report will show only those customers, every time it runs.</li>
 </ol>
 <h2 id="s7">7. Salespeople and their customers (drill-down)<a class="anchor" href="#s7" aria-label="Link to this section">#</a></h2>
 <p><strong>Question:</strong> How is each salesperson doing, and which of their customers make the difference?</p>
 <ol>
 <li><strong>Dimension 1:</strong> «<span lang="el">Πωλητής</span> (Salesman) (<span lang="el">Συν/νου</span>)» (Salesperson, per document). <strong>Dimension 2:</strong> «<span lang="el">Επωνυμίες Πελατών</span>» (Customer names).</li>
-<li><strong>a1:</strong> this year, <strong>a2:</strong> last year (Years before = 1). Columns <code>a1</code>, <code>a2</code>, <code>a1-a2</code>.</li>
+<li><strong>a1:</strong> this year, <strong>a2:</strong> last year (Years back = 1). Columns <code>a1</code>, <code>a2</code>, <code>a1-a2</code>.</li>
 <li>In the results, click a salesperson to open their customers.</li>
 <li>If you add an <code>a1t</code> column (format <strong>Rank</strong>), on the rows of the 2nd dimension it shows each customer's rank <strong>within</strong> that salesperson's customers.</li>
 </ol>
@@ -117,7 +117,7 @@
 <p><strong>Question:</strong> What would the “month to date” report have shown on the last day of last month?</p>
 <ol>
 <li>Open a report with dynamic periods (e.g. “start of month to today”).</li>
-<li>In <strong>Quick options</strong> (<span lang="el">Γρήγορες επιλογές</span>), under <strong>Reference date (optional)</strong> (<span lang="el">Ημ/νία αναφοράς</span> (<span lang="el">προαιρετικό</span>)), choose the last day of last month.</li>
+<li>In <strong>Quick options</strong> (<span lang="el">Γρήγορες επιλογές</span>), under <strong>Report date (optional)</strong> (<span lang="el">Ημ/νία αναφοράς</span> (<span lang="el">προαιρετικό</span>)), choose the last day of last month.</li>
 <li>Press <strong>Show Report</strong>. All periods are calculated as if “today” were that day.</li>
 </ol>
 <h2 id="s9">9. Monthly sales trend by region<a class="anchor" href="#s9" aria-label="Link to this section">#</a></h2>
@@ -150,7 +150,7 @@
   </div></div>
   <div class="consent-btns"><button class="btn" data-more aria-expanded="false">Settings</button><button class="btn" data-c="yes">Accept</button></div>
 </div>
-<script src="../../assets/search-index.en.js?v=4280629a"></script>
+<script src="../../assets/search-index.en.js?v=3d7703c6"></script>
 <script src="../../assets/shots-index.en.js?v=a38b6685"></script>
 <script src="../../assets/app.js?v=66a0ad08"></script>
 </body>
