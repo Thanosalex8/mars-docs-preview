@@ -184,3 +184,34 @@
     if (window.gtag) window.gtag("event", "generate_lead", {form: "demo", method: "mailto"});
   });
 })();
+
+/* Οι εικόνες της Παρουσίασης ανοίγουν μεγάλες σε παράθυρο μέσα στη σελίδα (όχι σε νέα καρτέλα).
+   Κλείνει με το ✕, με Esc, ή με κλικ έξω από την εικόνα. Χωρίς JavaScript μένει ο απλός σύνδεσμος. */
+(function () {
+  "use strict";
+  var links = document.querySelectorAll(".pres .frame > a");
+  if (!links.length || typeof HTMLDialogElement !== "function") return;
+  var en = document.documentElement.lang === "en";
+  var dlg = document.createElement("dialog");
+  dlg.className = "p-zoom";
+  dlg.setAttribute("aria-label", en ? "Enlarged image" : "Μεγάλη εικόνα");
+  dlg.innerHTML = '<button type="button" class="p-zoom-x" aria-label="' + (en ? "Close" : "Κλείσιμο") + '">✕</button><img alt="">';
+  document.body.appendChild(dlg);
+  var img = dlg.querySelector("img");
+  dlg.querySelector("button").addEventListener("click", function () { dlg.close(); });
+  dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });  // κλικ στο σκούρο φόντο
+  dlg.addEventListener("close", function () { document.documentElement.classList.remove("p-zoom-on"); img.removeAttribute("src"); });
+  Array.prototype.forEach.call(links, function (a) {
+    a.removeAttribute("target");
+    a.setAttribute("title", en ? "Enlarge" : "Μεγέθυνση");
+    a.addEventListener("click", function (e) {
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;  // Ctrl/Cmd+κλικ: νέα καρτέλα, όπως πριν
+      e.preventDefault();
+      var small = a.querySelector("img");
+      img.src = a.href;
+      img.alt = small ? small.alt : "";
+      document.documentElement.classList.add("p-zoom-on");
+      dlg.showModal();
+    });
+  });
+})();
