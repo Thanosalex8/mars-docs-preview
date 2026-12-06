@@ -306,3 +306,9 @@ section>h2{font-size:20px;font-weight:653;margin:28px 0 8px}
   .gallery .shot img{aspect-ratio:auto;max-height:105mm;object-fit:contain}
   .gallery .shot figcaption{font-size:11pt}
 }
+/* Κουμπί γλώσσας ΕΛ / EN (ίδιο ύψος με το κουμπί PDF) */
+.lang-switch{display:inline-flex;align-items:center;justify-content:center;height:34px;min-width:42px;padding:0 10px;margin-left:8px;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);color:var(--text-subtle);font-weight:700;font-size:13px;letter-spacing:.04em;text-decoration:none;white-space:nowrap}
+.lang-switch:hover{background:var(--hover);color:var(--text);text-decoration:none}
+.footer .footnote{flex-basis:100%;font-size:12px;color:var(--text-subtlest)}
+.gallery-note{margin:0 0 18px;padding:10px 14px;border-radius:var(--radius);background:var(--sunken);color:var(--text-subtle);font-size:14px}
+@media print{.lang-switch,.gallery-note{display:none}}
