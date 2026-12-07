@@ -1,0 +1,128 @@
+# MARS: reporting system for SoftOne
+
+> MARS (M.A.R.S.) is a reporting system for SoftOne ERP by Datalink. Users build and change their own reports without a developer: comparisons with previous years, drill-down, export to Excel and PDF, per-user permissions and automatic filters, and an AI Assistant that answers questions about an open report.
+
+Το MARS (M.A.R.S.) είναι σύστημα αναφορών για το SoftOne ERP, από την Datalink. Ο χρήστης φτιάχνει και αλλάζει μόνος του τις αναφορές του χωρίς προγραμματιστή: συγκρίσεις με προηγούμενα χρόνια, drill-down, εξαγωγή σε Excel και PDF, δικαιώματα και αυτόματα φίλτρα ανά χρήστη, και AI Assistant που απαντά σε ερωτήσεις για την ανοιχτή αναφορά.
+
+The site is in English (https://mars-wiki.datalink.com.gr/en/) and Greek (https://mars-wiki.datalink.com.gr/), with the same pages in both. Screenshots show the Greek interface.
+
+## English: pages
+
+- [MARS: reporting system for SoftOne](https://mars-wiki.datalink.com.gr/en/): Build and change your own SoftOne reports. Comparisons with last year, drill-down, Excel, PDF and AI Assistant.
+- [Screenshots](https://mars-wiki.datalink.com.gr/en/gallery/index.html): All MARS screens in order, each with a link to its article.
+- [The CEO's 10 plagues](https://mars-wiki.datalink.com.gr/en/plagues/index.html): Ten information problems every manager runs into, and what MARS does about each one: reports, permissions, comparisons with last year, AI Assistant.
+- [MARS & AI](https://mars-wiki.datalink.com.gr/en/ai/index.html): Ask in plain language: MARS gives verified numbers and everyone sees only what they are allowed to. What it does today and what is coming soon.
+
+## Guide: First steps
+
+- [Getting started with MARS](https://mars-wiki.datalink.com.gr/en/kb/getting-started.html): What MARS is, how to sign in, how to find your way around the screens and how to produce your first report in 5 steps.
+- [Basic concepts of MARS](https://mars-wiki.datalink.com.gr/en/kb/concepts.html): The four concepts every MARS report is built on, with simple examples from the daily life of a trading company.
+- [MARS glossary](https://mars-wiki.datalink.com.gr/en/kb/glossary.html): The terms you meet in MARS, with a simple explanation and the Greek label you see on screen, in alphabetical order.
+
+## Guide: Building reports
+
+- [Creating a report](https://mars-wiki.datalink.com.gr/en/kb/create-report.html): How to build your own report in MARS. You start from an existing one, change the settings and save it in your User Reports.
+- [Quick options](https://mars-wiki.datalink.com.gr/en/kb/quick-options.html): Run a report with another dimension, another filter, other companies or another date, without opening the settings.
+- [Dimensions](https://mars-wiki.datalink.com.gr/en/kb/dimensions.html): What the 1st and 2nd dimension of a report are, how you choose them and how you set sorting and a row condition.
+- [Measures](https://mars-wiki.datalink.com.gr/en/kb/measures.html): Measures are the numbers of the report. Each one has its own period.
+- [Periods and dynamic date ranges](https://mars-wiki.datalink.com.gr/en/kb/date-periods.html): Each measure has its own “From – To”. With dynamic periods and “Years before”, the report updates itself and compares with earlier years.
+- [Reference date](https://mars-wiki.datalink.com.gr/en/kb/reference-date.html): The reference date makes all the dynamic periods of the report calculate as if “today” were the day you choose.
+- [Column filters](https://mars-wiki.datalink.com.gr/en/kb/column-filters.html): Apply each filter only to the columns you want and compare in the same report, e.g. all of a salesperson's sales with one category.
+
+## Guide: Advanced analysis
+
+- [Special measures: Rank, Percentage, Pareto](https://mars-wiki.datalink.com.gr/en/kb/special-measures-rank-pareto.html): With one letter after the measure, a column shows a ranking, a percentage of the total, a running total or an 80-20 Pareto analysis.
+- [Calculated columns](https://mars-wiki.datalink.com.gr/en/kb/calculated-columns.html): A column can show a calculation between measures: a difference, a percentage change, an average price and whatever else you need.
+- [Custom measures](https://mars-wiki.datalink.com.gr/en/kb/custom-measures.html): Measures built specifically for your company, with your own calculation rules. They appear only in your own installation.
+- [Custom dimensions](https://mars-wiki.datalink.com.gr/en/kb/custom-dimensions.html): Dimensions and filters built for your own company, so that you group the data your own way.
+- [AI Assistant: ask your report](https://mars-wiki.datalink.com.gr/en/kb/ai-assistant.html): Ask your open report questions in plain words and get answers with tables and charts. The AI Assistant can also build a new report for you.
+
+## Guide: Working with the results
+
+- [Numeric filters and sorting](https://mars-wiki.datalink.com.gr/en/kb/numeric-filters-sorting.html): Keep only the rows you care about (e.g. turnover above 1,000) and sort with one click, either on the results or permanently from the settings.
+- [Drill-down: from summary to detail](https://mars-wiki.datalink.com.gr/en/kb/drill-down.html): In a report with two dimensions, you click a row of the 1st dimension and see what it is made of in the 2nd.
+- [Export and printing](https://mars-wiki.datalink.com.gr/en/kb/export-print.html): Send a report to Excel, PDF, a printer or the clipboard, with one click from the results screen.
+- [Links, bookmarks and mobile](https://mars-wiki.datalink.com.gr/en/kb/bookmarks-mobile.html): Every report has its own link. Bookmark it, send it to a colleague or turn it into an icon on your phone's home screen.
+
+## Guide: Organisation and history
+
+- [System Reports](https://mars-wiki.datalink.com.gr/en/kb/system-reports.html): System Reports are the ready-made MARS library. You run them as they are or use them as the basis for your own.
+- [Archiving and report categories](https://mars-wiki.datalink.com.gr/en/kb/archiving-categories.html): How reports are organised in MARS: System, User and Archive Reports, with groups and search.
+- [Historical reports](https://mars-wiki.datalink.com.gr/en/kb/historical-reports.html): Every run is logged in Archive Reports. Today's runs show all results; from yesterday back, the totals are kept as they were.
+
+## Guide: Scenarios and answers
+
+- [Ready-made scenarios: 10 reports step by step](https://mars-wiki.datalink.com.gr/en/kb/use-cases.html): Ten common business questions and how to set up the report that answers each one.
+- [Frequently asked questions](https://mars-wiki.datalink.com.gr/en/kb/faq.html): Answers to the questions MARS users ask most often, from signing in to the AI Assistant.
+
+## Guide: For administrators
+
+- [Roles and permissions](https://mars-wiki.datalink.com.gr/en/kb/roles.html): In MARS, what each person sees depends mainly on the measures they have been given and their automatic filters, not only on their role.
+- [Administrator guide](https://mars-wiki.datalink.com.gr/en/kb/admin-guide.html): For the MARS administrator: installations, users, permissions, automatic filters, dimension Groups, System Reports and AI settings.
+
+## Guide: For partners and IT
+
+- [MARS — Data and access (for IT)](https://mars-wiki.datalink.com.gr/en/kb/technical-architecture.html): Where MARS data lives, who sees what, and what is sent to the AI service.
+
+## Ελληνικά: σελίδες
+
+- [MARS: σύστημα αναφορών για SoftOne](https://mars-wiki.datalink.com.gr/): Φτιάξτε και αλλάξτε μόνοι σας τις αναφορές σας στο SoftOne. Συγκρίσεις με πέρυσι, drill-down, Excel, PDF και AI Assistant.
+- [Φωτογραφίες](https://mars-wiki.datalink.com.gr/gallery/index.html): Όλες οι οθόνες του MARS με τη σειρά, με σύνδεσμο στο σχετικό άρθρο.
+- [Οι 10 πληγές του CEO](https://mars-wiki.datalink.com.gr/plagues/index.html): Δέκα προβλήματα πληροφόρησης που συναντά κάθε διευθυντής, και τι κάνει το MARS για το καθένα: αναφορές, δικαιώματα, συγκρίσεις με πέρυσι, AI Assistant.
+- [MARS & AI](https://mars-wiki.datalink.com.gr/ai/index.html): Ρωτάτε σε απλά ελληνικά, το MARS δίνει ελεγμένα νούμερα και ο καθένας βλέπει μόνο όσα δικαιούται. Τι κάνει σήμερα και τι έρχεται σύντομα.
+
+## Οδηγίες: Πρώτα βήματα
+
+- [Ξεκινώντας με το MARS](https://mars-wiki.datalink.com.gr/kb/getting-started.html): Τι είναι το MARS, πώς συνδέεστε, πώς κινείστε στις οθόνες και πώς βγάζετε την πρώτη σας αναφορά σε 5 βήματα.
+- [Βασικές έννοιες του MARS](https://mars-wiki.datalink.com.gr/kb/concepts.html): Οι τέσσερις έννοιες πάνω στις οποίες στηρίζεται κάθε αναφορά του MARS, με απλά παραδείγματα από την καθημερινότητα μιας εμπορικής εταιρείας.
+- [Γλωσσάρι του MARS](https://mars-wiki.datalink.com.gr/kb/glossary.html): Οι όροι που συναντάτε στο MARS, με απλή εξήγηση, σε αλφαβητική σειρά.
+
+## Οδηγίες: Φτιάχνω αναφορές
+
+- [Δημιουργία αναφοράς](https://mars-wiki.datalink.com.gr/kb/create-report.html): Πώς φτιάχνετε τη δική σας αναφορά στο MARS. Ξεκινάτε από μια υπάρχουσα, αλλάζετε τις ρυθμίσεις και την αποθηκεύετε στις Αναφορές Χρήστη.
+- [Γρήγορες επιλογές](https://mars-wiki.datalink.com.gr/kb/quick-options.html): Τρέξτε μια αναφορά με άλλη διάσταση, άλλο φίλτρο, άλλες εταιρείες ή άλλη ημερομηνία, χωρίς να ανοίξετε τις ρυθμίσεις.
+- [Διαστάσεις](https://mars-wiki.datalink.com.gr/kb/dimensions.html): Τι είναι η 1η και η 2η διάσταση μιας αναφοράς, πώς τις επιλέγετε και πώς ορίζετε ταξινόμηση και συνθήκη γραμμών.
+- [Αθροιστές](https://mars-wiki.datalink.com.gr/kb/measures.html): Οι αθροιστές είναι τα νούμερα της αναφοράς. Ο καθένας έχει δική του περίοδο.
+- [Περίοδοι και δυναμικά χρονικά διαστήματα](https://mars-wiki.datalink.com.gr/kb/date-periods.html): Κάθε αθροιστής έχει δικό του «Από – Έως». Με δυναμικές περιόδους και «Πριν από έτη» η αναφορά ενημερώνεται μόνη της και συγκρίνει με προηγούμενα χρόνια.
+- [Οριακή ημερομηνία](https://mars-wiki.datalink.com.gr/kb/reference-date.html): Η Οριακή ημερομηνία κάνει όλες τις δυναμικές περιόδους της αναφοράς να υπολογίζονται σαν «σήμερα» να ήταν η μέρα που διαλέγετε.
+- [Φίλτρα ανά στήλη](https://mars-wiki.datalink.com.gr/kb/column-filters.html): Εφαρμόστε κάθε φίλτρο μόνο στις στήλες που θέλετε και συγκρίνετε στην ίδια αναφορά, π.χ., όλες τις πωλήσεις ενός πωλητή με μία κατηγορία.
+
+## Οδηγίες: Προχωρημένη ανάλυση
+
+- [Ειδικοί αθροιστές: Θέση, Ποσοστό, Pareto](https://mars-wiki.datalink.com.gr/kb/special-measures-rank-pareto.html): Με ένα γράμμα μετά τον αθροιστή, μια στήλη δείχνει κατάταξη, ποσοστό επί του συνόλου, προοδευτικό άθροισμα ή ανάλυση Pareto 80-20.
+- [Υπολογισμένες στήλες](https://mars-wiki.datalink.com.gr/kb/calculated-columns.html): Μια στήλη μπορεί να δείχνει πράξη ανάμεσα σε αθροιστές: διαφορά, ποσοστό μεταβολής, μέση τιμή και ό,τι άλλο χρειάζεστε.
+- [Εταιρικοί αθροιστές](https://mars-wiki.datalink.com.gr/kb/custom-measures.html): Αθροιστές φτιαγμένοι ειδικά για τη δική σας εταιρεία, με τους δικούς σας κανόνες υπολογισμού. Εμφανίζονται μόνο στη δική σας εγκατάσταση.
+- [Εταιρικές διαστάσεις](https://mars-wiki.datalink.com.gr/kb/custom-dimensions.html): Διαστάσεις και φίλτρα φτιαγμένα για τη δική σας εταιρεία, ώστε να ομαδοποιείτε τα δεδομένα με τον δικό σας τρόπο.
+- [AI Assistant: ρωτήστε την αναφορά σας](https://mars-wiki.datalink.com.gr/kb/ai-assistant.html): Μέσα σε κάθε αναφορά υπάρχει βοηθός AI. Του κάνετε ερωτήσεις σε απλά ελληνικά και απαντά με κείμενο, πίνακα ή γράφημα. Μπορεί και να σας φτιάξει νέα αναφορά.
+
+## Οδηγίες: Δουλεύω με τα αποτελέσματα
+
+- [Αριθμητικά φίλτρα και ταξινόμηση](https://mars-wiki.datalink.com.gr/kb/numeric-filters-sorting.html): Κρατήστε μόνο τις γραμμές που σας ενδιαφέρουν (π.χ. τζίρος πάνω από 1.000) και ταξινομήστε με ένα κλικ, είτε στα αποτελέσματα είτε μόνιμα από τις ρυθμίσεις.
+- [Drill-down: από τη σύνοψη στη λεπτομέρεια](https://mars-wiki.datalink.com.gr/kb/drill-down.html): Σε αναφορά με δύο διαστάσεις, πατάτε μια γραμμή της 1ης διάστασης και βλέπετε από τι αποτελείται στη 2η.
+- [Εξαγωγή και εκτύπωση](https://mars-wiki.datalink.com.gr/kb/export-print.html): Στείλτε μια αναφορά σε Excel, PDF, εκτυπωτή ή στο πρόχειρο, με ένα κλικ από την οθόνη αποτελεσμάτων.
+- [Σύνδεσμοι, σελιδοδείκτες και κινητό](https://mars-wiki.datalink.com.gr/kb/bookmarks-mobile.html): Κάθε αναφορά έχει τον δικό της σύνδεσμο. Βάλτε τον σε σελιδοδείκτη, στείλτε τον σε συνάδελφο ή κάντε τον εικονίδιο στην αρχική οθόνη του κινητού σας.
+
+## Οδηγίες: Οργάνωση και ιστορικό
+
+- [Αναφορές Συστήματος](https://mars-wiki.datalink.com.gr/kb/system-reports.html): Οι Αναφορές Συστήματος είναι η έτοιμη βιβλιοθήκη του MARS. Τις τρέχετε όπως είναι ή τις χρησιμοποιείτε ως βάση για δικές σας.
+- [Αρχειοθέτηση και κατηγορίες αναφορών](https://mars-wiki.datalink.com.gr/kb/archiving-categories.html): Πώς οργανώνονται οι αναφορές στο MARS: Αναφορές Συστήματος, Χρήστη και Αρχείου, με ομάδες και αναζήτηση.
+- [Ιστορικές αναφορές](https://mars-wiki.datalink.com.gr/kb/historical-reports.html): Κάθε εκτέλεση καταγράφεται στις Αναφορές Αρχείου. Στις σημερινές βλέπετε όλα τα αποτελέσματα, ενώ από χθες και πριν μένουν τα σύνολα όπως ήταν τότε.
+
+## Οδηγίες: Σενάρια και απαντήσεις
+
+- [Έτοιμα σενάρια: 10 αναφορές βήμα βήμα](https://mars-wiki.datalink.com.gr/kb/use-cases.html): Δέκα συνηθισμένες επιχειρησιακές ερωτήσεις και πώς στήνεται η αναφορά που τις απαντά.
+- [Συχνές ερωτήσεις](https://mars-wiki.datalink.com.gr/kb/faq.html): Απαντήσεις στις ερωτήσεις που κάνουν πιο συχνά οι χρήστες του MARS, από τη σύνδεση μέχρι τον AI Assistant.
+
+## Οδηγίες: Για διαχειριστές
+
+- [Ρόλοι και δικαιώματα](https://mars-wiki.datalink.com.gr/kb/roles.html): Στο MARS, το τι βλέπει ο καθένας εξαρτάται κυρίως από τους αθροιστές που του έχουν δοθεί και τα αυτόματα φίλτρα τους, όχι μόνο από τον ρόλο.
+- [Οδηγός διαχειριστή](https://mars-wiki.datalink.com.gr/kb/admin-guide.html): Για τον διαχειριστή του MARS: εγκαταστάσεις, χρήστες, δικαιώματα, αυτόματα φίλτρα, Groups διαστάσεων, Αναφορές Συστήματος και ρυθμίσεις AI.
+
+## Οδηγίες: Για συνεργάτες και IT
+
+- [MARS — Δεδομένα και πρόσβαση (για IT)](https://mars-wiki.datalink.com.gr/kb/technical-architecture.html): Πού μένουν τα δεδομένα του MARS, ποιος βλέπει τι και τι στέλνεται στην υπηρεσία AI.
+
+## Optional
+
+- [Privacy and cookie policy](https://mars-wiki.datalink.com.gr/en/privacy.html): What data and cookies the M.A.R.S. site uses, why, for how long, and what your rights are.
+- [Πολιτική απορρήτου και cookies](https://mars-wiki.datalink.com.gr/privacy.html): Ποια δεδομένα και cookies χρησιμοποιεί το site του M.A.R.S., γιατί, για πόσο και ποια είναι τα δικαιώματά σας.
