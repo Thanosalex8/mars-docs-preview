@@ -71,6 +71,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mars-wiki.datalink.com.gr/compare/index.html"/>
   </url>
   <url>
+    <loc>https://mars-wiki.datalink.com.gr/pricing/index.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mars-wiki.datalink.com.gr/pricing/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mars-wiki.datalink.com.gr/en/pricing/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mars-wiki.datalink.com.gr/pricing/index.html"/>
+  </url>
+  <url>
+    <loc>https://mars-wiki.datalink.com.gr/en/pricing/index.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mars-wiki.datalink.com.gr/pricing/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mars-wiki.datalink.com.gr/en/pricing/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mars-wiki.datalink.com.gr/pricing/index.html"/>
+  </url>
+  <url>
     <loc>https://mars-wiki.datalink.com.gr/privacy.html</loc>
     <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="el" href="https://mars-wiki.datalink.com.gr/privacy.html"/>
