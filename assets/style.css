@@ -96,7 +96,7 @@ article.doc[data-url]{scroll-margin-top:-16px;margin-bottom:56px;padding-bottom:
 .one-title a{display:block;color:var(--text)}
 .one-title a:hover{color:var(--blue-text);text-decoration:none}
 .one-title a:hover::after{content:" ↑"}
-/* Οδηγίες σε υπολογιστή: μόνο οι ενότητες, ξεκινώντας από τα «Πρώτα βήματα» */
+/* Οδηγίες και Φωτογραφίες σε υπολογιστή: μόνο η λίστα της σελίδας (οι σελίδες είναι στις καρτέλες πάνω) */
 @media (min-width:901px){.side-wiki .side-pages{display:none}.side-wiki details:first-of-type{margin-top:0}}
 .doc h4{font-size:14.5px;font-weight:653;margin:20px 0 6px}
 .doc[data-url] h3[id],.doc[data-url] h4[id],.doc[data-url] figure.shot{scroll-margin-top:60px}
