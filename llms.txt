@@ -13,7 +13,7 @@ The site is in English (https://mars-wiki.datalink.com.gr/en/) and Greek (https:
 - [The CEO's 10 plagues](https://mars-wiki.datalink.com.gr/en/plagues/index.html): Ten information problems every manager runs into, and what MARS does about each one: reports, permissions, comparisons with last year, AI Assistant.
 - [MARS & AI](https://mars-wiki.datalink.com.gr/en/ai/index.html): Ask in plain language: MARS gives verified numbers and everyone sees only what they are allowed to. What it does today and what is coming soon.
 - [MARS or a BI tool?](https://mars-wiki.datalink.com.gr/en/compare/index.html): How MARS differs from a BI tool for SoftOne reporting: time to the first numbers, clean reports, changes made by users themselves and measures built on your company's rules.
-- [Pricing](https://mars-wiki.datalink.com.gr/en/pricing/index.html): MARS free forever with your turnover, and plans from €1,000 a year. Every feature in every plan, and turnover for all your users.
+- [Pricing](https://mars-wiki.datalink.com.gr/en/pricing/index.html): MARS free forever with your turnover. Each measure group, such as sales or purchases and stock, €1,000 a year, with one more user. Every feature for everyone.
 
 ## Guide: First steps
 
@@ -73,7 +73,7 @@ The site is in English (https://mars-wiki.datalink.com.gr/en/) and Greek (https:
 - [Οι 10 πληγές του CEO](https://mars-wiki.datalink.com.gr/plagues/index.html): Δέκα προβλήματα πληροφόρησης που συναντά κάθε διευθυντής, και τι κάνει το MARS για το καθένα: αναφορές, δικαιώματα, συγκρίσεις με πέρυσι, AI Assistant.
 - [MARS & AI](https://mars-wiki.datalink.com.gr/ai/index.html): Ρωτάτε σε απλά ελληνικά, το MARS δίνει ελεγμένα νούμερα και ο καθένας βλέπει μόνο όσα δικαιούται. Τι κάνει σήμερα και τι έρχεται σύντομα.
 - [MARS ή εργαλείο BI;](https://mars-wiki.datalink.com.gr/compare/index.html): Σε τι διαφέρει το MARS από ένα εργαλείο BI για αναφορές στο SoftOne: χρόνος μέχρι τα πρώτα νούμερα, καθαρές αναφορές, αλλαγές από τον ίδιο τον χρήστη και αθροιστές με τους κανόνες της εταιρείας.
-- [Τιμοκατάλογος](https://mars-wiki.datalink.com.gr/pricing/index.html): Το MARS δωρεάν για πάντα με τον τζίρο σας, και πακέτα από 1.000 € τον χρόνο. Όλες οι λειτουργίες σε όλα τα πακέτα, και ο τζίρος για όλους τους χρήστες σας.
+- [Τιμοκατάλογος](https://mars-wiki.datalink.com.gr/pricing/index.html): Το MARS δωρεάν για πάντα με τον τζίρο σας. Κάθε ομάδα αθροιστών, όπως πωλήσεις ή αγορές και αποθήκη, 1.000 € τον χρόνο, με έναν ακόμα χρήστη. Όλες οι λειτουργίες για όλους.
 
 ## Οδηγίες: Πρώτα βήματα
 

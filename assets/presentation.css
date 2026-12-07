@@ -433,3 +433,10 @@
 .cmp-fit-card h3{font-size:20px;color:var(--ink)}
 @media (max-width:900px){.cmp-fit{grid-template-columns:1fr}.cmp th,.cmp td{padding:12px}.cmp tbody th{width:auto}}
 @media print{.cmp-wrap{box-shadow:none;overflow:visible}.cmp{font-size:13px}}
+/* Τιμοκατάλογος: δωρεάν μόνο του, 4 ομάδες αθροιστών, 2 επιπλέον */
+.pp-free-sec .pp-plan{max-width:560px;margin:0 auto}
+.pp-four{grid-template-columns:repeat(4,1fr)}
+.pp-two{grid-template-columns:repeat(2,1fr)}
+.pp-add a{font-weight:700}
+@media (max-width:1050px){.pp-four{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.pp-four,.pp-two{grid-template-columns:1fr}}
