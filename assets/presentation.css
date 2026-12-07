@@ -485,6 +485,36 @@
 .cmp-legend{list-style:none;display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:center;padding:0;margin:0 auto 20px;font-size:13.5px;color:var(--text-subtle)}
 .cmp-legend li{display:flex;align-items:center;gap:8px}
 .cmp-legend .cmp-yes{width:22px;height:22px;font-size:13px}
-.cmp-bi tr.cmp-group th span{position:sticky;left:14px}
 .cmp-foot{max-width:900px;margin-left:auto;margin-right:auto;font-size:12.5px}
 @media (max-width:900px){.cmp-bi{min-width:760px;font-size:13.5px;table-layout:fixed}.cmp-bi thead th:first-child{width:150px}.cmp-bi thead th{width:auto}.cmp-bi tbody th{width:auto;font-size:13.5px}.cmp-bi th,.cmp-bi td{padding:10px}.cmp-bi tr.cmp-group th{font-size:12px}}
+/* Σύγκριση: οι τίτλοι στηλών και η κατηγορία μένουν σταθεροί πάνω όσο κυλάει ο πίνακας (ιδιοκτήτης, 08/12/2026) */
+.cmp-bi thead th{position:sticky;top:0;z-index:3;height:46px;box-sizing:border-box;background:var(--surface);box-shadow:inset 0 -1px 0 var(--border-soft)}
+.cmp-bi thead th.cmp-mars{background:linear-gradient(rgba(12,102,228,.08),rgba(12,102,228,.08)),var(--surface)}
+.cmp-bi thead th:first-child{z-index:4}
+.cmp-bi tr.cmp-group th{position:sticky;top:46px;z-index:2}
+/* Μεγάλη οθόνη: ο πίνακας χωράει, άρα κολλάει κάτω από τη μπάρα του site (56px) καθώς κυλάει η σελίδα */
+@media (min-width:1000px){
+  .cmp-wide{overflow:visible}
+  .cmp-bi thead th{top:56px}
+  .cmp-bi tr.cmp-group th{top:102px}
+  .cmp-bi thead th:first-child{border-top-left-radius:14px}
+  .cmp-bi thead th:last-child{border-top-right-radius:14px}
+}
+/* Μικρότερη οθόνη: ο πίνακας κυλάει μέσα στο δικό του πλαίσιο, πάνω-κάτω και δεξιά-αριστερά */
+@media (max-width:999px){
+  .cmp-wide{max-height:calc(100vh - 80px);max-height:calc(100dvh - 80px);overflow:auto}
+}
+/* Σύγκριση: αρίθμηση και άνοιγμα / κλείσιμο κατηγοριών */
+.cmp-num{display:inline-block;min-width:34px;margin-right:4px;color:var(--text-subtle);font-weight:600;font-variant-numeric:tabular-nums}
+.cmp-tog{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;position:sticky;left:14px;font:inherit;color:inherit;text-transform:inherit;letter-spacing:inherit}
+.cmp-tog b{font-weight:800}
+.cmp-tog small{font-weight:600;color:var(--text-subtle);text-transform:none;letter-spacing:0}
+.cmp-tog:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+.cmp-arrow{display:inline-block;transition:transform .15s}
+.cmp-sec.is-closed .cmp-arrow{transform:rotate(-90deg)}
+.cmp-sec.is-closed tr:not(.cmp-group){display:none}
+.cmp-bi tr.cmp-group th{cursor:pointer}
+.cmp-tools{display:flex;justify-content:flex-end;max-width:1180px;margin:0 auto 10px}
+.cmp-all{border:0;background:var(--surface);box-shadow:inset 0 0 0 1.5px var(--blue);color:var(--blue);font:inherit;font-size:14px;font-weight:650;padding:7px 16px;border-radius:999px;cursor:pointer}
+.cmp-all:hover{background:var(--blue-subtle)}
+@media print{.cmp-tools{display:none}.cmp-sec.is-closed tr{display:table-row!important}}
