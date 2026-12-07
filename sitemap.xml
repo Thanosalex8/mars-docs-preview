@@ -197,6 +197,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mars-wiki.datalink.com.gr/kb/measures.html"/>
   </url>
   <url>
+    <loc>https://mars-wiki.datalink.com.gr/kb/measures-list.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mars-wiki.datalink.com.gr/kb/measures-list.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mars-wiki.datalink.com.gr/en/kb/measures-list.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mars-wiki.datalink.com.gr/kb/measures-list.html"/>
+  </url>
+  <url>
+    <loc>https://mars-wiki.datalink.com.gr/en/kb/measures-list.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://mars-wiki.datalink.com.gr/kb/measures-list.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mars-wiki.datalink.com.gr/en/kb/measures-list.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mars-wiki.datalink.com.gr/kb/measures-list.html"/>
+  </url>
+  <url>
     <loc>https://mars-wiki.datalink.com.gr/kb/date-periods.html</loc>
     <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="el" href="https://mars-wiki.datalink.com.gr/kb/date-periods.html"/>

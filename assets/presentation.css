@@ -440,3 +440,29 @@
 .pp-add a{font-weight:700}
 @media (max-width:1050px){.pp-four{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.pp-four,.pp-two{grid-template-columns:1fr}}
+
+/* Τιμοκατάλογος: όλοι οι αθροιστές. Το + σε οποιαδήποτε ομάδα ανοίγει τον κατάλογο όλων των ομάδων μαζί. */
+.pp-all-btn{display:flex;align-items:center;gap:10px;width:100%;padding:10px 12px;border:0;border-radius:10px;background:var(--blue-subtle);color:var(--blue);font:inherit;font-weight:650;font-size:14.5px;cursor:pointer;text-align:left}
+.pp-all-btn:hover{filter:brightness(.96)}
+.pp-all-btn:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.pp-sign{display:grid;place-items:center;flex:none;width:24px;height:24px;border-radius:50%;background:var(--surface);font-size:18px;line-height:1}
+.pp-cat{margin-top:24px;border-radius:20px;background:var(--surface);box-shadow:0 0 0 1px var(--border-soft);scroll-margin-top:80px}
+.pp-cat>summary{list-style:none;cursor:pointer;padding:18px 24px;font-weight:650;color:var(--ink)}
+.pp-cat>summary::-webkit-details-marker{display:none}
+.pp-cat>summary::before{content:"+ "}
+.pp-cat[open]>summary::before{content:"\2212 "}
+.pp-cat-body{padding:0 24px 24px}
+.pp-cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;align-items:start}
+.pp-cat-col h3{margin:0;font-size:16px;color:var(--ink);padding-bottom:8px;border-bottom:2px solid var(--blue-subtle)}
+.pp-cat-col h3 small{font-weight:500;color:var(--text-subtle);font-size:13px}
+.pp-cat-col h4{margin:16px 0 0;font-size:14px;color:var(--blue)}
+.pp-cat-col h5{margin:10px 0 2px;font-size:12.5px;color:var(--ink);text-transform:none}
+.pp-cat-col ul{margin:4px 0 0;padding:0;list-style:none;display:grid;gap:3px}
+.pp-cat-col li{font-size:13px;line-height:1.4;color:var(--text-subtle)}
+.pp-el{display:block;font-size:11.5px;opacity:.75}
+.pp-cat-note{margin:26px 0 0;padding:14px 18px;border-radius:12px;background:var(--blue-subtle);color:var(--ink);font-size:14.5px}
+.pp-cat-wide{margin-top:22px}
+.pp-cat-wide>ul{columns:3;column-gap:20px;display:block}
+.pp-cat-wide li{break-inside:avoid;margin-bottom:3px}
+@media (max-width:1050px){.pp-cat-grid{grid-template-columns:1fr 1fr}.pp-cat-wide>ul{columns:2}}
+@media (max-width:560px){.pp-cat-grid{grid-template-columns:1fr}.pp-cat-wide>ul{columns:1}.pp-cat-body{padding:0 16px 16px}}
