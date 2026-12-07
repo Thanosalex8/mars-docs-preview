@@ -466,3 +466,25 @@
 .pp-cat-wide li{break-inside:avoid;margin-bottom:3px}
 @media (max-width:1050px){.pp-cat-grid{grid-template-columns:1fr 1fr}.pp-cat-wide>ul{columns:2}}
 @media (max-width:560px){.pp-cat-grid{grid-template-columns:1fr}.pp-cat-wide>ul{columns:1}.pp-cat-body{padding:0 16px 16px}}
+/* Τιμοκατάλογος: σύγκριση με Power BI, Tableau, Qlik Sense (tools/bi_compare.py) */
+.cmp-wide{max-width:1180px;margin:0 auto}
+.cmp-bi{min-width:880px;font-size:15px}
+.cmp-bi tbody th{width:30%;position:sticky;left:0;background:var(--surface);z-index:1}
+.cmp-bi thead th:first-child{position:sticky;left:0;background:var(--surface);z-index:2}
+.cmp-bi td{width:17.5%}
+.cmp-bi th,.cmp-bi td{padding:13px 14px}
+.cmp-bi .cmp-mars{background:rgba(12,102,228,.06)}
+.cmp-bi thead th.cmp-mars{color:var(--blue);font-size:15px}
+.cmp-bi tr.cmp-group th{position:static;background:var(--blue-subtle);color:var(--ink);font-size:13px;text-transform:uppercase;letter-spacing:.05em;padding:10px 14px}
+.cmp-part,.cmp-no,.cmp-soon{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12.5px;font-weight:600}
+.cmp-part{background:#FFF4D6;color:#7A5200}
+.cmp-no{background:#FFE5E3;color:#AE2E24}
+.cmp-soon{background:#EEE5FF;color:#5E35B1}
+.cmp-info{font-size:13.5px;color:var(--ink)}
+.cmp-info-mars{font-weight:700;color:var(--blue)}
+.cmp-legend{list-style:none;display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:center;padding:0;margin:0 auto 20px;font-size:13.5px;color:var(--text-subtle)}
+.cmp-legend li{display:flex;align-items:center;gap:8px}
+.cmp-legend .cmp-yes{width:22px;height:22px;font-size:13px}
+.cmp-bi tr.cmp-group th span{position:sticky;left:14px}
+.cmp-foot{max-width:900px;margin-left:auto;margin-right:auto;font-size:12.5px}
+@media (max-width:900px){.cmp-bi{min-width:760px;font-size:13.5px;table-layout:fixed}.cmp-bi thead th:first-child{width:150px}.cmp-bi thead th{width:auto}.cmp-bi tbody th{width:auto;font-size:13.5px}.cmp-bi th,.cmp-bi td{padding:10px}.cmp-bi tr.cmp-group th{font-size:12px}}
