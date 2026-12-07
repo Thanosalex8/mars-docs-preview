@@ -12,6 +12,7 @@ The site is in English (https://mars-wiki.datalink.com.gr/en/) and Greek (https:
 - [Screenshots](https://mars-wiki.datalink.com.gr/en/gallery/index.html): All MARS screens in order, each with a link to its article.
 - [The CEO's 10 plagues](https://mars-wiki.datalink.com.gr/en/plagues/index.html): Ten information problems every manager runs into, and what MARS does about each one: reports, permissions, comparisons with last year, AI Assistant.
 - [MARS & AI](https://mars-wiki.datalink.com.gr/en/ai/index.html): Ask in plain language: MARS gives verified numbers and everyone sees only what they are allowed to. What it does today and what is coming soon.
+- [MARS or a BI tool?](https://mars-wiki.datalink.com.gr/en/compare/index.html): How MARS differs from a BI tool for SoftOne reporting: time to the first numbers, clean reports, changes made by users themselves and measures built on your company's rules.
 
 ## Guide: First steps
 
@@ -70,6 +71,7 @@ The site is in English (https://mars-wiki.datalink.com.gr/en/) and Greek (https:
 - [Φωτογραφίες](https://mars-wiki.datalink.com.gr/gallery/index.html): Όλες οι οθόνες του MARS με τη σειρά, με σύνδεσμο στο σχετικό άρθρο.
 - [Οι 10 πληγές του CEO](https://mars-wiki.datalink.com.gr/plagues/index.html): Δέκα προβλήματα πληροφόρησης που συναντά κάθε διευθυντής, και τι κάνει το MARS για το καθένα: αναφορές, δικαιώματα, συγκρίσεις με πέρυσι, AI Assistant.
 - [MARS & AI](https://mars-wiki.datalink.com.gr/ai/index.html): Ρωτάτε σε απλά ελληνικά, το MARS δίνει ελεγμένα νούμερα και ο καθένας βλέπει μόνο όσα δικαιούται. Τι κάνει σήμερα και τι έρχεται σύντομα.
+- [MARS ή εργαλείο BI;](https://mars-wiki.datalink.com.gr/compare/index.html): Σε τι διαφέρει το MARS από ένα εργαλείο BI για αναφορές στο SoftOne: χρόνος μέχρι τα πρώτα νούμερα, καθαρές αναφορές, αλλαγές από τον ίδιο τον χρήστη και αθροιστές με τους κανόνες της εταιρείας.
 
 ## Οδηγίες: Πρώτα βήματα
 

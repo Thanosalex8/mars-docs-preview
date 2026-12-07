@@ -392,3 +392,44 @@
 .p-zoom-x:focus-visible{outline:3px solid #4C9AFF;outline-offset:2px}
 .p-zoom-on{overflow:hidden}
 .pres .frame > a{cursor:zoom-in}
+
+/* Πακέτα (tools/pricing_page.py) */
+.pp-plans{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+.pp-plan{position:relative;display:flex;flex-direction:column;gap:14px;padding:30px 28px;border-radius:20px;background:var(--surface);box-shadow:0 0 0 1px var(--border-soft)}
+.pp-plan h3{font-size:20px;color:var(--ink)}
+.pp-plan>p{color:var(--text-subtle);font-size:15.5px}
+.pp-plan .p-check{flex:1;align-content:start}
+.pp-plan .p-btn{align-self:stretch;text-align:center;justify-content:center}
+.pp-price{display:flex;align-items:baseline;gap:8px}
+.pp-price b{font-size:40px;line-height:1;font-weight:780;color:var(--ink);letter-spacing:-.02em}
+.pp-price span{color:var(--text-subtle);font-size:15px}
+.pp-free{box-shadow:0 0 0 2px var(--blue),0 24px 50px -28px rgba(12,102,228,.55)}
+.pp-top{box-shadow:0 0 0 1px rgba(12,102,228,.35),0 20px 40px -26px rgba(9,30,66,.35)}
+.pp-badge{position:absolute;top:-12px;left:28px;padding:4px 12px;border-radius:99px;background:var(--blue);color:#fff;font-size:12px;font-weight:650}
+.pp-ghost{color:var(--blue)!important;box-shadow:inset 0 0 0 1.5px var(--blue)!important;background:transparent!important}
+.pp-note{margin-top:22px;text-align:center;color:var(--text-subtle);font-size:14px}
+.pp-addons{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.pp-add{margin-top:auto;padding-top:10px;font-style:normal;font-weight:700;color:var(--blue);font-size:15px}
+.pp-all{columns:2;column-gap:28px}
+.pp-all li{break-inside:avoid}
+@media (max-width:900px){.pp-plans{grid-template-columns:1fr}.pp-addons{grid-template-columns:1fr 1fr}.pp-all{columns:1}}
+@media (max-width:560px){.pp-addons{grid-template-columns:1fr}}
+.pp-month{margin-top:-6px;font-size:14px;font-weight:600;color:var(--blue)}
+.pp-add small{display:block;font-weight:550;font-size:13px;color:var(--text-subtle);margin-top:2px}
+/* MARS ή εργαλείο BI; (compare/index.html) */
+.cmp-wrap{overflow-x:auto;background:var(--surface);border-radius:14px;box-shadow:0 0 0 1px var(--border-soft)}
+.cmp{width:100%;border-collapse:collapse;font-size:16px}
+.cmp th,.cmp td{padding:16px 18px;text-align:left;vertical-align:top;border-top:1px solid var(--border-soft)}
+.cmp thead th{border-top:0;font-size:14px;text-transform:uppercase;letter-spacing:.04em;color:var(--text-subtle)}
+.cmp thead th:nth-child(2){color:var(--blue)}
+.cmp tbody th{font-weight:600;color:var(--ink);width:52%}
+.cmp td{width:24%}
+.cmp td small{display:block;margin-top:4px;font-size:13px;color:var(--text-subtle)}
+.cmp-yes{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--green-bg);color:#1F845A;font-weight:800}
+.cmp-setup{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--blue-subtle);color:var(--ink);font-size:13px;font-weight:600}
+.cmp-proof{display:block;margin-top:4px;font-size:13px;font-weight:600}
+.cmp-fit{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.cmp-fit-card{background:var(--surface);border-radius:14px;padding:26px 28px;box-shadow:0 0 0 1px var(--border-soft)}
+.cmp-fit-card h3{font-size:20px;color:var(--ink)}
+@media (max-width:900px){.cmp-fit{grid-template-columns:1fr}.cmp th,.cmp td{padding:12px}.cmp tbody th{width:auto}}
+@media print{.cmp-wrap{box-shadow:none;overflow:visible}.cmp{font-size:13px}}
