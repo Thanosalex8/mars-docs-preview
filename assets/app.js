@@ -36,34 +36,70 @@
     }).filter(Boolean).sort(function (a, b) { return b.score - a.score; }).slice(0, 12);
   }
 
+  // Κουμπί φακού στην πάνω μπάρα → μεγάλο παράθυρο αναζήτησης στο πάνω μέρος της οθόνης
   var input = document.getElementById("q"), box = document.getElementById("results"), sel = -1;
+  var modal = document.getElementById("search-modal"), opener = null;
   function show(q) {
     var res = search(q);
     sel = -1;
-    if (!q.trim()) { box.classList.remove("show"); return; }
+    if (!q.trim()) {
+      box.innerHTML = '<div class="hint">' + T("Γράψτε μια λέξη και εμφανίζονται τα άρθρα που ταιριάζουν.",
+        "Type a word and the matching articles appear.") + "</div>";
+      return;
+    }
     box.innerHTML = res.length ? res.map(function (r) {
-      return '<a href="' + P + r.d.u + '"><div class="r-sec">' + esc(r.d.s) + '</div><div class="r-title">' +
+      return '<a href="' + P + r.d.u + '" role="option"><div class="r-sec">' + esc(r.d.s) + '</div><div class="r-title">' +
         mark(r.d.t, r.words) + '</div><div class="r-desc">' + mark(r.d.d, r.words) + "</div></a>";
     }).join("") : '<div class="empty">' + T("Δεν βρέθηκε άρθρο για «" + esc(q) + "». Δοκιμάστε άλλη λέξη.",
       "No article found for “" + esc(q) + "”. Try another word.") + "</div>";
-    box.classList.add("show");
   }
-  if (input) {
+  function openSearch() {
+    if (!modal.hidden) { input.focus(); input.select(); return; }
+    opener = document.activeElement;
+    modal.hidden = false;
+    document.body.classList.add("search-open");
+    show(input.value);
+    input.focus(); input.select();
+  }
+  function closeSearch() {
+    if (modal.hidden) return;
+    modal.hidden = true;
+    document.body.classList.remove("search-open");
+    if (opener && opener.focus) opener.focus();
+  }
+  if (input && modal) {
     input.addEventListener("input", function () { show(input.value); });
     input.addEventListener("keydown", function (e) {
       var items = box.querySelectorAll("a");
       if (e.key === "ArrowDown" || e.key === "ArrowUp") {
         e.preventDefault();
-        sel = (sel + (e.key === "ArrowDown" ? 1 : -1) + items.length) % Math.max(items.length, 1);
+        if (!items.length) return;
+        sel = (sel + (e.key === "ArrowDown" ? 1 : -1) + items.length) % items.length;
         items.forEach(function (a, i) { a.classList.toggle("sel", i === sel); });
+        items[sel].scrollIntoView({block: "nearest"});
       } else if (e.key === "Enter" && items.length) {
+        e.preventDefault();
         location.href = items[Math.max(sel, 0)].getAttribute("href");
-      } else if (e.key === "Escape") { box.classList.remove("show"); input.blur(); }
+      }
     });
-    document.addEventListener("click", function (e) { if (!e.target.closest(".search")) box.classList.remove("show"); });
+    document.querySelectorAll("[data-search-open]").forEach(function (b) { b.addEventListener("click", openSearch); });
+    modal.querySelector("[data-search-close]").addEventListener("click", closeSearch);
+    // κλικ στο σκούρο φόντο γύρω από το παράθυρο το κλείνει
+    modal.addEventListener("mousedown", function (e) { if (e.target === modal) closeSearch(); });
+    // άνοιγμα αποτελέσματος που είναι στην ίδια σελίδα (#άγκυρα): κλείνει και το παράθυρο
+    box.addEventListener("click", function (e) { if (e.target.closest("a")) closeSearch(); });
     document.addEventListener("keydown", function (e) {
-      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") { e.preventDefault(); input.focus(); input.select(); }
-      if (e.key === "/" && document.activeElement.tagName !== "INPUT") { e.preventDefault(); input.focus(); }
+      var tag = (document.activeElement && document.activeElement.tagName) || "";
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") { e.preventDefault(); openSearch(); }
+      else if (e.key === "/" && !/^(INPUT|TEXTAREA|SELECT)$/.test(tag)) { e.preventDefault(); openSearch(); }
+      else if (e.key === "Escape" && !modal.hidden) { e.preventDefault(); closeSearch(); }
+      else if (e.key === "Tab" && !modal.hidden) {
+        // η εστίαση μένει μέσα στο παράθυρο
+        var f = Array.prototype.slice.call(modal.querySelectorAll("input,button,a[href]"));
+        var i = f.indexOf(document.activeElement);
+        if (e.shiftKey && i <= 0) { e.preventDefault(); f[f.length - 1].focus(); }
+        else if (!e.shiftKey && i === f.length - 1) { e.preventDefault(); f[0].focus(); }
+      }
     });
   }
 

@@ -25,23 +25,42 @@ a:hover{text-decoration:underline}
 .brand{display:flex;align-items:center;gap:10px;color:var(--text);font-weight:653;font-size:16px;white-space:nowrap}
 .brand:hover{text-decoration:none}
 .logo{width:32px;height:32px;flex:none}
-.tabs{display:flex;gap:2px;height:100%}
+.tabs{display:flex;gap:2px;height:100%;min-width:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
 .tab{display:flex;align-items:center;white-space:nowrap;padding:0 12px;color:var(--text-subtle);font-weight:500;border-bottom:2px solid transparent;margin-bottom:-1px}
 .tab:hover{color:var(--text);text-decoration:none;background:var(--hover)}
 .tab.active{color:var(--blue-text);border-bottom-color:var(--blue)}
-.search{position:relative;min-width:0;margin-left:auto;width:min(360px,40vw)}
-.search input{width:100%;height:34px;padding:0 44px 0 34px;border:1px solid var(--border);border-radius:var(--radius);background:var(--sunken) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23626F86' stroke-width='2'%3E%3Ccircle cx='7' cy='7' r='5'/%3E%3Cpath d='m11 11 3.5 3.5'/%3E%3C/svg%3E") 10px 50% no-repeat;font:inherit;color:var(--text)}
-.search input:focus{background-color:var(--surface);border-color:var(--blue);outline:none;box-shadow:inset 0 0 0 1px var(--blue)}
-.search kbd{position:absolute;right:8px;top:7px;font:11px var(--font);color:var(--text-subtlest);border:1px solid var(--border);border-radius:4px;padding:1px 5px;background:var(--surface)}
-.results{position:absolute;top:40px;right:0;width:min(520px,92vw);max-height:70vh;overflow:auto;background:var(--surface);border-radius:8px;box-shadow:var(--shadow-raised);display:none;padding:6px}
-.results.show{display:block}
-.results a{display:block;padding:8px 10px;border-radius:4px;color:var(--text)}
+/* μεσαίες οθόνες: πιο στενές καρτέλες, ώστε ο φακός και τα κουμπιά δεξιά να φαίνονται πάντα */
+@media (min-width:901px) and (max-width:1260px){.topbar{gap:12px}.tab{padding:0 8px;font-size:13px}}
+@media (min-width:901px) and (max-width:1060px){.brand span{display:none}.topbar{gap:8px}.tab{padding:0 6px}}
+/* Αναζήτηση: κουμπί φακού στην πάνω μπάρα, μεγάλο παράθυρο στο πάνω μέρος της οθόνης */
+.search-btn{display:inline-flex;align-items:center;justify-content:center;flex:none;width:38px;height:34px;margin-left:auto;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);color:var(--text-subtle);cursor:pointer}
+.search-btn:hover{background:var(--hover);color:var(--text)}
+.search-modal{position:fixed;inset:0;z-index:95;display:flex;justify-content:center;align-items:flex-start;padding:calc(var(--top) + 6vh) 16px 24px;background:rgba(9,30,66,.54);animation:sm-fade .15s ease-out}
+.search-modal[hidden]{display:none}
+body.search-open{overflow:hidden}
+.search-panel{display:flex;flex-direction:column;width:min(760px,100%);max-height:min(78vh,760px);background:var(--surface);border-radius:12px;box-shadow:0 20px 48px rgba(9,30,66,.32),0 0 1px rgba(9,30,66,.31);overflow:hidden;animation:sm-pop .16s ease-out}
+.search-field{display:flex;align-items:center;gap:12px;padding:0 12px 0 20px;border-bottom:1px solid var(--border);color:var(--text-subtlest)}
+.search-field svg{flex:none}
+.search-field input{flex:1;min-width:0;height:64px;border:0;outline:0;background:none;font:inherit;font-size:19px;color:var(--text)}
+.search-field input::placeholder{color:var(--text-subtlest)}
+.search-field input::-webkit-search-cancel-button{display:none}
+.search-close{flex:none;width:36px;height:36px;border:0;border-radius:var(--radius);background:none;color:var(--text-subtle);font-size:18px;cursor:pointer}
+.search-close:hover{background:var(--hover);color:var(--text)}
+.results{flex:1;min-height:0;overflow:auto;padding:8px}
+.results a{display:block;padding:10px 14px;border-radius:8px;color:var(--text)}
 .results a:hover,.results a.sel{background:var(--blue-subtle);text-decoration:none}
+.results a.sel{box-shadow:inset 3px 0 0 var(--blue)}
 .results .r-sec{font-size:11px;color:var(--text-subtlest);text-transform:uppercase;letter-spacing:.03em}
-.results .r-title{font-weight:600}
-.results .r-desc{font-size:12px;color:var(--text-subtle)}
-.results .empty{padding:12px;color:var(--text-subtle)}
+.results .r-title{font-size:15.5px;font-weight:600}
+.results .r-desc{font-size:13px;color:var(--text-subtle)}
+.results .empty,.results .hint{padding:28px 16px;text-align:center;color:var(--text-subtle)}
 .results mark{background:#F8E6A0;color:inherit;border-radius:2px}
+.search-foot{display:flex;gap:18px;padding:10px 20px;border-top:1px solid var(--border-soft);background:var(--sunken);font-size:12px;color:var(--text-subtlest)}
+.search-foot kbd{display:inline-block;min-width:20px;margin-right:3px;padding:0 5px;font:11px/18px var(--font);text-align:center;color:var(--text-subtle);border:1px solid var(--border);border-radius:4px;background:var(--surface)}
+@keyframes sm-fade{from{opacity:0}}
+@keyframes sm-pop{from{opacity:0;transform:translateY(-8px) scale(.98)}}
+@media (prefers-reduced-motion:reduce){.search-modal,.search-panel{animation:none}}
 .burger{display:none;border:0;background:none;font-size:20px;color:var(--text-subtle);cursor:pointer;padding:6px;border-radius:4px}
 .burger:hover{background:var(--hover)}
 
@@ -210,7 +229,9 @@ section>h2{font-size:20px;font-weight:653;margin:28px 0 8px}
   .pillars{grid-template-columns:1fr}
   .hero{padding:36px 18px}.hero h1{font-size:28px}
   .hero.hero-home{padding:20px 16px}.hero.hero-home h1{font-size:25px}.hero.hero-home p{font-size:14px}.eyebrow{font-size:13px;letter-spacing:.03em}
-  .search{width:auto;flex:1}.search kbd{display:none}
+  .topbar{gap:10px;padding:0 12px}.lang-switch{margin-left:0}
+  .search-modal{padding:8px}.search-panel{max-height:calc(100dvh - 16px)}.search-foot{display:none}
+  .search-field{padding-left:16px}.search-field input{height:56px;font-size:17px}
   .prevnext{grid-template-columns:1fr}
   .consent{flex-direction:column;align-items:stretch}
 }
@@ -265,6 +286,7 @@ section>h2{font-size:20px;font-weight:653;margin:28px 0 8px}
 .print-btn[disabled]{opacity:.6;cursor:wait}
 .print-only{display:none}
 @media (max-width:560px){.print-btn{padding:0 9px}}
+@media (max-width:370px){.brand span{display:none}}
 /* Σηματάκι PDF δεξιά από τον τίτλο άρθρου */
 .doc h1.with-pdf,.doc h2.one-title{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .art-pdf{flex:none;display:inline-grid;place-items:center;width:34px;height:40px;padding:0;border:0;background:none;color:#C9372C;cursor:pointer}
@@ -282,7 +304,7 @@ section>h2{font-size:20px;font-weight:653;margin:28px 0 8px}
 @media print{
   html,body{background:#fff}
   body{font-size:10.5pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  .topbar,.sidebar,.toc,.footer,.helpful,.prevnext,.consent,.crumbs,.skip,.lightbox,.no-print,.anchor,.related{display:none!important}
+  .topbar,.search-modal,.sidebar,.toc,.footer,.helpful,.prevnext,.consent,.crumbs,.skip,.lightbox,.no-print,.anchor,.related{display:none!important}
   .print-only{display:block}
   .sr-only{display:none}
   body.print-one article.doc[data-url]:not(.print-me){display:none}

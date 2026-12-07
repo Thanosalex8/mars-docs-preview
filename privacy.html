@@ -23,7 +23,7 @@
 <meta property="og:image:alt" content="M.A.R.S.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg?v=da6ccaa6" type="image/svg+xml">
-<link rel="stylesheet" href="assets/style.css?v=2b58a678">
+<link rel="stylesheet" href="assets/style.css?v=74ae0e66">
 
 <script>window.MARS={prefix:"",root:"",lang:"el",ga:"G-KCCTD6YZNS"};</script>
 </head>
@@ -33,14 +33,21 @@
   <button class="burger" aria-label="Μενού" onclick="document.body.classList.toggle('nav-open')">☰</button>
   <a class="brand" href="index.html" title="Αρχική σελίδα"><img class="logo" src="assets/mars-planet.png?v=0953f4b6" alt="" width="32" height="32"><span>M.A.R.S.</span></a>
   <nav class="tabs"><a class="tab" href="index.html">Τι είναι το MARS</a><a class="tab" href="plagues/index.html">Οι 10 πληγές του CEO</a><a class="tab" href="ai/index.html">MARS &amp; AI</a><a class="tab" href="pricing/index.html">Τιμοκατάλογος</a><a class="tab" href="compare/index.html">MARS vs BIs</a><a class="tab" href="manual/index.html">Οδηγίες</a><a class="tab" href="gallery/index.html">Φωτογραφίες</a></nav>
-  <div class="search">
-    <input id="q" type="search" placeholder="Αναζήτηση στο MARS…" autocomplete="off" aria-label="Αναζήτηση">
-    <kbd>⌘K</kbd>
-    <div id="results" class="results" role="listbox"></div>
-  </div>
+  <button class="search-btn" type="button" data-search-open aria-haspopup="dialog" aria-controls="search-modal" title="Αναζήτηση (⌘K)" aria-label="Αναζήτηση"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="7.5" cy="7.5" r="5.5"/><path d="m12 12 4.5 4.5"/></svg></button>
   <a class="lang-switch" href="en/privacy.html" hreflang="en" lang="en" title="English version">EN</a>
   
 </header>
+<div id="search-modal" class="search-modal" hidden>
+  <div class="search-panel" role="dialog" aria-modal="true" aria-label="Αναζήτηση στο MARS">
+    <div class="search-field">
+      <svg width="20" height="20" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="7.5" cy="7.5" r="5.5"/><path d="m12 12 4.5 4.5"/></svg>
+      <input id="q" type="search" placeholder="Τι ψάχνετε; π.χ. φίλτρα, εξαγωγή σε Excel, διαστάσεις" autocomplete="off" aria-label="Αναζήτηση" aria-controls="results">
+      <button class="search-close" type="button" data-search-close aria-label="Κλείσιμο" title="Κλείσιμο (Esc)">✕</button>
+    </div>
+    <div id="results" class="results" role="listbox"></div>
+    <div class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> επιλογή</span><span><kbd>Enter</kbd> άνοιγμα</span><span><kbd>Esc</kbd> κλείσιμο</span></div>
+  </div>
+</div>
 <div class="layout">
 
 <main id="main"><article class="doc"><h1>Πολιτική απορρήτου και cookies</h1><p>Η σελίδα αυτή εξηγεί ποια δεδομένα επεξεργαζόμαστε όταν επισκέπτεστε το <strong>mars-wiki.datalink.com.gr</strong>. Αφορά μόνο αυτό το site. Δεν αφορά την εφαρμογή MARS ούτε τα δεδομένα των πελατών της.</p>
@@ -144,6 +151,6 @@
 </div>
 <script src="assets/search-index.js?v=2859e5a3"></script>
 <script src="assets/shots-index.js?v=059f555a"></script>
-<script src="assets/app.js?v=66a0ad08"></script>
+<script src="assets/app.js?v=d56cf963"></script>
 </body>
 </html>
