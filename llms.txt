@@ -27,7 +27,7 @@ The site is in English (https://mars-wiki.datalink.com.gr/en/) and Greek (https:
 - [Quick options](https://mars-wiki.datalink.com.gr/en/kb/quick-options.html): Run a report with another dimension, another filter, other companies or another date, without opening the settings.
 - [Dimensions](https://mars-wiki.datalink.com.gr/en/kb/dimensions.html): What the 1st and 2nd dimension of a report are, how you choose them and how you set sorting and a row condition.
 - [Measures](https://mars-wiki.datalink.com.gr/en/kb/measures.html): Measures are the numbers of the report. Each one has its own period.
-- [Measures catalogue](https://mars-wiki.datalink.com.gr/en/kb/measures-list.html): All 664 ready-made MARS measures, by area, with the names you see in the app.
+- [Measures catalogue](https://mars-wiki.datalink.com.gr/en/kb/measures-list.html): All 656 ready-made MARS measures, by area, with the names you see in the app.
 - [Periods and dynamic date ranges](https://mars-wiki.datalink.com.gr/en/kb/date-periods.html): Each measure has its own “From – To”. With dynamic periods and “Years before”, the report updates itself and compares with earlier years.
 - [Reference date](https://mars-wiki.datalink.com.gr/en/kb/reference-date.html): The reference date makes all the dynamic periods of the report calculate as if “today” were the day you choose.
 - [Column filters](https://mars-wiki.datalink.com.gr/en/kb/column-filters.html): Apply each filter only to the columns you want and compare in the same report, e.g. all of a salesperson's sales with one category.
@@ -88,7 +88,7 @@ The site is in English (https://mars-wiki.datalink.com.gr/en/) and Greek (https:
 - [Γρήγορες επιλογές](https://mars-wiki.datalink.com.gr/kb/quick-options.html): Τρέξτε μια αναφορά με άλλη διάσταση, άλλο φίλτρο, άλλες εταιρείες ή άλλη ημερομηνία, χωρίς να ανοίξετε τις ρυθμίσεις.
 - [Διαστάσεις](https://mars-wiki.datalink.com.gr/kb/dimensions.html): Τι είναι η 1η και η 2η διάσταση μιας αναφοράς, πώς τις επιλέγετε και πώς ορίζετε ταξινόμηση και συνθήκη γραμμών.
 - [Αθροιστές](https://mars-wiki.datalink.com.gr/kb/measures.html): Οι αθροιστές είναι τα νούμερα της αναφοράς. Ο καθένας έχει δική του περίοδο.
-- [Κατάλογος αθροιστών](https://mars-wiki.datalink.com.gr/kb/measures-list.html): Όλοι οι 664 έτοιμοι αθροιστές του MARS, ανά κύκλωμα, με τα ονόματα που βλέπετε στην εφαρμογή.
+- [Κατάλογος αθροιστών](https://mars-wiki.datalink.com.gr/kb/measures-list.html): Όλοι οι 656 έτοιμοι αθροιστές του MARS, ανά κύκλωμα, με τα ονόματα που βλέπετε στην εφαρμογή.
 - [Περίοδοι και δυναμικά χρονικά διαστήματα](https://mars-wiki.datalink.com.gr/kb/date-periods.html): Κάθε αθροιστής έχει δικό του «Από – Έως». Με δυναμικές περιόδους και «Πριν από έτη» η αναφορά ενημερώνεται μόνη της και συγκρίνει με προηγούμενα χρόνια.
 - [Οριακή ημερομηνία](https://mars-wiki.datalink.com.gr/kb/reference-date.html): Η Οριακή ημερομηνία κάνει όλες τις δυναμικές περιόδους της αναφοράς να υπολογίζονται σαν «σήμερα» να ήταν η μέρα που διαλέγετε.
 - [Φίλτρα ανά στήλη](https://mars-wiki.datalink.com.gr/kb/column-filters.html): Εφαρμόστε κάθε φίλτρο μόνο στις στήλες που θέλετε και συγκρίνετε στην ίδια αναφορά, π.χ., όλες τις πωλήσεις ενός πωλητή με μία κατηγορία.
