@@ -217,7 +217,74 @@
   .ai-ben,.ai-prob,.flow-box,.ai-num,.tl-item{break-inside:avoid}
 }
 
-/* Κορυφή: μία γραμμή */
-.ai-hero{padding:56px 0 48px;text-align:center}
-.ai-hero h1{font-size:clamp(22px,4.2vw,52px);white-space:nowrap;margin:0}
-@media (max-width:620px){.ai-hero h1{white-space:normal}}
+/* Κορυφή: κείμενο αριστερά, laptop με την οθόνη του AI Assistant δεξιά */
+.ai-hero{padding:72px 0 88px;background:
+  radial-gradient(60% 70% at 85% 20%,rgba(110,93,198,.45),transparent 70%),
+  radial-gradient(50% 60% at 10% 0%,rgba(29,122,252,.5),transparent 70%),
+  linear-gradient(180deg,var(--navy) 0%,var(--navy-2) 100%)}
+.ai-hero::before{inset:0}
+.ai-hero .p-hero-grid{grid-template-columns:minmax(0,10fr) minmax(0,11fr);gap:56px}
+.ai-hero h1{font-size:clamp(34px,4.2vw,54px)}
+.ai-hero .p-cta{margin-bottom:0}
+.ai-lap{position:relative;padding:0 3%}
+.ai-lap::before{content:"";position:absolute;inset:6% 0 -2%;background:var(--glow);filter:blur(60px);border-radius:40px}
+.lap-screen{position:relative;padding:14px 12px 16px;border-radius:18px 18px 4px 4px;background:#0B0F19;
+  box-shadow:0 0 0 1px rgba(255,255,255,.16),0 40px 80px -30px rgba(0,0,0,.7)}
+.lap-screen::before{content:"";position:absolute;top:5px;left:50%;width:5px;height:5px;border-radius:50%;background:#2C3549;transform:translateX(-50%)}
+.lap-screen img{display:block;width:100%;height:auto;border-radius:3px}
+.lap-base{position:relative;height:18px;margin:0 -6%;border-radius:2px 2px 16px 16px;background:linear-gradient(180deg,#E4E8EF,#A3ACBD);
+  box-shadow:0 18px 30px -12px rgba(0,0,0,.6)}
+.lap-base::before{content:"";position:absolute;top:0;left:50%;width:16%;height:6px;border-radius:0 0 8px 8px;background:#B4BCCB;transform:translateX(-50%)}
+.ai-ask{position:absolute;left:-7%;bottom:30%;display:flex;align-items:center;gap:12px;max-width:74%;padding:14px 18px;
+  border-radius:18px 18px 18px 6px;background:#fff;color:var(--ink);font-weight:650;font-size:16px;line-height:1.35;
+  box-shadow:0 24px 50px -16px rgba(0,0,0,.6),0 0 0 1px rgba(9,30,66,.08);animation:ai-float 6s ease-in-out infinite}
+.ai-ask-ic{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#1D7AFC,#6E5DC6);color:#fff;font-size:15px}
+@keyframes ai-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){.ai-ask{animation:none}}
+
+/* Οι 8 λόγοι με μια ματιά: χρωματιστά κουτάκια */
+.ai-tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.ai-tile{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-height:190px;padding:24px 22px 20px;border-radius:18px;
+  text-decoration:none;transition:transform .2s,box-shadow .2s}
+.ai-tile:hover{text-decoration:none;transform:translateY(-4px);box-shadow:0 22px 40px -22px rgba(9,30,66,.55)}
+.ai-tile-n{font-size:34px;font-weight:800;line-height:1;letter-spacing:-.03em;opacity:.55}
+.ai-tile-t{font-size:18px;font-weight:720;line-height:1.3}
+.ai-tile .soon{justify-self:start;font-size:10px;padding:4px 7px}
+.ai-tile-go{margin-top:auto;font-size:14px;font-weight:650;opacity:.85}
+.tile-blue{background:linear-gradient(150deg,#1D7AFC,#0C55C2);color:#fff}
+.tile-navy{background:linear-gradient(150deg,#0E2A5C,#0A1F44);color:#fff}
+.tile-mint{background:#DCFFF1;color:#164B35}
+.tile-lav{background:#EEEBFF;color:#352C63}
+.tile-blue .soon,.tile-navy .soon{background:rgba(255,255,255,.16);color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.3)}
+.ai-ben{scroll-margin-top:90px}
+
+/* Πώς δουλεύει: σκούρα ενότητα, 5 βήματα */
+.ai-how .flow-box{padding:24px 18px 22px;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(255,255,255,.13)}
+.ai-how .flow-box h3{font-size:19px;color:#fff}
+.ai-how .flow-box p{color:rgba(255,255,255,.72);font-size:14.5px}
+.ai-how .flow-ic{background:rgba(133,184,255,.14);color:#85B8FF}
+.ai-how .flow-n{color:rgba(255,255,255,.45)}
+.ai-how .flow-mars{background:linear-gradient(160deg,#1D7AFC,#0C55C2);box-shadow:0 24px 50px -18px rgba(29,122,252,.85)}
+.ai-how .flow-arrow{width:30px}
+.ai-how .flow-arrow svg{stroke:#85B8FF;width:22px;height:22px}
+.ai-how .ai-note{color:rgba(255,255,255,.7)}
+
+@media (max-width:1050px){
+  .ai-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ai-how .flow-arrow{width:auto}
+}
+@media (max-width:900px){
+  .ai-hero{padding:48px 0 64px}
+  .ai-hero .p-hero-grid{grid-template-columns:minmax(0,1fr);gap:40px}
+  .ai-ask{position:relative;left:auto;bottom:auto;max-width:none;margin:22px 0 0;font-size:15px;padding:12px 14px;animation:none}
+}
+@media (max-width:620px){
+  .ai-tiles{grid-template-columns:minmax(0,1fr)}
+  .ai-tile{min-height:0;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:16px;align-items:center}
+  .ai-tile-n{grid-row:span 3;font-size:28px}
+  .ai-tile-go{margin-top:0}
+}
+@media print{
+  .ai-ask{animation:none}.ai-hero .p-cta{display:none}
+  .ai-tiles{grid-template-columns:repeat(4,minmax(0,1fr))}.ai-tile{min-height:0;break-inside:avoid}.ai-tile-go{display:none}
+}
