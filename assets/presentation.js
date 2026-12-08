@@ -81,6 +81,19 @@
       });
     });
     show(0);
+    // σύνδεσμος σε συγκεκριμένη ερώτηση: #demo-q-2 ανοίγει την ερώτηση 2
+    var fromHash = function () {
+      var m = /^#demo-q-(\d+)$/.exec(location.hash);
+      var i = m ? parseInt(m[1], 10) - 1 : -1;
+      if (i < 0 || i >= btns.length) return;
+      stop(); show(i);
+      if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+      root.scrollIntoView();
+      // οι εικόνες πιο πάνω αλλάζουν το ύψος της σελίδας όσο φορτώνουν: ξανά στο τέλος
+      if (document.readyState !== "complete") window.addEventListener("load", function () { root.scrollIntoView(); }, {once: true});
+    };
+    fromHash();
+    window.addEventListener("hashchange", fromHash);
     var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (!reduce && "IntersectionObserver" in window) {
       var vis = false;
