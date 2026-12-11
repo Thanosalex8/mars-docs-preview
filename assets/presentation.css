@@ -533,6 +533,9 @@
 .p-hero-light .p-kicker{background:#fff;color:var(--ink);box-shadow:0 0 0 1px var(--border),0 6px 16px -10px rgba(9,30,66,.3)}
 .p-hero-light h1{color:var(--ink)}
 .p-hero-light h1 em{background-image:linear-gradient(90deg,#0C66E4,#6E5DC6,#1F845A,#0C66E4)}
+/* Το λογότυπο μέσα στον τίτλο: τα κεφαλαία του έχουν το ύψος των κεφαλαίων του τίτλου και πατούν στην ίδια γραμμή */
+.h1-logo span{white-space:nowrap}
+.h1-logo img{display:inline-block;width:auto;height:1.12em;margin-right:.06em;vertical-align:-.19em}
 .p-hero-light .p-lead{color:var(--text-subtle)}
 .p-hero-light .p-lead.p-answer{color:var(--ink)}
 .p-hero-light .p-answer b{background:linear-gradient(90deg,#0C66E4,#6E5DC6);-webkit-background-clip:text;background-clip:text;color:transparent}

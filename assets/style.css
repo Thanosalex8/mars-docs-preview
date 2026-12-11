@@ -29,16 +29,21 @@ a:hover{text-decoration:underline}
 .brand-home{padding-left:12px;border-left:1px solid var(--border)}
 .mars-logo{width:auto;height:28px}
 .mars-icon{display:none;width:28px;height:28px}
-.tabs{display:flex;gap:2px;height:100%;min-width:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+/* Καρτέλες σαν σελίδες ντοσιέ: η ανοιχτή είναι λευκή, πιο ψηλή και σκεπάζει τη γραμμή της μπάρας */
+.tabs{display:flex;align-items:flex-end;gap:4px;height:100%;min-width:0;padding:0 2px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
-.tab{display:flex;align-items:center;white-space:nowrap;padding:0 12px;color:var(--text-subtle);font-weight:500;border-bottom:2px solid transparent;margin-bottom:-1px}
-.tab:hover{color:var(--text);text-decoration:none;background:var(--hover)}
-.tab.active{color:var(--blue-text);border-bottom-color:var(--blue)}
+.tab{display:flex;align-items:center;flex:none;height:38px;white-space:nowrap;padding:0 13px;color:var(--text-subtle);font-weight:500;background:linear-gradient(180deg,#F4F6F9,#E6EAF0);border:1px solid #D3D9E2;border-radius:10px 10px 0 0;transition:height .12s,background .12s}
+.tab:hover{height:41px;color:var(--text);text-decoration:none;background:linear-gradient(180deg,#FFFFFF,#EEF2F7)}
+.tab.active{height:44px;color:var(--text);font-weight:600;background:var(--surface);border-bottom-color:var(--surface);box-shadow:inset 0 3px 0 #EE6A1F,0 -2px 6px rgba(9,30,66,.07)}
+.tab:focus-visible{outline-offset:-3px}
+.tab-logo{width:auto;height:16px;margin-left:6px}
+@media (prefers-reduced-motion:reduce){.tab{transition:none}}
+/* σε υπολογιστή το λογότυπο MARS είναι μέσα στην πρώτη καρτέλα, οπότε δεν επαναλαμβάνεται δίπλα */
+@media (min-width:901px){.topbar{border-bottom:0;box-shadow:inset 0 -1px 0 #D3D9E2}.brand-home{display:none!important}}
 /* μεσαίες οθόνες: πιο στενές καρτέλες, ώστε ο φακός και τα κουμπιά δεξιά να φαίνονται πάντα */
-@media (min-width:901px) and (max-width:1260px){.topbar{gap:12px}.tab{padding:0 8px;font-size:13px}}
-/* όπου δεν χωράει ολόκληρο το λογότυπο MARS μένει μόνο ο πλανήτης */
-@media (min-width:901px) and (max-width:1400px){.mars-logo{display:none}.mars-icon{display:block}}
-@media (min-width:901px) and (max-width:1060px){.brand-home{display:none!important}.logo{height:18px}.topbar{gap:8px}.tab{padding:0 4px}}
+@media (min-width:901px) and (max-width:1300px){.topbar{gap:12px}.tabs{gap:3px}.tab{padding:0 8px;font-size:13px}.tab-logo{height:14px;margin-left:5px}}
+@media (min-width:901px) and (max-width:1140px){.logo{height:18px}.topbar{gap:8px;padding:0 10px}.tabs{gap:2px}.tab{padding:0 5px;font-size:12px}.tab-logo{height:12px;margin-left:4px}}
+@media (min-width:901px) and (max-width:980px){.logo{height:15px}.topbar{gap:5px;padding:0 8px}.tabs{gap:1px}.tab{padding:0 3px;font-size:11.5px}.tab-logo{margin-left:3px}}
 /* Αναζήτηση: κουμπί φακού στην πάνω μπάρα, μεγάλο παράθυρο στο πάνω μέρος της οθόνης */
 .search-btn{display:inline-flex;align-items:center;justify-content:center;flex:none;width:38px;height:34px;margin-left:auto;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);color:var(--text-subtle);cursor:pointer}
 .search-btn:hover{background:var(--hover);color:var(--text)}
